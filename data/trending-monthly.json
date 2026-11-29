@@ -1,5 +1,5 @@
 {
-  "collectedAt": "2026-11-28T01:30:55Z",
+  "collectedAt": "2026-11-29T01:29:46Z",
   "source": "https://github.com/trending?since=monthly",
   "sourceOriginal": "https://github.com/trending?since=monthly",
   "mode": "live",
@@ -9,9 +9,9 @@
       "name": "pingdotgg/t3code",
       "description": "The best way to control Claude Code, Codex and more from any computer or phone",
       "language": "TypeScript",
-      "stars": 82210,
+      "stars": 83013,
       "starsApprox": false,
-      "monthlyStars": 51428,
+      "monthlyStars": 52086,
       "tags": [
         "agent-orchestration",
         "agents",
@@ -44,9 +44,9 @@
       "name": "Ebony-Vinyl/dsh-our-free-model",
       "description": "在 dsh 里装上这个插件即可，无需登录、注册或填 API Key，就能使用包括 DeepSeek V4.1 Flash、Kimi K3 在内的前沿模型——完全免费，不限量。 All you do is install this plugin in dsh: no login, no sign-up, no API key — the frontier models are just there, DeepSeek V4.1 Flash and Kimi K3 among them. Completely free, with no usage cap.",
       "language": "JavaScript",
-      "stars": 89140,
+      "stars": 89811,
       "starsApprox": false,
-      "monthlyStars": 45874,
+      "monthlyStars": 44500,
       "tags": [
         "ai-agents",
         "deepseek",
@@ -87,9 +87,9 @@
       "name": "cloudflare/security-audit-skill",
       "description": "A coding-agent skill for multi-phase security audits with independently verified, machine-readable findings",
       "language": "JavaScript",
-      "stars": 79284,
+      "stars": 79665,
       "starsApprox": false,
-      "monthlyStars": 30171,
+      "monthlyStars": 28876,
       "tags": [],
       "category": "AI / Agent",
       "homepage": "",
@@ -100,9 +100,9 @@
       "name": "pbakaus/impeccable",
       "description": "The design vocabulary for your coding agent. Steer with polish and bolder, review with critique and audit, catch AI slop before it ships.",
       "language": "Rust",
-      "stars": 118066,
+      "stars": 118550,
       "starsApprox": false,
-      "monthlyStars": 28497,
+      "monthlyStars": 27494,
       "tags": [
         "agent-skills",
         "ai",
@@ -129,44 +129,12 @@
       ]
     },
     {
-      "name": "Nutlope/hallmark",
-      "description": "Anti-AI-slop design skill for Claude Code, Cursor, and Codex.",
-      "language": "CSS",
-      "stars": 62105,
-      "starsApprox": false,
-      "monthlyStars": 24421,
-      "tags": [],
-      "category": "AI / Agent",
-      "homepage": "https://www.usehallmark.com/",
-      "readmeIntro": "Hallmark holds a hard floor and then gets out of the way. It deals three themes from a catalog of fifty materials, builds the page around what the visitor came to do, and lints the result in a real browser against the tells that read as machine-made: the eyebrow above every heading, tracked-capital labels, one coloured word in a headline, a page of empty fra",
-      "visuals": [
-        {
-          "url": "https://raw.githubusercontent.com/Nutlope/hallmark/main/site/OG-hallmark.png",
-          "alt": "Hallmark, the design skill that ends AI slop",
-          "source": "项目 README 配图",
-          "cachedUrl": "./assets/media/95ddb4a09f735cffccc1.webp"
-        },
-        {
-          "url": "https://raw.githubusercontent.com/Nutlope/hallmark/main/docs/screenshots/dusk.jpg",
-          "alt": "Dusk theme: Closewise, bank reconciliation",
-          "source": "项目 README 配图",
-          "cachedUrl": "./assets/media/23ab46e138b6335d4e46.webp"
-        },
-        {
-          "url": "https://raw.githubusercontent.com/Nutlope/hallmark/main/docs/screenshots/cobalt.jpg",
-          "alt": "Cobalt theme: Relay, a webhook API",
-          "source": "项目 README 配图",
-          "cachedUrl": "./assets/media/a0a63c9cccf2c4ace4eb.webp"
-        }
-      ]
-    },
-    {
       "name": "sherlock-project/sherlock",
       "description": "Hunt down social media accounts by username across social networks",
       "language": "Python",
-      "stars": 118578,
+      "stars": 118929,
       "starsApprox": false,
-      "monthlyStars": 23807,
+      "monthlyStars": 24113,
       "tags": [
         "cli",
         "cti",
@@ -207,9 +175,9 @@
       "name": "milind-soni/OpenMausBot",
       "description": "Open-source Grok Bot alternative with a virtual machine that bots can use",
       "language": "TypeScript",
-      "stars": 28561,
+      "stars": 28829,
       "starsApprox": false,
-      "monthlyStars": 22900,
+      "monthlyStars": 23013,
       "tags": [
         "ai-agents",
         "claude-code",
@@ -248,12 +216,44 @@
       ]
     },
     {
+      "name": "Nutlope/hallmark",
+      "description": "Anti-AI-slop design skill for Claude Code, Cursor, and Codex.",
+      "language": "CSS",
+      "stars": 62538,
+      "starsApprox": false,
+      "monthlyStars": 22657,
+      "tags": [],
+      "category": "AI / Agent",
+      "homepage": "https://www.usehallmark.com/",
+      "readmeIntro": "Hallmark holds a hard floor and then gets out of the way. It deals three themes from a catalog of fifty materials, builds the page around what the visitor came to do, and lints the result in a real browser against the tells that read as machine-made: the eyebrow above every heading, tracked-capital labels, one coloured word in a headline, a page of empty fra",
+      "visuals": [
+        {
+          "url": "https://raw.githubusercontent.com/Nutlope/hallmark/main/site/OG-hallmark.png",
+          "alt": "Hallmark, the design skill that ends AI slop",
+          "source": "项目 README 配图",
+          "cachedUrl": "./assets/media/95ddb4a09f735cffccc1.webp"
+        },
+        {
+          "url": "https://raw.githubusercontent.com/Nutlope/hallmark/main/docs/screenshots/dusk.jpg",
+          "alt": "Dusk theme: Closewise, bank reconciliation",
+          "source": "项目 README 配图",
+          "cachedUrl": "./assets/media/23ab46e138b6335d4e46.webp"
+        },
+        {
+          "url": "https://raw.githubusercontent.com/Nutlope/hallmark/main/docs/screenshots/cobalt.jpg",
+          "alt": "Cobalt theme: Relay, a webhook API",
+          "source": "项目 README 配图",
+          "cachedUrl": "./assets/media/a0a63c9cccf2c4ace4eb.webp"
+        }
+      ]
+    },
+    {
       "name": "elementalsouls/Claude-BugHunter",
       "description": "A Claude Code skill bundle for bug hunting and external red-team work - 85 skills, 16 slash commands, 681 disclosed-report patterns curated across 24 core vulnerability classes, plus enterprise identity + infrastructure attack matrices.",
       "language": "Python",
-      "stars": 26125,
+      "stars": 27367,
       "starsApprox": false,
-      "monthlyStars": 20246,
+      "monthlyStars": 21662,
       "tags": [
         "ai-security",
         "anthropic",
@@ -300,9 +300,9 @@
       "name": "yetone/magpie",
       "description": "Pool every plan you pay for — Claude, ChatGPT, Copilot, GLM Coding Plan, Kimi Code and more — and use them in any agent: Claude Code, Codex, Claude Desktop… When one runs out, the next takes over.",
       "language": "Go",
-      "stars": 42543,
+      "stars": 42905,
       "starsApprox": false,
-      "monthlyStars": 19543,
+      "monthlyStars": 18815,
       "tags": [
         "ai-agents",
         "chatgpt",
@@ -345,54 +345,27 @@
       ]
     },
     {
-      "name": "HKUDS/DeepTutor",
-      "description": "DeepTutor: Lifelong Personalized Tutoring. https://deeptutor.info/.",
+      "name": "anthropics/skills",
+      "description": "Public repository for Agent Skills",
       "language": "Python",
-      "stars": 63812,
+      "stars": 201962,
       "starsApprox": false,
-      "monthlyStars": 19184,
+      "monthlyStars": 17984,
       "tags": [
-        "ai-agents",
-        "ai-tutor",
-        "clawbot",
-        "cli-tool",
-        "deepresearch",
-        "interactive-learning",
-        "learning",
-        "multi-agent-systems",
-        "rag"
+        "agent-skills"
       ],
-      "category": "其他",
-      "homepage": "http://arxiv.org/abs/2604.26962",
-      "readmeIntro": "> 🤝 We're actively recruiting maintainers! See the [Contributing Guide](CONTRIBUTING.md#join-the-team) for the roles, requirements and how to apply. > [2026.11.20] [v1.7.4](https://github.com/HKUDS/DeepTutor/releases/tag/v1.7.4) — Desktop security update for macOS and Windows. Install the new app to trust the replacement runtime signing key. > [2026.11.16] [",
-      "visuals": [
-        {
-          "url": "https://raw.githubusercontent.com/HKUDS/DeepTutor/main/assets/figs/logo/color-full.png",
-          "alt": "DeepTutor",
-          "source": "项目 README 配图",
-          "cachedUrl": "./assets/media/2233d479095f02fcdc1a.webp"
-        },
-        {
-          "url": "https://raw.githubusercontent.com/HKUDS/DeepTutor/main/assets/figs/web-dev/overview.png",
-          "alt": "DeepTutor Home and workspace navigation",
-          "source": "项目 README 配图",
-          "cachedUrl": "./assets/media/c71f96d1e593114286f7.webp"
-        },
-        {
-          "url": "https://raw.githubusercontent.com/HKUDS/DeepTutor/main/assets/figs/system/system-architecture.svg",
-          "alt": "DeepTutor system architecture",
-          "source": "项目 README 配图",
-          "cachedUrl": "./assets/media/6614693bccca6dff276f.webp"
-        }
-      ]
+      "category": "AI / Agent",
+      "homepage": "",
+      "readmeIntro": "> Note: This repository contains Anthropic's implementation of skills for Claude. For information about the Agent Skills standard, see [agentskills.io](http://agentskills.io). Skills are folders of instructions, scripts, and resources that Claude loads dynamically to improve performance on specialized tasks. Skills teach Claude how to complete specific tasks",
+      "visuals": []
     },
     {
       "name": "heygen-com/hyperframes",
       "description": "Open-source AI video editor: edit your own footage, or create and remake any video with Claude Code, Codex or the free Studio app. Write HTML, render MP4. By HeyGen.",
       "language": "TypeScript",
-      "stars": 91541,
+      "stars": 92117,
       "starsApprox": false,
-      "monthlyStars": 18066,
+      "monthlyStars": 17828,
       "tags": [
         "agent-skills",
         "ai",
@@ -428,27 +401,12 @@
       ]
     },
     {
-      "name": "anthropics/skills",
-      "description": "Public repository for Agent Skills",
-      "language": "Python",
-      "stars": 201532,
-      "starsApprox": false,
-      "monthlyStars": 17791,
-      "tags": [
-        "agent-skills"
-      ],
-      "category": "AI / Agent",
-      "homepage": "",
-      "readmeIntro": "> Note: This repository contains Anthropic's implementation of skills for Claude. For information about the Agent Skills standard, see [agentskills.io](http://agentskills.io). Skills are folders of instructions, scripts, and resources that Claude loads dynamically to improve performance on specialized tasks. Skills teach Claude how to complete specific tasks",
-      "visuals": []
-    },
-    {
       "name": "thedotmack/claude-mem",
       "description": "Persistent Context Across Sessions for Every Agent –  Captures everything your agent does during sessions, compresses it with AI, and injects relevant context back into future sessions. Works with Claude Code, OpenClaw, Codex, Gemini, Hermes, Copilot, OpenCode + More",
       "language": "TypeScript",
-      "stars": 120221,
+      "stars": 120442,
       "starsApprox": false,
-      "monthlyStars": 17228,
+      "monthlyStars": 17127,
       "tags": [
         "ai",
         "ai-agents",
@@ -496,12 +454,54 @@
       ]
     },
     {
+      "name": "HKUDS/DeepTutor",
+      "description": "DeepTutor: Lifelong Personalized Tutoring. https://deeptutor.info/.",
+      "language": "Python",
+      "stars": 64023,
+      "starsApprox": false,
+      "monthlyStars": 17009,
+      "tags": [
+        "ai-agents",
+        "ai-tutor",
+        "clawbot",
+        "cli-tool",
+        "deepresearch",
+        "interactive-learning",
+        "learning",
+        "multi-agent-systems",
+        "rag"
+      ],
+      "category": "其他",
+      "homepage": "http://arxiv.org/abs/2604.26962",
+      "readmeIntro": "> 🤝 We're actively recruiting maintainers! See the [Contributing Guide](CONTRIBUTING.md#join-the-team) for the roles, requirements and how to apply. > [2026.11.20] [v1.7.4](https://github.com/HKUDS/DeepTutor/releases/tag/v1.7.4) — Desktop security update for macOS and Windows. Install the new app to trust the replacement runtime signing key. > [2026.11.16] [",
+      "visuals": [
+        {
+          "url": "https://raw.githubusercontent.com/HKUDS/DeepTutor/main/assets/figs/logo/color-full.png",
+          "alt": "DeepTutor",
+          "source": "项目 README 配图",
+          "cachedUrl": "./assets/media/2233d479095f02fcdc1a.webp"
+        },
+        {
+          "url": "https://raw.githubusercontent.com/HKUDS/DeepTutor/main/assets/figs/web-dev/overview.png",
+          "alt": "DeepTutor Home and workspace navigation",
+          "source": "项目 README 配图",
+          "cachedUrl": "./assets/media/c71f96d1e593114286f7.webp"
+        },
+        {
+          "url": "https://raw.githubusercontent.com/HKUDS/DeepTutor/main/assets/figs/system/system-architecture.svg",
+          "alt": "DeepTutor system architecture",
+          "source": "项目 README 配图",
+          "cachedUrl": "./assets/media/6614693bccca6dff276f.webp"
+        }
+      ]
+    },
+    {
       "name": "AgriciDaniel/claude-seo",
       "description": "Universal SEO skill for Claude Code. 26 sub-skills + 19 sub-agents covering technical SEO, E-E-A-T, schema, GEO/AEO, agent readiness (Lighthouse Agentic Browsing, WebMCP, llms.txt), backlinks, local SEO, e-commerce, international SEO, Google APIs, and PDF/Excel reporting. 9 optional extensions for live SEO data.",
       "language": "Python",
-      "stars": 32888,
+      "stars": 33100,
       "starsApprox": false,
-      "monthlyStars": 10462,
+      "monthlyStars": 10084,
       "tags": [
         "ai",
         "ai-seo",
@@ -539,9 +539,9 @@
       "name": "vercel-labs/agent-browser",
       "description": "Browser automation CLI for AI agents",
       "language": "Rust",
-      "stars": 54337,
+      "stars": 54490,
       "starsApprox": false,
-      "monthlyStars": 9765,
+      "monthlyStars": 9856,
       "tags": [],
       "category": "AI / Agent",
       "homepage": "https://agent-browser.dev",
@@ -552,9 +552,9 @@
       "name": "kajisho5/ffmpeg-skill",
       "description": "Local video editor for coding agents: 42 FFmpeg tools with a machine-readable contract and an MCP server, for Claude Code, Cursor and Codex. Cut, captions, reframe, loudness, platform exports. No cloud, no API keys.",
       "language": "Python",
-      "stars": 11907,
+      "stars": 12308,
       "starsApprox": false,
-      "monthlyStars": 8708,
+      "monthlyStars": 9025,
       "tags": [
         "agent-skills",
         "ai-agents",
@@ -618,9 +618,9 @@
       "name": "Jakeschincariol/instagram-agent-skill",
       "description": "Thirteen Claude skills that run an Instagram account: Reels off 26 scored hook formulas, a viral research skill, a caption linter, and a humanizer. Free, MIT.",
       "language": "Python",
-      "stars": 9883,
+      "stars": 10152,
       "starsApprox": false,
-      "monthlyStars": 6548,
+      "monthlyStars": 6628,
       "tags": [],
       "category": "AI / Agent",
       "homepage": "",
@@ -631,9 +631,9 @@
       "name": "backnotprop/plannotator",
       "description": "The workspace to stay in the loop and on top of agents - shape, decide, plan, annotate, review code, share with team, and send all feedback to agents with one click. ",
       "language": "TypeScript",
-      "stars": 15431,
+      "stars": 15566,
       "starsApprox": false,
-      "monthlyStars": 5746,
+      "monthlyStars": 5859,
       "tags": [
         "agents",
         "claude-code",
@@ -686,9 +686,9 @@
       "name": "google-labs-code/stitch-skills",
       "description": "A library of Agent Skills designed to work with the Stitch MCP server. Each skill follows the Agent Skills open standard, for compatibility with coding agents such as Antigravity, Gemini CLI, Claude Code, Cursor.",
       "language": "TypeScript",
-      "stars": 13598,
+      "stars": 13923,
       "starsApprox": false,
-      "monthlyStars": 4912,
+      "monthlyStars": 5210,
       "tags": [
         "Skill",
         "MCP",

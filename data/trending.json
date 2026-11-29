@@ -1,5 +1,5 @@
 {
-  "collectedAt": "2026-11-28T01:30:45Z",
+  "collectedAt": "2026-11-29T01:29:34Z",
   "source": "https://github.com/trending?since=weekly",
   "sourceOriginal": "https://github.com/trending?since=weekly",
   "mode": "live",
@@ -9,9 +9,9 @@
       "name": "mvanhorn/last30days-skill",
       "description": "AI agent skill that researches any topic across Reddit, X, YouTube, HN, Polymarket, and the web - then synthesizes a grounded summary",
       "language": "Python",
-      "stars": 76380,
+      "stars": 76883,
       "starsApprox": false,
-      "weeklyStars": 5072,
+      "weeklyStars": 5043,
       "tags": [
         "agent-skills",
         "artificial-intelligence",
@@ -63,9 +63,9 @@
       "name": "kajisho5/ffmpeg-skill",
       "description": "Local video editor for coding agents: 42 FFmpeg tools with a machine-readable contract and an MCP server, for Claude Code, Cursor and Codex. Cut, captions, reframe, loudness, platform exports. No cloud, no API keys.",
       "language": "Python",
-      "stars": 11907,
+      "stars": 12308,
       "starsApprox": false,
-      "weeklyStars": 3169,
+      "weeklyStars": 3065,
       "tags": [
         "agent-skills",
         "ai-agents",
@@ -129,9 +129,9 @@
       "name": "google-labs-code/stitch-skills",
       "description": "A library of Agent Skills designed to work with the Stitch MCP server. Each skill follows the Agent Skills open standard, for compatibility with coding agents such as Antigravity, Gemini CLI, Claude Code, Cursor.",
       "language": "TypeScript",
-      "stars": 13598,
+      "stars": 13923,
       "starsApprox": false,
-      "weeklyStars": 2616,
+      "weeklyStars": 2587,
       "tags": [
         "Skill",
         "MCP",
@@ -159,9 +159,9 @@
       "name": "alibaba/open-code-review",
       "description": "Secure, fast, efficient, battle-tested at Alibaba's scale. Hybrid architecture code review tool: deterministic pipelines + LLM Agent, precise line-level comments, built-in multi-language ruleset (NPE, thread-safety, XSS, SQL injection), OpenAI & Anthropic compatible.",
       "language": "Go",
-      "stars": 56903,
+      "stars": 57087,
       "starsApprox": false,
-      "weeklyStars": 2335,
+      "weeklyStars": 2117,
       "tags": [
         "agent",
         "agent-skills",
@@ -211,9 +211,9 @@
       "name": "meta/astryx",
       "description": "An open source design system that's fully customizable and agent ready",
       "language": "TypeScript",
-      "stars": 33539,
+      "stars": 33709,
       "starsApprox": false,
-      "weeklyStars": 2306,
+      "weeklyStars": 2042,
       "tags": [
         "Design System",
         "UI",
@@ -248,9 +248,9 @@
       "name": "GoogleChrome/modern-web-guidance-src",
       "description": "Keep your coding agent up to date with the latest web best practices",
       "language": "TypeScript",
-      "stars": 11463,
+      "stars": 11627,
       "starsApprox": false,
-      "weeklyStars": 2008,
+      "weeklyStars": 1866,
       "tags": [
         "Web",
         "AI",
@@ -294,12 +294,65 @@
       ]
     },
     {
+      "name": "n8n-io/nod",
+      "description": "Open source personal agent with its own computer. It chases invoices, preps your calls and cancels trials on real websites, and asks before it acts. Runs on your machine with the model you choose. By n8n.",
+      "language": "TypeScript",
+      "stars": 4878,
+      "starsApprox": false,
+      "weeklyStars": 1695,
+      "tags": [
+        "agents",
+        "ai-agent",
+        "ai-assistant",
+        "anthropic",
+        "automation",
+        "browser-automation",
+        "computer-use",
+        "electron",
+        "llm",
+        "local-first",
+        "mcp",
+        "n8n",
+        "openai",
+        "personal-agent",
+        "personal-assistant",
+        "privacy",
+        "self-hosted",
+        "telegram-bot",
+        "typescript",
+        "whatsapp-bot"
+      ],
+      "category": "AI / Agent",
+      "homepage": "https://nod.n8n.io/",
+      "readmeIntro": "It runs on your machine with the model you choose, and asks before it acts for you. It learns about you only from your own messages, never from the pages or emails it reads.<br /> you([\"You<br/>app · Telegram · WhatsApp\"]):::pink server[\"Nod server<br/>Pi runtime · trust check<br/>Vault · memory · schedules\"]:::pink server --> workspace[\"Linux workspace<br/>",
+      "visuals": [
+        {
+          "url": "https://raw.githubusercontent.com/n8n-io/nod/main/docs/src/assets/readme/hero-dark.webp",
+          "alt": "n8n presents Nod: open source personal agent with its own computer",
+          "source": "项目 README 配图",
+          "cachedUrl": "./assets/media/a77dfd84c1e18f94dff8.webp"
+        },
+        {
+          "url": "https://raw.githubusercontent.com/n8n-io/nod/main/docs/src/assets/readme/hero.webp",
+          "alt": "n8n presents Nod: open source personal agent with its own computer",
+          "source": "项目 README 配图",
+          "cachedUrl": "./assets/media/a9ff4c7d7b3bd8f5574e.webp"
+        },
+        {
+          "url": "https://raw.githubusercontent.com/n8n-io/nod/main/docs/src/assets/readme/button-mac-dark.webp",
+          "alt": "Download for Mac",
+          "source": "项目 README 配图",
+          "cachedUrl": "./assets/media/f150dbc7088a74f97b18.webp"
+        }
+      ]
+    },
+    {
       "name": "backnotprop/plannotator",
       "description": "The workspace to stay in the loop and on top of agents - shape, decide, plan, annotate, review code, share with team, and send all feedback to agents with one click. ",
       "language": "TypeScript",
-      "stars": 15431,
+      "stars": 15566,
       "starsApprox": false,
-      "weeklyStars": 1596,
+      "weeklyStars": 1487,
       "tags": [
         "agents",
         "claude-code",
@@ -349,65 +402,12 @@
       ]
     },
     {
-      "name": "n8n-io/nod",
-      "description": "Open source personal agent with its own computer. It chases invoices, preps your calls and cancels trials on real websites, and asks before it acts. Runs on your machine with the model you choose. By n8n.",
-      "language": "TypeScript",
-      "stars": 4338,
-      "starsApprox": false,
-      "weeklyStars": 1424,
-      "tags": [
-        "agents",
-        "ai-agent",
-        "ai-assistant",
-        "anthropic",
-        "automation",
-        "browser-automation",
-        "computer-use",
-        "electron",
-        "llm",
-        "local-first",
-        "mcp",
-        "n8n",
-        "openai",
-        "personal-agent",
-        "personal-assistant",
-        "privacy",
-        "self-hosted",
-        "telegram-bot",
-        "typescript",
-        "whatsapp-bot"
-      ],
-      "category": "AI / Agent",
-      "homepage": "https://nod.n8n.io/",
-      "readmeIntro": "It runs on your machine with the model you choose, and asks before it acts for you. It learns about you only from your own messages, never from the pages or emails it reads.<br /> you([\"You<br/>app · Telegram · WhatsApp\"]):::pink server[\"Nod server<br/>Pi runtime · trust check<br/>Vault · memory · schedules\"]:::pink server --> workspace[\"Linux workspace<br/>",
-      "visuals": [
-        {
-          "url": "https://raw.githubusercontent.com/n8n-io/nod/main/docs/src/assets/readme/hero-dark.webp",
-          "alt": "n8n presents Nod: open source personal agent with its own computer",
-          "source": "项目 README 配图",
-          "cachedUrl": "./assets/media/a77dfd84c1e18f94dff8.webp"
-        },
-        {
-          "url": "https://raw.githubusercontent.com/n8n-io/nod/main/docs/src/assets/readme/hero.webp",
-          "alt": "n8n presents Nod: open source personal agent with its own computer",
-          "source": "项目 README 配图",
-          "cachedUrl": "./assets/media/a9ff4c7d7b3bd8f5574e.webp"
-        },
-        {
-          "url": "https://raw.githubusercontent.com/n8n-io/nod/main/docs/src/assets/readme/button-mac-dark.webp",
-          "alt": "Download for Mac",
-          "source": "项目 README 配图",
-          "cachedUrl": "./assets/media/f150dbc7088a74f97b18.webp"
-        }
-      ]
-    },
-    {
       "name": "we-promise/sure",
       "description": "The personal finance app for everyone (by everyone)",
       "language": "Ruby",
-      "stars": 18221,
+      "stars": 18344,
       "starsApprox": false,
-      "weeklyStars": 1375,
+      "weeklyStars": 1285,
       "tags": [
         "Finance",
         "App"
@@ -439,9 +439,9 @@
       "name": "tradermonty/claude-trading-skills",
       "description": "Claude Code skills for equity investors and traders — market analysis, technical charting, economic calendars, screeners, and trading strategy development.",
       "language": "Python",
-      "stars": 8730,
+      "stars": 8847,
       "starsApprox": false,
-      "weeklyStars": 1332,
+      "weeklyStars": 1279,
       "tags": [
         "AI",
         "Finance",
@@ -485,12 +485,46 @@
       ]
     },
     {
+      "name": "obsidianmd/obsidian-skills",
+      "description": "Teach your agent to use Obsidian and open formats including Markdown, Bases, JSON Canvas.",
+      "language": "Shell",
+      "stars": 54633,
+      "starsApprox": false,
+      "weeklyStars": 1179,
+      "tags": [
+        "agents",
+        "agentskills",
+        "bases",
+        "chatgpt",
+        "claude",
+        "claude-code",
+        "claude-skills",
+        "cli",
+        "codex",
+        "defuddle",
+        "grok-bot",
+        "hermes",
+        "jsoncanvas",
+        "knap",
+        "markdown",
+        "md",
+        "obsidian",
+        "openclaw",
+        "opencode",
+        "skills"
+      ],
+      "category": "AI / Agent",
+      "homepage": "",
+      "readmeIntro": "These skills follow the [Agent Skills specification](https://agentskills.io/specification), so they work with any agent that supports skills, including Claude Code, Claude, ChatGPT, Antigravity, Cursor, GitHub Copilot, Grok Bot, Hermes Agent, Kiro, Muse, OpenCode, and [many more](https://agentskills.io/clients). Obsidian is an official plugin for Claude, Cha",
+      "visuals": []
+    },
+    {
       "name": "dream-num/univer",
       "description": "Build your own AI office with Univer Office SDK. Bring editing, calculation, collaboration, and file processing into your product for people and AI agents. Built on an extensible open-source core.",
       "language": "TypeScript",
-      "stars": 32060,
+      "stars": 32086,
       "starsApprox": false,
-      "weeklyStars": 1280,
+      "weeklyStars": 1163,
       "tags": [
         "board",
         "collaboration",
@@ -551,12 +585,47 @@
       ]
     },
     {
+      "name": "ChromeDevTools/chrome-devtools-mcp",
+      "description": "Chrome DevTools for coding agents",
+      "language": "TypeScript",
+      "stars": 59730,
+      "starsApprox": false,
+      "weeklyStars": 1105,
+      "tags": [
+        "browser",
+        "chrome",
+        "chrome-devtools",
+        "debugging",
+        "devtools",
+        "mcp",
+        "mcp-server",
+        "puppeteer"
+      ],
+      "zhSummary": "通过 MCP 将 Chrome 开发者工具提供给 AI 编程助手，辅助网页检查、调试和问题定位。",
+      "features": [
+        "浏览器开发工具集成",
+        "MCP 接口",
+        "网页调试辅助"
+      ],
+      "audience": "用 AI 编程工具做网页开发的用户",
+      "useCase": "让编程智能体检查真实浏览器里的页面，辅助排查布局、性能和控制台错误。",
+      "featureDetails": [
+        "让编程智能体查看页面的实际渲染结果和浏览器状态。",
+        "通过 MCP 接口把 Chrome 开发工具能力提供给 AI 工具。",
+        "辅助定位性能、脚本报错、页面结构等问题，提高调试效率。"
+      ],
+      "category": "网页开发",
+      "homepage": "https://developer.chrome.com/docs/devtools/agents",
+      "readmeIntro": "Chrome DevTools for agents (chrome-devtools-mcp) lets your coding agent (such as Antigravity, Claude, Cursor or Copilot) control and inspect a live Chrome browser. It is available as a Model-Context-Protocol (MCP) server and as a [CLI][cli]. Both give your AI coding assistant access to the full power of Chrome DevTools for reliable automation, in-depth debug",
+      "visuals": []
+    },
+    {
       "name": "ag-ui-protocol/ag-ui",
       "description": "AG-UI: the Agent-User Interaction Protocol. Bring Agents into Frontend Applications.",
       "language": "TypeScript",
-      "stars": 21952,
+      "stars": 22077,
       "starsApprox": false,
-      "weeklyStars": 1185,
+      "weeklyStars": 1105,
       "tags": [
         "ag-ui-protocol",
         "agent-frontend",
@@ -602,81 +671,12 @@
       ]
     },
     {
-      "name": "ChromeDevTools/chrome-devtools-mcp",
-      "description": "Chrome DevTools for coding agents",
-      "language": "TypeScript",
-      "stars": 59634,
-      "starsApprox": false,
-      "weeklyStars": 1150,
-      "tags": [
-        "browser",
-        "chrome",
-        "chrome-devtools",
-        "debugging",
-        "devtools",
-        "mcp",
-        "mcp-server",
-        "puppeteer"
-      ],
-      "zhSummary": "通过 MCP 将 Chrome 开发者工具提供给 AI 编程助手，辅助网页检查、调试和问题定位。",
-      "features": [
-        "浏览器开发工具集成",
-        "MCP 接口",
-        "网页调试辅助"
-      ],
-      "audience": "用 AI 编程工具做网页开发的用户",
-      "useCase": "让编程智能体检查真实浏览器里的页面，辅助排查布局、性能和控制台错误。",
-      "featureDetails": [
-        "让编程智能体查看页面的实际渲染结果和浏览器状态。",
-        "通过 MCP 接口把 Chrome 开发工具能力提供给 AI 工具。",
-        "辅助定位性能、脚本报错、页面结构等问题，提高调试效率。"
-      ],
-      "category": "网页开发",
-      "homepage": "https://developer.chrome.com/docs/devtools/agents",
-      "readmeIntro": "Chrome DevTools for agents (chrome-devtools-mcp) lets your coding agent (such as Antigravity, Claude, Cursor or Copilot) control and inspect a live Chrome browser. It is available as a Model-Context-Protocol (MCP) server and as a [CLI][cli]. Both give your AI coding assistant access to the full power of Chrome DevTools for reliable automation, in-depth debug",
-      "visuals": []
-    },
-    {
-      "name": "obsidianmd/obsidian-skills",
-      "description": "Teach your agent to use Obsidian and open formats including Markdown, Bases, JSON Canvas.",
-      "language": "Shell",
-      "stars": 54341,
-      "starsApprox": false,
-      "weeklyStars": 950,
-      "tags": [
-        "agents",
-        "agentskills",
-        "bases",
-        "chatgpt",
-        "claude",
-        "claude-code",
-        "claude-skills",
-        "cli",
-        "codex",
-        "defuddle",
-        "grok-bot",
-        "hermes",
-        "jsoncanvas",
-        "knap",
-        "markdown",
-        "md",
-        "obsidian",
-        "openclaw",
-        "opencode",
-        "skills"
-      ],
-      "category": "AI / Agent",
-      "homepage": "",
-      "readmeIntro": "These skills follow the [Agent Skills specification](https://agentskills.io/specification), so they work with any agent that supports skills, including Claude Code, Claude, ChatGPT, Antigravity, Cursor, GitHub Copilot, Grok Bot, Hermes Agent, Kiro, Muse, OpenCode, and [many more](https://agentskills.io/clients). Obsidian is an official plugin for Claude, Cha",
-      "visuals": []
-    },
-    {
       "name": "pookjw/HermesEnabler",
       "description": "Enable Hermès Watch Faces on any Apple Watch devices",
       "language": "Objective-C",
-      "stars": 2581,
+      "stars": 2607,
       "starsApprox": false,
-      "weeklyStars": 296,
+      "weeklyStars": 277,
       "tags": [
         "Apple Watch",
         "工具"
