@@ -1,5 +1,5 @@
 {
-  "collectedAt": "2026-11-29T01:29:34Z",
+  "collectedAt": "2026-11-30T01:37:58Z",
   "source": "https://github.com/trending?since=weekly",
   "sourceOriginal": "https://github.com/trending?since=weekly",
   "mode": "live",
@@ -9,9 +9,9 @@
       "name": "mvanhorn/last30days-skill",
       "description": "AI agent skill that researches any topic across Reddit, X, YouTube, HN, Polymarket, and the web - then synthesizes a grounded summary",
       "language": "Python",
-      "stars": 76883,
+      "stars": 77503,
       "starsApprox": false,
-      "weeklyStars": 5043,
+      "weeklyStars": 4898,
       "tags": [
         "agent-skills",
         "artificial-intelligence",
@@ -63,9 +63,9 @@
       "name": "kajisho5/ffmpeg-skill",
       "description": "Local video editor for coding agents: 42 FFmpeg tools with a machine-readable contract and an MCP server, for Claude Code, Cursor and Codex. Cut, captions, reframe, loudness, platform exports. No cloud, no API keys.",
       "language": "Python",
-      "stars": 12308,
+      "stars": 12672,
       "starsApprox": false,
-      "weeklyStars": 3065,
+      "weeklyStars": 3016,
       "tags": [
         "agent-skills",
         "ai-agents",
@@ -113,7 +113,7 @@
         },
         {
           "url": "https://raw.githubusercontent.com/kajisho5/ffmpeg-skill/main/brand/og.png",
-          "alt": "ffmpeg-skill v4: Edit. Measure. Ship. 42 local FFmpeg tools, 12 stable; your agent does the work. A card shows final.mp4 measured:",
+          "alt": "ffmpeg-skill v4: Edit. Measure. Ship. 41 local FFmpeg tools, 12 stable; your agent does the work. A card shows final.mp4 measured:",
           "source": "项目 README 配图",
           "cachedUrl": "./assets/media/82ebe4819992c50a6f51.webp"
         },
@@ -129,9 +129,9 @@
       "name": "google-labs-code/stitch-skills",
       "description": "A library of Agent Skills designed to work with the Stitch MCP server. Each skill follows the Agent Skills open standard, for compatibility with coding agents such as Antigravity, Gemini CLI, Claude Code, Cursor.",
       "language": "TypeScript",
-      "stars": 13923,
+      "stars": 14321,
       "starsApprox": false,
-      "weeklyStars": 2587,
+      "weeklyStars": 2387,
       "tags": [
         "Skill",
         "MCP",
@@ -156,12 +156,65 @@
       "visuals": []
     },
     {
+      "name": "n8n-io/nod",
+      "description": "Open source personal agent with its own computer. It chases invoices, preps your calls and cancels trials on real websites, and asks before it acts. Runs on your machine with the model you choose. By n8n.",
+      "language": "TypeScript",
+      "stars": 5260,
+      "starsApprox": false,
+      "weeklyStars": 2065,
+      "tags": [
+        "agents",
+        "ai-agent",
+        "ai-assistant",
+        "anthropic",
+        "automation",
+        "browser-automation",
+        "computer-use",
+        "electron",
+        "llm",
+        "local-first",
+        "mcp",
+        "n8n",
+        "openai",
+        "personal-agent",
+        "personal-assistant",
+        "privacy",
+        "self-hosted",
+        "telegram-bot",
+        "typescript",
+        "whatsapp-bot"
+      ],
+      "category": "AI / Agent",
+      "homepage": "https://nod.n8n.io/",
+      "readmeIntro": "It runs on your machine with the model you choose, and asks before it acts for you. It learns about you only from your own messages, never from the pages or emails it reads.<br /> you([\"You<br/>app · Telegram · WhatsApp\"]):::pink server[\"Nod server<br/>Pi runtime · trust check<br/>Vault · memory · schedules\"]:::pink server --> workspace[\"Linux workspace<br/>",
+      "visuals": [
+        {
+          "url": "https://raw.githubusercontent.com/n8n-io/nod/main/docs/src/assets/readme/hero-dark.webp",
+          "alt": "n8n presents Nod: open source personal agent with its own computer",
+          "source": "项目 README 配图",
+          "cachedUrl": "./assets/media/a77dfd84c1e18f94dff8.webp"
+        },
+        {
+          "url": "https://raw.githubusercontent.com/n8n-io/nod/main/docs/src/assets/readme/hero.webp",
+          "alt": "n8n presents Nod: open source personal agent with its own computer",
+          "source": "项目 README 配图",
+          "cachedUrl": "./assets/media/a9ff4c7d7b3bd8f5574e.webp"
+        },
+        {
+          "url": "https://raw.githubusercontent.com/n8n-io/nod/main/docs/src/assets/readme/button-mac-dark.webp",
+          "alt": "Download for Mac",
+          "source": "项目 README 配图",
+          "cachedUrl": "./assets/media/f150dbc7088a74f97b18.webp"
+        }
+      ]
+    },
+    {
       "name": "alibaba/open-code-review",
       "description": "Secure, fast, efficient, battle-tested at Alibaba's scale. Hybrid architecture code review tool: deterministic pipelines + LLM Agent, precise line-level comments, built-in multi-language ruleset (NPE, thread-safety, XSS, SQL injection), OpenAI & Anthropic compatible.",
       "language": "Go",
-      "stars": 57087,
+      "stars": 57248,
       "starsApprox": false,
-      "weeklyStars": 2117,
+      "weeklyStars": 1958,
       "tags": [
         "agent",
         "agent-skills",
@@ -211,9 +264,9 @@
       "name": "meta/astryx",
       "description": "An open source design system that's fully customizable and agent ready",
       "language": "TypeScript",
-      "stars": 33709,
+      "stars": 33880,
       "starsApprox": false,
-      "weeklyStars": 2042,
+      "weeklyStars": 1803,
       "tags": [
         "Design System",
         "UI",
@@ -248,9 +301,9 @@
       "name": "GoogleChrome/modern-web-guidance-src",
       "description": "Keep your coding agent up to date with the latest web best practices",
       "language": "TypeScript",
-      "stars": 11627,
+      "stars": 11778,
       "starsApprox": false,
-      "weeklyStars": 1866,
+      "weeklyStars": 1662,
       "tags": [
         "Web",
         "AI",
@@ -294,65 +347,46 @@
       ]
     },
     {
-      "name": "n8n-io/nod",
-      "description": "Open source personal agent with its own computer. It chases invoices, preps your calls and cancels trials on real websites, and asks before it acts. Runs on your machine with the model you choose. By n8n.",
-      "language": "TypeScript",
-      "stars": 4878,
+      "name": "obsidianmd/obsidian-skills",
+      "description": "Teach your agent to use Obsidian and open formats including Markdown, Bases, JSON Canvas.",
+      "language": "Shell",
+      "stars": 55051,
       "starsApprox": false,
-      "weeklyStars": 1695,
+      "weeklyStars": 1465,
       "tags": [
         "agents",
-        "ai-agent",
-        "ai-assistant",
-        "anthropic",
-        "automation",
-        "browser-automation",
-        "computer-use",
-        "electron",
-        "llm",
-        "local-first",
-        "mcp",
-        "n8n",
-        "openai",
-        "personal-agent",
-        "personal-assistant",
-        "privacy",
-        "self-hosted",
-        "telegram-bot",
-        "typescript",
-        "whatsapp-bot"
+        "agentskills",
+        "bases",
+        "chatgpt",
+        "claude",
+        "claude-code",
+        "claude-skills",
+        "cli",
+        "codex",
+        "defuddle",
+        "grok-bot",
+        "hermes",
+        "jsoncanvas",
+        "knap",
+        "markdown",
+        "md",
+        "obsidian",
+        "openclaw",
+        "opencode",
+        "skills"
       ],
       "category": "AI / Agent",
-      "homepage": "https://nod.n8n.io/",
-      "readmeIntro": "It runs on your machine with the model you choose, and asks before it acts for you. It learns about you only from your own messages, never from the pages or emails it reads.<br /> you([\"You<br/>app · Telegram · WhatsApp\"]):::pink server[\"Nod server<br/>Pi runtime · trust check<br/>Vault · memory · schedules\"]:::pink server --> workspace[\"Linux workspace<br/>",
-      "visuals": [
-        {
-          "url": "https://raw.githubusercontent.com/n8n-io/nod/main/docs/src/assets/readme/hero-dark.webp",
-          "alt": "n8n presents Nod: open source personal agent with its own computer",
-          "source": "项目 README 配图",
-          "cachedUrl": "./assets/media/a77dfd84c1e18f94dff8.webp"
-        },
-        {
-          "url": "https://raw.githubusercontent.com/n8n-io/nod/main/docs/src/assets/readme/hero.webp",
-          "alt": "n8n presents Nod: open source personal agent with its own computer",
-          "source": "项目 README 配图",
-          "cachedUrl": "./assets/media/a9ff4c7d7b3bd8f5574e.webp"
-        },
-        {
-          "url": "https://raw.githubusercontent.com/n8n-io/nod/main/docs/src/assets/readme/button-mac-dark.webp",
-          "alt": "Download for Mac",
-          "source": "项目 README 配图",
-          "cachedUrl": "./assets/media/f150dbc7088a74f97b18.webp"
-        }
-      ]
+      "homepage": "",
+      "readmeIntro": "These skills follow the [Agent Skills specification](https://agentskills.io/specification), so they work with any agent that supports skills, including Claude Code, Claude, ChatGPT, Antigravity, Cursor, GitHub Copilot, Grok Bot, Hermes Agent, Kiro, Muse, OpenCode, and [many more](https://agentskills.io/clients). Obsidian is an official plugin for Claude, Cha",
+      "visuals": []
     },
     {
       "name": "backnotprop/plannotator",
       "description": "The workspace to stay in the loop and on top of agents - shape, decide, plan, annotate, review code, share with team, and send all feedback to agents with one click. ",
       "language": "TypeScript",
-      "stars": 15566,
+      "stars": 15701,
       "starsApprox": false,
-      "weeklyStars": 1487,
+      "weeklyStars": 1370,
       "tags": [
         "agents",
         "claude-code",
@@ -402,46 +436,12 @@
       ]
     },
     {
-      "name": "we-promise/sure",
-      "description": "The personal finance app for everyone (by everyone)",
-      "language": "Ruby",
-      "stars": 18344,
-      "starsApprox": false,
-      "weeklyStars": 1285,
-      "tags": [
-        "Finance",
-        "App"
-      ],
-      "zhSummary": "开源个人财务管理应用，旨在帮助个人更集中地管理自己的财务信息。",
-      "features": [
-        "个人财务管理",
-        "开源应用"
-      ],
-      "audience": "想自行部署财务管理软件的用户",
-      "useCase": "自行部署个人财务管理工具，集中查看收支、资产和财务信息。",
-      "featureDetails": [
-        "在一个界面里管理个人财务相关信息，便于集中回顾。",
-        "代码开放，适合有部署条件的用户研究自托管方案。"
-      ],
-      "category": "生活工具",
-      "homepage": "https://sure.am",
-      "readmeIntro": "involved: [Discord](https://discord.gg/36ZGBsxYEK) • [Website](https://sure.am) • [Issues](https://github.com/we-promise/sure/issues)</b> > This repository is a community fork of the now-abandoned Maybe Finance project. <br /> > Learn more in their [final release](https://github.com/maybe-finance/maybe/releases/tag/v0.6.0) doc. The [Maybe Finance](https://gi",
-      "visuals": [
-        {
-          "url": "https://raw.githubusercontent.com/we-promise/sure/main/docs/screenshots/dashboard-light.webp",
-          "alt": "The Sure dashboard in two columns (cashflow, net worth, spending and outflows) beside the AI assistant answering a question about ",
-          "source": "项目 README 配图",
-          "cachedUrl": "./assets/media/fdd52c0f390c3bee3e98.webp"
-        }
-      ]
-    },
-    {
       "name": "tradermonty/claude-trading-skills",
       "description": "Claude Code skills for equity investors and traders — market analysis, technical charting, economic calendars, screeners, and trading strategy development.",
       "language": "Python",
-      "stars": 8847,
+      "stars": 9067,
       "starsApprox": false,
-      "weeklyStars": 1279,
+      "weeklyStars": 1220,
       "tags": [
         "AI",
         "Finance",
@@ -485,46 +485,46 @@
       ]
     },
     {
-      "name": "obsidianmd/obsidian-skills",
-      "description": "Teach your agent to use Obsidian and open formats including Markdown, Bases, JSON Canvas.",
-      "language": "Shell",
-      "stars": 54633,
+      "name": "we-promise/sure",
+      "description": "The personal finance app for everyone (by everyone)",
+      "language": "Ruby",
+      "stars": 18458,
       "starsApprox": false,
-      "weeklyStars": 1179,
+      "weeklyStars": 1190,
       "tags": [
-        "agents",
-        "agentskills",
-        "bases",
-        "chatgpt",
-        "claude",
-        "claude-code",
-        "claude-skills",
-        "cli",
-        "codex",
-        "defuddle",
-        "grok-bot",
-        "hermes",
-        "jsoncanvas",
-        "knap",
-        "markdown",
-        "md",
-        "obsidian",
-        "openclaw",
-        "opencode",
-        "skills"
+        "Finance",
+        "App"
       ],
-      "category": "AI / Agent",
-      "homepage": "",
-      "readmeIntro": "These skills follow the [Agent Skills specification](https://agentskills.io/specification), so they work with any agent that supports skills, including Claude Code, Claude, ChatGPT, Antigravity, Cursor, GitHub Copilot, Grok Bot, Hermes Agent, Kiro, Muse, OpenCode, and [many more](https://agentskills.io/clients). Obsidian is an official plugin for Claude, Cha",
-      "visuals": []
+      "zhSummary": "开源个人财务管理应用，旨在帮助个人更集中地管理自己的财务信息。",
+      "features": [
+        "个人财务管理",
+        "开源应用"
+      ],
+      "audience": "想自行部署财务管理软件的用户",
+      "useCase": "自行部署个人财务管理工具，集中查看收支、资产和财务信息。",
+      "featureDetails": [
+        "在一个界面里管理个人财务相关信息，便于集中回顾。",
+        "代码开放，适合有部署条件的用户研究自托管方案。"
+      ],
+      "category": "生活工具",
+      "homepage": "https://sure.am",
+      "readmeIntro": "involved: [Discord](https://discord.gg/36ZGBsxYEK) • [Website](https://sure.am) • [Issues](https://github.com/we-promise/sure/issues)</b> > This repository is a community fork of the now-abandoned Maybe Finance project. <br /> > Learn more in their [final release](https://github.com/maybe-finance/maybe/releases/tag/v0.6.0) doc. The [Maybe Finance](https://gi",
+      "visuals": [
+        {
+          "url": "https://raw.githubusercontent.com/we-promise/sure/main/docs/screenshots/dashboard-light.webp",
+          "alt": "The Sure dashboard in two columns (cashflow, net worth, spending and outflows) beside the AI assistant answering a question about ",
+          "source": "项目 README 配图",
+          "cachedUrl": "./assets/media/fdd52c0f390c3bee3e98.webp"
+        }
+      ]
     },
     {
       "name": "dream-num/univer",
       "description": "Build your own AI office with Univer Office SDK. Bring editing, calculation, collaboration, and file processing into your product for people and AI agents. Built on an extensible open-source core.",
       "language": "TypeScript",
-      "stars": 32086,
+      "stars": 32152,
       "starsApprox": false,
-      "weeklyStars": 1163,
+      "weeklyStars": 1068,
       "tags": [
         "board",
         "collaboration",
@@ -588,9 +588,9 @@
       "name": "ChromeDevTools/chrome-devtools-mcp",
       "description": "Chrome DevTools for coding agents",
       "language": "TypeScript",
-      "stars": 59730,
+      "stars": 59836,
       "starsApprox": false,
-      "weeklyStars": 1105,
+      "weeklyStars": 1061,
       "tags": [
         "browser",
         "chrome",
@@ -623,9 +623,9 @@
       "name": "ag-ui-protocol/ag-ui",
       "description": "AG-UI: the Agent-User Interaction Protocol. Bring Agents into Frontend Applications.",
       "language": "TypeScript",
-      "stars": 22077,
+      "stars": 22172,
       "starsApprox": false,
-      "weeklyStars": 1105,
+      "weeklyStars": 1035,
       "tags": [
         "ag-ui-protocol",
         "agent-frontend",
@@ -674,9 +674,9 @@
       "name": "pookjw/HermesEnabler",
       "description": "Enable Hermès Watch Faces on any Apple Watch devices",
       "language": "Objective-C",
-      "stars": 2607,
+      "stars": 2640,
       "starsApprox": false,
-      "weeklyStars": 277,
+      "weeklyStars": 251,
       "tags": [
         "Apple Watch",
         "工具"

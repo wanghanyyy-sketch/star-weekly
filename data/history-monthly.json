@@ -781,5 +781,106 @@
         "monthlyStars": 5210
       }
     ]
+  },
+  {
+    "date": "2026-11-30",
+    "collectedAt": "2026-11-30T01:38:08Z",
+    "repos": [
+      {
+        "name": "pingdotgg/t3code",
+        "stars": 83952,
+        "monthlyStars": 52556
+      },
+      {
+        "name": "Ebony-Vinyl/dsh-our-free-model",
+        "stars": 90680,
+        "monthlyStars": 43076
+      },
+      {
+        "name": "cloudflare/security-audit-skill",
+        "stars": 80116,
+        "monthlyStars": 27928
+      },
+      {
+        "name": "pbakaus/impeccable",
+        "stars": 119001,
+        "monthlyStars": 24980
+      },
+      {
+        "name": "sherlock-project/sherlock",
+        "stars": 119283,
+        "monthlyStars": 24380
+      },
+      {
+        "name": "elementalsouls/Claude-BugHunter",
+        "stars": 28643,
+        "monthlyStars": 22883
+      },
+      {
+        "name": "milind-soni/OpenMausBot",
+        "stars": 29093,
+        "monthlyStars": 22104
+      },
+      {
+        "name": "Nutlope/hallmark",
+        "stars": 62989,
+        "monthlyStars": 21544
+      },
+      {
+        "name": "yetone/magpie",
+        "stars": 43258,
+        "monthlyStars": 18389
+      },
+      {
+        "name": "anthropics/skills",
+        "stars": 202351,
+        "monthlyStars": 18120
+      },
+      {
+        "name": "heygen-com/hyperframes",
+        "stars": 92739,
+        "monthlyStars": 17617
+      },
+      {
+        "name": "thedotmack/claude-mem",
+        "stars": 120668,
+        "monthlyStars": 16982
+      },
+      {
+        "name": "HKUDS/DeepTutor",
+        "stars": 64296,
+        "monthlyStars": 15346
+      },
+      {
+        "name": "vercel-labs/agent-browser",
+        "stars": 54653,
+        "monthlyStars": 9951
+      },
+      {
+        "name": "AgriciDaniel/claude-seo",
+        "stars": 33320,
+        "monthlyStars": 9620
+      },
+      {
+        "name": "kajisho5/ffmpeg-skill",
+        "stars": 12672,
+        "monthlyStars": 8756
+      },
+      {
+        "name": "Jakeschincariol/instagram-agent-skill",
+        "stars": 10417,
+        "monthlyStars": 6697
+      },
+      {
+        "name": "backnotprop/plannotator",
+        "stars": 15701,
+        "monthlyStars": 5980
+      },
+      {
+        "name": "google-labs-code/stitch-skills",
+        "stars": 14321,
+        "monthlyStars": 5529
+      }
+    ]
   }
 ]

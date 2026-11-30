@@ -1,5 +1,5 @@
 {
-  "collectedAt": "2026-11-29T01:29:46Z",
+  "collectedAt": "2026-11-30T01:38:08Z",
   "source": "https://github.com/trending?since=monthly",
   "sourceOriginal": "https://github.com/trending?since=monthly",
   "mode": "live",
@@ -9,9 +9,9 @@
       "name": "pingdotgg/t3code",
       "description": "The best way to control Claude Code, Codex and more from any computer or phone",
       "language": "TypeScript",
-      "stars": 83013,
+      "stars": 83952,
       "starsApprox": false,
-      "monthlyStars": 52086,
+      "monthlyStars": 52556,
       "tags": [
         "agent-orchestration",
         "agents",
@@ -44,9 +44,9 @@
       "name": "Ebony-Vinyl/dsh-our-free-model",
       "description": "在 dsh 里装上这个插件即可，无需登录、注册或填 API Key，就能使用包括 DeepSeek V4.1 Flash、Kimi K3 在内的前沿模型——完全免费，不限量。 All you do is install this plugin in dsh: no login, no sign-up, no API key — the frontier models are just there, DeepSeek V4.1 Flash and Kimi K3 among them. Completely free, with no usage cap.",
       "language": "JavaScript",
-      "stars": 89811,
+      "stars": 90680,
       "starsApprox": false,
-      "monthlyStars": 44500,
+      "monthlyStars": 43076,
       "tags": [
         "ai-agents",
         "deepseek",
@@ -61,7 +61,7 @@
       ],
       "category": "其他",
       "homepage": "",
-      "readmeIntro": "> Install the plugin in dsh to use the free lane without signing in, creating an 被判定为「已声明但不路由」的模型不出现在任何分组中——它们仅在设置页的「不在选择器中」分组保留记录， 仓库现在提供两个入口：下文安装的是 DSH 插件；packages/standalone 是 独立服务默认使用 ~/.our-free-model 和端口 18900，拥有自己的 API Key， Chat Completions、Responses API，以及独立网页管理（概览、模型、用量、聚合渠道、路由、 启动、参数与验证见 [独立服务说明](packages/standalone/README.md)。 > ⚠️ 不要安装 npm 上那个裸名的",
+      "readmeIntro": "> Install the plugin in dsh to use the free lane without signing in, creating an > 版本号由 shields.io 实时读取最新 Release，发版后本节无需修改。macOS 包单独发在 -macos-unofficial Release 里，首次启动需放行 Gatekeeper，见[安装说明](docs/install.md#桌面安装包macos社区构建)。 dsh-our-free-model 是 DeepSeek Harness（dsh）的一个模型 provider 插件。装上之后，输入框的模型选择器里会多出几组模型，其中免费车道不需要账号、Key 或后台配额。 插件以纯挂载方式运行：不改内核，没有构建步骤，零运行时依赖。",
       "visuals": [
         {
           "url": "https://raw.githubusercontent.com/Ebony-Vinyl/dsh-our-free-model/main/icon.svg",
@@ -87,9 +87,9 @@
       "name": "cloudflare/security-audit-skill",
       "description": "A coding-agent skill for multi-phase security audits with independently verified, machine-readable findings",
       "language": "JavaScript",
-      "stars": 79665,
+      "stars": 80116,
       "starsApprox": false,
-      "monthlyStars": 28876,
+      "monthlyStars": 27928,
       "tags": [],
       "category": "AI / Agent",
       "homepage": "",
@@ -100,9 +100,9 @@
       "name": "pbakaus/impeccable",
       "description": "The design vocabulary for your coding agent. Steer with polish and bolder, review with critique and audit, catch AI slop before it ships.",
       "language": "Rust",
-      "stars": 118550,
+      "stars": 119001,
       "starsApprox": false,
-      "monthlyStars": 27494,
+      "monthlyStars": 24980,
       "tags": [
         "agent-skills",
         "ai",
@@ -132,9 +132,9 @@
       "name": "sherlock-project/sherlock",
       "description": "Hunt down social media accounts by username across social networks",
       "language": "Python",
-      "stars": 118929,
+      "stars": 119283,
       "starsApprox": false,
-      "monthlyStars": 24113,
+      "monthlyStars": 24380,
       "tags": [
         "cli",
         "cti",
@@ -172,12 +172,61 @@
       ]
     },
     {
+      "name": "elementalsouls/Claude-BugHunter",
+      "description": "A Claude Code skill bundle for bug hunting and external red-team work - 85 skills, 16 slash commands, 681 disclosed-report patterns curated across 24 core vulnerability classes, plus enterprise identity + infrastructure attack matrices.",
+      "language": "Python",
+      "stars": 28643,
+      "starsApprox": false,
+      "monthlyStars": 22883,
+      "tags": [
+        "ai-security",
+        "anthropic",
+        "application-security",
+        "bug-bounty",
+        "bugbounty",
+        "bugcrowd",
+        "claude",
+        "claude-code",
+        "claude-skills",
+        "ethical-hacking",
+        "hackerone",
+        "offensive-security",
+        "pentesting",
+        "red-team",
+        "security-tools",
+        "web-security"
+      ],
+      "category": "AI / Agent",
+      "homepage": "https://elementalsouls.github.io/Claude-BugHunter/",
+      "readmeIntro": "> A self-contained Claude skill bundle for bug hunting and external red-team work · 85 skills · 16 slash commands · 681 disclosed-report patterns (608 now individually cited & auditable) across 24 core vulnerability classes · enterprise identity + infrastructure attack matrices · engagement-folder scaffolding · Burp MCP integration · battle-tested across aut",
+      "visuals": [
+        {
+          "url": "https://raw.githubusercontent.com/elementalsouls/Claude-BugHunter/main/assets/sponsors/apismart-light.png",
+          "alt": "ApiSmart",
+          "source": "项目 README 配图",
+          "cachedUrl": "./assets/media/66acf93b6adf556cac25.webp"
+        },
+        {
+          "url": "https://raw.githubusercontent.com/elementalsouls/Claude-BugHunter/main/assets/sponsors/tw360-light.svg",
+          "alt": "ThreatWatch360",
+          "source": "项目 README 配图",
+          "cachedUrl": "./assets/media/eb14374e28ab75dd75a8.webp"
+        },
+        {
+          "url": "https://raw.githubusercontent.com/elementalsouls/Claude-BugHunter/main/assets/banner-v2.svg",
+          "alt": "claude-bughunter banner",
+          "source": "项目 README 配图",
+          "cachedUrl": "./assets/media/abb4436f565ff626f2e2.webp"
+        }
+      ]
+    },
+    {
       "name": "milind-soni/OpenMausBot",
       "description": "Open-source Grok Bot alternative with a virtual machine that bots can use",
       "language": "TypeScript",
-      "stars": 28829,
+      "stars": 29093,
       "starsApprox": false,
-      "monthlyStars": 23013,
+      "monthlyStars": 22104,
       "tags": [
         "ai-agents",
         "claude-code",
@@ -219,9 +268,9 @@
       "name": "Nutlope/hallmark",
       "description": "Anti-AI-slop design skill for Claude Code, Cursor, and Codex.",
       "language": "CSS",
-      "stars": 62538,
+      "stars": 62989,
       "starsApprox": false,
-      "monthlyStars": 22657,
+      "monthlyStars": 21544,
       "tags": [],
       "category": "AI / Agent",
       "homepage": "https://www.usehallmark.com/",
@@ -248,61 +297,12 @@
       ]
     },
     {
-      "name": "elementalsouls/Claude-BugHunter",
-      "description": "A Claude Code skill bundle for bug hunting and external red-team work - 85 skills, 16 slash commands, 681 disclosed-report patterns curated across 24 core vulnerability classes, plus enterprise identity + infrastructure attack matrices.",
-      "language": "Python",
-      "stars": 27367,
-      "starsApprox": false,
-      "monthlyStars": 21662,
-      "tags": [
-        "ai-security",
-        "anthropic",
-        "application-security",
-        "bug-bounty",
-        "bugbounty",
-        "bugcrowd",
-        "claude",
-        "claude-code",
-        "claude-skills",
-        "ethical-hacking",
-        "hackerone",
-        "offensive-security",
-        "pentesting",
-        "red-team",
-        "security-tools",
-        "web-security"
-      ],
-      "category": "AI / Agent",
-      "homepage": "https://elementalsouls.github.io/Claude-BugHunter/",
-      "readmeIntro": "> A self-contained Claude skill bundle for bug hunting and external red-team work · 85 skills · 16 slash commands · 681 disclosed-report patterns (433 now individually cited & auditable) across 24 core vulnerability classes · enterprise identity + infrastructure attack matrices · engagement-folder scaffolding · Burp MCP integration · battle-tested across aut",
-      "visuals": [
-        {
-          "url": "https://raw.githubusercontent.com/elementalsouls/Claude-BugHunter/main/assets/sponsors/apismart-light.png",
-          "alt": "ApiSmart",
-          "source": "项目 README 配图",
-          "cachedUrl": "./assets/media/66acf93b6adf556cac25.webp"
-        },
-        {
-          "url": "https://raw.githubusercontent.com/elementalsouls/Claude-BugHunter/main/assets/sponsors/tw360-light.svg",
-          "alt": "ThreatWatch360",
-          "source": "项目 README 配图",
-          "cachedUrl": "./assets/media/eb14374e28ab75dd75a8.webp"
-        },
-        {
-          "url": "https://raw.githubusercontent.com/elementalsouls/Claude-BugHunter/main/assets/banner-v2.svg",
-          "alt": "claude-bughunter banner",
-          "source": "项目 README 配图",
-          "cachedUrl": "./assets/media/abb4436f565ff626f2e2.webp"
-        }
-      ]
-    },
-    {
       "name": "yetone/magpie",
       "description": "Pool every plan you pay for — Claude, ChatGPT, Copilot, GLM Coding Plan, Kimi Code and more — and use them in any agent: Claude Code, Codex, Claude Desktop… When one runs out, the next takes over.",
       "language": "Go",
-      "stars": 42905,
+      "stars": 43258,
       "starsApprox": false,
-      "monthlyStars": 18815,
+      "monthlyStars": 18389,
       "tags": [
         "ai-agents",
         "chatgpt",
@@ -348,9 +348,9 @@
       "name": "anthropics/skills",
       "description": "Public repository for Agent Skills",
       "language": "Python",
-      "stars": 201962,
+      "stars": 202351,
       "starsApprox": false,
-      "monthlyStars": 17984,
+      "monthlyStars": 18120,
       "tags": [
         "agent-skills"
       ],
@@ -363,9 +363,9 @@
       "name": "heygen-com/hyperframes",
       "description": "Open-source AI video editor: edit your own footage, or create and remake any video with Claude Code, Codex or the free Studio app. Write HTML, render MP4. By HeyGen.",
       "language": "TypeScript",
-      "stars": 92117,
+      "stars": 92739,
       "starsApprox": false,
-      "monthlyStars": 17828,
+      "monthlyStars": 17617,
       "tags": [
         "agent-skills",
         "ai",
@@ -404,9 +404,9 @@
       "name": "thedotmack/claude-mem",
       "description": "Persistent Context Across Sessions for Every Agent –  Captures everything your agent does during sessions, compresses it with AI, and injects relevant context back into future sessions. Works with Claude Code, OpenClaw, Codex, Gemini, Hermes, Copilot, OpenCode + More",
       "language": "TypeScript",
-      "stars": 120442,
+      "stars": 120668,
       "starsApprox": false,
-      "monthlyStars": 17127,
+      "monthlyStars": 16982,
       "tags": [
         "ai",
         "ai-agents",
@@ -457,9 +457,9 @@
       "name": "HKUDS/DeepTutor",
       "description": "DeepTutor: Lifelong Personalized Tutoring. https://deeptutor.info/.",
       "language": "Python",
-      "stars": 64023,
+      "stars": 64296,
       "starsApprox": false,
-      "monthlyStars": 17009,
+      "monthlyStars": 15346,
       "tags": [
         "ai-agents",
         "ai-tutor",
@@ -496,12 +496,25 @@
       ]
     },
     {
+      "name": "vercel-labs/agent-browser",
+      "description": "Browser automation CLI for AI agents",
+      "language": "Rust",
+      "stars": 54653,
+      "starsApprox": false,
+      "monthlyStars": 9951,
+      "tags": [],
+      "category": "AI / Agent",
+      "homepage": "https://agent-browser.dev",
+      "readmeIntro": "Browser automation for AI agents: open pages, read them as an accessibility tree, and act on elements from the shell. agent-browser is a native Rust CLI that gives an AI agent a browser it can drive one command at a time. snapshot returns the page as compact text with a ref such as @e1 for each element. The agent acts on a ref, reads the page again to check ",
+      "visuals": []
+    },
+    {
       "name": "AgriciDaniel/claude-seo",
       "description": "Universal SEO skill for Claude Code. 26 sub-skills + 19 sub-agents covering technical SEO, E-E-A-T, schema, GEO/AEO, agent readiness (Lighthouse Agentic Browsing, WebMCP, llms.txt), backlinks, local SEO, e-commerce, international SEO, Google APIs, and PDF/Excel reporting. 9 optional extensions for live SEO data.",
       "language": "Python",
-      "stars": 33100,
+      "stars": 33320,
       "starsApprox": false,
-      "monthlyStars": 10084,
+      "monthlyStars": 9620,
       "tags": [
         "ai",
         "ai-seo",
@@ -536,25 +549,12 @@
       ]
     },
     {
-      "name": "vercel-labs/agent-browser",
-      "description": "Browser automation CLI for AI agents",
-      "language": "Rust",
-      "stars": 54490,
-      "starsApprox": false,
-      "monthlyStars": 9856,
-      "tags": [],
-      "category": "AI / Agent",
-      "homepage": "https://agent-browser.dev",
-      "readmeIntro": "Browser automation for AI agents: open pages, read them as an accessibility tree, and act on elements from the shell. agent-browser is a native Rust CLI that gives an AI agent a browser it can drive one command at a time. snapshot returns the page as compact text with a ref such as @e1 for each element. The agent acts on a ref, reads the page again to check ",
-      "visuals": []
-    },
-    {
       "name": "kajisho5/ffmpeg-skill",
       "description": "Local video editor for coding agents: 42 FFmpeg tools with a machine-readable contract and an MCP server, for Claude Code, Cursor and Codex. Cut, captions, reframe, loudness, platform exports. No cloud, no API keys.",
       "language": "Python",
-      "stars": 12308,
+      "stars": 12672,
       "starsApprox": false,
-      "monthlyStars": 9025,
+      "monthlyStars": 8756,
       "tags": [
         "agent-skills",
         "ai-agents",
@@ -602,7 +602,7 @@
         },
         {
           "url": "https://raw.githubusercontent.com/kajisho5/ffmpeg-skill/main/brand/og.png",
-          "alt": "ffmpeg-skill v4: Edit. Measure. Ship. 42 local FFmpeg tools, 12 stable; your agent does the work. A card shows final.mp4 measured:",
+          "alt": "ffmpeg-skill v4: Edit. Measure. Ship. 41 local FFmpeg tools, 12 stable; your agent does the work. A card shows final.mp4 measured:",
           "source": "项目 README 配图",
           "cachedUrl": "./assets/media/82ebe4819992c50a6f51.webp"
         },
@@ -618,9 +618,9 @@
       "name": "Jakeschincariol/instagram-agent-skill",
       "description": "Thirteen Claude skills that run an Instagram account: Reels off 26 scored hook formulas, a viral research skill, a caption linter, and a humanizer. Free, MIT.",
       "language": "Python",
-      "stars": 10152,
+      "stars": 10417,
       "starsApprox": false,
-      "monthlyStars": 6628,
+      "monthlyStars": 6697,
       "tags": [],
       "category": "AI / Agent",
       "homepage": "",
@@ -631,9 +631,9 @@
       "name": "backnotprop/plannotator",
       "description": "The workspace to stay in the loop and on top of agents - shape, decide, plan, annotate, review code, share with team, and send all feedback to agents with one click. ",
       "language": "TypeScript",
-      "stars": 15566,
+      "stars": 15701,
       "starsApprox": false,
-      "monthlyStars": 5859,
+      "monthlyStars": 5980,
       "tags": [
         "agents",
         "claude-code",
@@ -686,9 +686,9 @@
       "name": "google-labs-code/stitch-skills",
       "description": "A library of Agent Skills designed to work with the Stitch MCP server. Each skill follows the Agent Skills open standard, for compatibility with coding agents such as Antigravity, Gemini CLI, Claude Code, Cursor.",
       "language": "TypeScript",
-      "stars": 13923,
+      "stars": 14321,
       "starsApprox": false,
-      "monthlyStars": 5210,
+      "monthlyStars": 5529,
       "tags": [
         "Skill",
         "MCP",
