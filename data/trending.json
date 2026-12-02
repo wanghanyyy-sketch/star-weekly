@@ -1,5 +1,5 @@
 {
-  "collectedAt": "2026-12-01T02:07:39Z",
+  "collectedAt": "2026-12-02T02:31:11Z",
   "source": "https://github.com/trending?since=weekly",
   "sourceOriginal": "https://github.com/trending?since=weekly",
   "mode": "live",
@@ -9,9 +9,9 @@
       "name": "mvanhorn/last30days-skill",
       "description": "AI agent skill that researches any topic across Reddit, X, YouTube, HN, Polymarket, and the web - then synthesizes a grounded summary",
       "language": "Python",
-      "stars": 78263,
+      "stars": 78994,
       "starsApprox": false,
-      "weeklyStars": 4887,
+      "weeklyStars": 4939,
       "tags": [
         "agent-skills",
         "artificial-intelligence",
@@ -49,7 +49,7 @@
       ],
       "category": "AI / Agent",
       "homepage": "",
-      "readmeIntro": "English | [Français](README.fr.md) | [Deutsch](README.de.md) | [Español](README.es.md) | [Português (Brasil)](README.pt-BR.md) | [日本語](README.ja.md) | [简体中文](README.zh-CN.md) | [العربية](README.ar.md) | [فارسی](README.fa.md) | [Türkçe](README.tr.md) | [Tiếng Việt](README.vi.md) | [Русский](README.ru.md) This README tracks the current v4 pipeline. The runtime",
+      "readmeIntro": "English | [Français](README.fr.md) | [Deutsch](README.de.md) | [Español](README.es.md) | [Português (Brasil)](README.pt-BR.md) | [日本語](README.ja.md) | [简体中文](README.zh-CN.md) | [العربية](README.ar.md) | [فارسی](README.fa.md) | [Türkçe](README.tr.md) | [Tiếng Việt](README.vi.md) | [Русский](README.ru.md) | [Українська](README.uk.md) This README tracks the cur",
       "visuals": [
         {
           "url": "https://raw.githubusercontent.com/mvanhorn/last30days-skill/main/media/pr-assets/last30days-ad.gif",
@@ -63,9 +63,9 @@
       "name": "kajisho5/ffmpeg-skill",
       "description": "Local video editor for coding agents: 42 FFmpeg tools with a machine-readable contract and an MCP server, for Claude Code, Cursor and Codex. Cut, captions, reframe, loudness, platform exports. No cloud, no API keys.",
       "language": "Python",
-      "stars": 13053,
+      "stars": 13412,
       "starsApprox": false,
-      "weeklyStars": 2904,
+      "weeklyStars": 2804,
       "tags": [
         "agent-skills",
         "ai-agents",
@@ -129,9 +129,9 @@
       "name": "google-labs-code/stitch-skills",
       "description": "A library of Agent Skills designed to work with the Stitch MCP server. Each skill follows the Agent Skills open standard, for compatibility with coding agents such as Antigravity, Gemini CLI, Claude Code, Cursor.",
       "language": "TypeScript",
-      "stars": 14890,
+      "stars": 15312,
       "starsApprox": false,
-      "weeklyStars": 2555,
+      "weeklyStars": 2622,
       "tags": [
         "Skill",
         "MCP",
@@ -152,16 +152,16 @@
       ],
       "category": "AI / Agent",
       "homepage": "https://stitch.withgoogle.com/docs/mcp/setup",
-      "readmeIntro": "A collection of agent skills and plugins for [Google Stitch](https://stitch.withgoogle.com), following the [Agent Skills](https://agentskills.io) open standard. Compatible with coding agents such as Codex, Antigravity, Gemini CLI, Claude Code, Cursor, and OpenCode (manual install). The fastest way to set up the full Stitch plugin suite globally. Add the Stit",
+      "readmeIntro": "A collection of agent skills and plugins for [Google Stitch](https://stitch.withgoogle.com), following the [Agent Skills](https://agentskills.io) open standard. Compatible with coding agents including Antigravity, Claude Code, Codex, Cursor, GitHub Copilot, and OpenCode. These skills require the Stitch MCP server (https://stitch.googleapis.com/mcp). 1. Creat",
       "visuals": []
     },
     {
       "name": "n8n-io/nod",
       "description": "Open source personal agent with its own computer. It chases invoices, preps your calls and cancels trials on real websites, and asks before it acts. Runs on your machine with the model you choose. By n8n.",
       "language": "TypeScript",
-      "stars": 5687,
+      "stars": 6014,
       "starsApprox": false,
-      "weeklyStars": 2264,
+      "weeklyStars": 2504,
       "tags": [
         "agents",
         "ai-agent",
@@ -209,12 +209,46 @@
       ]
     },
     {
+      "name": "obsidianmd/obsidian-skills",
+      "description": "Teach your agent to use Obsidian and open formats including Markdown, Bases, JSON Canvas.",
+      "language": "Shell",
+      "stars": 55638,
+      "starsApprox": false,
+      "weeklyStars": 1935,
+      "tags": [
+        "agents",
+        "agentskills",
+        "bases",
+        "chatgpt",
+        "claude",
+        "claude-code",
+        "claude-skills",
+        "cli",
+        "codex",
+        "defuddle",
+        "grok-bot",
+        "hermes",
+        "jsoncanvas",
+        "knap",
+        "markdown",
+        "md",
+        "obsidian",
+        "openclaw",
+        "opencode",
+        "skills"
+      ],
+      "category": "AI / Agent",
+      "homepage": "",
+      "readmeIntro": "These skills follow the [Agent Skills specification](https://agentskills.io/specification), so they work with any agent that supports skills, including Claude Code, Claude, ChatGPT, Antigravity, Cursor, GitHub Copilot, Grok Bot, Hermes Agent, Kiro, Muse, OpenCode, and [many more](https://agentskills.io/clients). Obsidian is an official plugin for Claude, Cha",
+      "visuals": []
+    },
+    {
       "name": "alibaba/open-code-review",
       "description": "Secure, fast, efficient, battle-tested at Alibaba's scale. Hybrid architecture code review tool: deterministic pipelines + LLM Agent, precise line-level comments, built-in multi-language ruleset (NPE, thread-safety, XSS, SQL injection), OpenAI & Anthropic compatible.",
       "language": "Go",
-      "stars": 57494,
+      "stars": 57723,
       "starsApprox": false,
-      "weeklyStars": 1889,
+      "weeklyStars": 1761,
       "tags": [
         "agent",
         "agent-skills",
@@ -261,46 +295,12 @@
       ]
     },
     {
-      "name": "obsidianmd/obsidian-skills",
-      "description": "Teach your agent to use Obsidian and open formats including Markdown, Bases, JSON Canvas.",
-      "language": "Shell",
-      "stars": 55360,
-      "starsApprox": false,
-      "weeklyStars": 1722,
-      "tags": [
-        "agents",
-        "agentskills",
-        "bases",
-        "chatgpt",
-        "claude",
-        "claude-code",
-        "claude-skills",
-        "cli",
-        "codex",
-        "defuddle",
-        "grok-bot",
-        "hermes",
-        "jsoncanvas",
-        "knap",
-        "markdown",
-        "md",
-        "obsidian",
-        "openclaw",
-        "opencode",
-        "skills"
-      ],
-      "category": "AI / Agent",
-      "homepage": "",
-      "readmeIntro": "These skills follow the [Agent Skills specification](https://agentskills.io/specification), so they work with any agent that supports skills, including Claude Code, Claude, ChatGPT, Antigravity, Cursor, GitHub Copilot, Grok Bot, Hermes Agent, Kiro, Muse, OpenCode, and [many more](https://agentskills.io/clients). Obsidian is an official plugin for Claude, Cha",
-      "visuals": []
-    },
-    {
       "name": "meta/astryx",
       "description": "An open source design system that's fully customizable and agent ready",
       "language": "TypeScript",
-      "stars": 34123,
+      "stars": 34319,
       "starsApprox": false,
-      "weeklyStars": 1655,
+      "weeklyStars": 1529,
       "tags": [
         "Design System",
         "UI",
@@ -335,9 +335,9 @@
       "name": "GoogleChrome/modern-web-guidance-src",
       "description": "Keep your coding agent up to date with the latest web best practices",
       "language": "TypeScript",
-      "stars": 12052,
+      "stars": 12256,
       "starsApprox": false,
-      "weeklyStars": 1547,
+      "weeklyStars": 1487,
       "tags": [
         "Web",
         "AI",
@@ -381,61 +381,12 @@
       ]
     },
     {
-      "name": "tradermonty/claude-trading-skills",
-      "description": "Claude Code skills for equity investors and traders — market analysis, technical charting, economic calendars, screeners, and trading strategy development.",
-      "language": "Python",
-      "stars": 9241,
-      "starsApprox": false,
-      "weeklyStars": 1300,
-      "tags": [
-        "AI",
-        "Finance",
-        "Skill"
-      ],
-      "zhSummary": "面向 Claude Code 的市场分析技能集合，覆盖技术图表、经济日历、股票筛选和交易策略研究。",
-      "features": [
-        "市场数据研究",
-        "技术图表分析",
-        "策略研究工具"
-      ],
-      "audience": "研究金融市场的开发者与投资分析爱好者",
-      "useCase": "用结构化工作流辅助市场复盘、策略研究和交易记录，不应视为投资建议。",
-      "featureDetails": [
-        "为市场研究提供重复使用的分析步骤和资料组织方式。",
-        "围绕图表、趋势和交易复盘形成较规范的研究记录。",
-        "用工具辅助纪律化研究，并不等于自动判断投资方向。"
-      ],
-      "category": "AI / Agent",
-      "homepage": "https://tradermonty.github.io/claude-trading-skills/",
-      "readmeIntro": "Claude Trading Skills started as a personal project to use AI to improve my own trading process. Claude Trading Skills is a Claude Skills-based trading workflow toolkit for time-constrained individual investors. It is designed for investors who use long-term investing, ETFs, and dividend stocks as their core, while using disciplined swing trading as a satell",
-      "visuals": [
-        {
-          "url": "https://raw.githubusercontent.com/tradermonty/claude-trading-skills/main/docs/assets/previews/navigator-recommendation.svg",
-          "alt": "Illustrative Navigator recommendation for a 15-minute daily market check, listing three required skills and a no-paid-API path",
-          "source": "项目 README 配图",
-          "cachedUrl": "./assets/media/aa915d69559ea7c12c6b.webp"
-        },
-        {
-          "url": "https://raw.githubusercontent.com/tradermonty/claude-trading-skills/main/docs/assets/previews/market-posture.svg",
-          "alt": "Illustrative Market Posture Summary with a 36% exposure ceiling, REDUCE_ONLY posture, and LOW confidence because critical inputs a",
-          "source": "项目 README 配图",
-          "cachedUrl": "./assets/media/98b908036472bf319cdc.webp"
-        },
-        {
-          "url": "https://raw.githubusercontent.com/tradermonty/claude-trading-skills/main/docs/assets/previews/weekly-digest.svg",
-          "alt": "Illustrative Weekly Performance Digest for four fictional closed trades with a 50% win rate and 75 dollars realized profit",
-          "source": "项目 README 配图",
-          "cachedUrl": "./assets/media/9686af3e598ec82334ad.webp"
-        }
-      ]
-    },
-    {
       "name": "backnotprop/plannotator",
       "description": "The workspace to stay in the loop and on top of agents - shape, decide, plan, annotate, review code, share with team, and send all feedback to agents with one click. ",
       "language": "TypeScript",
-      "stars": 15890,
+      "stars": 16072,
       "starsApprox": false,
-      "weeklyStars": 1258,
+      "weeklyStars": 1222,
       "tags": [
         "agents",
         "claude-code",
@@ -485,12 +436,61 @@
       ]
     },
     {
+      "name": "tradermonty/claude-trading-skills",
+      "description": "Claude Code skills for equity investors and traders — market analysis, technical charting, economic calendars, screeners, and trading strategy development.",
+      "language": "Python",
+      "stars": 9390,
+      "starsApprox": false,
+      "weeklyStars": 1116,
+      "tags": [
+        "AI",
+        "Finance",
+        "Skill"
+      ],
+      "zhSummary": "面向 Claude Code 的市场分析技能集合，覆盖技术图表、经济日历、股票筛选和交易策略研究。",
+      "features": [
+        "市场数据研究",
+        "技术图表分析",
+        "策略研究工具"
+      ],
+      "audience": "研究金融市场的开发者与投资分析爱好者",
+      "useCase": "用结构化工作流辅助市场复盘、策略研究和交易记录，不应视为投资建议。",
+      "featureDetails": [
+        "为市场研究提供重复使用的分析步骤和资料组织方式。",
+        "围绕图表、趋势和交易复盘形成较规范的研究记录。",
+        "用工具辅助纪律化研究，并不等于自动判断投资方向。"
+      ],
+      "category": "AI / Agent",
+      "homepage": "https://tradermonty.github.io/claude-trading-skills/",
+      "readmeIntro": "Claude Trading Skills started as a personal project to use AI to improve my own trading process. Claude Trading Skills is a Claude Skills-based trading workflow toolkit for time-constrained individual investors. It is designed for investors who use long-term investing, ETFs, and dividend stocks as their core, while using disciplined swing trading as a satell",
+      "visuals": [
+        {
+          "url": "https://raw.githubusercontent.com/tradermonty/claude-trading-skills/main/docs/assets/previews/navigator-recommendation.svg",
+          "alt": "Illustrative Navigator recommendation for a 15-minute daily market check, listing three required skills and a no-paid-API path",
+          "source": "项目 README 配图",
+          "cachedUrl": "./assets/media/aa915d69559ea7c12c6b.webp"
+        },
+        {
+          "url": "https://raw.githubusercontent.com/tradermonty/claude-trading-skills/main/docs/assets/previews/market-posture.svg",
+          "alt": "Illustrative Market Posture Summary with a 36% exposure ceiling, REDUCE_ONLY posture, and LOW confidence because critical inputs a",
+          "source": "项目 README 配图",
+          "cachedUrl": "./assets/media/98b908036472bf319cdc.webp"
+        },
+        {
+          "url": "https://raw.githubusercontent.com/tradermonty/claude-trading-skills/main/docs/assets/previews/weekly-digest.svg",
+          "alt": "Illustrative Weekly Performance Digest for four fictional closed trades with a 50% win rate and 75 dollars realized profit",
+          "source": "项目 README 配图",
+          "cachedUrl": "./assets/media/9686af3e598ec82334ad.webp"
+        }
+      ]
+    },
+    {
       "name": "we-promise/sure",
       "description": "The personal finance app for everyone (by everyone)",
       "language": "Ruby",
-      "stars": 18601,
+      "stars": 18730,
       "starsApprox": false,
-      "weeklyStars": 1105,
+      "weeklyStars": 1015,
       "tags": [
         "Finance",
         "App"
@@ -522,9 +522,9 @@
       "name": "ChromeDevTools/chrome-devtools-mcp",
       "description": "Chrome DevTools for coding agents",
       "language": "TypeScript",
-      "stars": 59980,
+      "stars": 60100,
       "starsApprox": false,
-      "weeklyStars": 1006,
+      "weeklyStars": 969,
       "tags": [
         "browser",
         "chrome",
@@ -554,12 +554,63 @@
       "visuals": []
     },
     {
+      "name": "ag-ui-protocol/ag-ui",
+      "description": "AG-UI: the Agent-User Interaction Protocol. Bring Agents into Frontend Applications.",
+      "language": "TypeScript",
+      "stars": 22403,
+      "starsApprox": false,
+      "weeklyStars": 883,
+      "tags": [
+        "ag-ui-protocol",
+        "agent-frontend",
+        "agent-ui",
+        "agentic-workflow",
+        "ai-agents"
+      ],
+      "zhSummary": "面向 AI Agent 与前端界面的交互协议，帮助开发者把智能体能力接入网页应用。",
+      "features": [
+        "Agent 与 UI 交互协议",
+        "前端应用集成",
+        "智能体体验建设"
+      ],
+      "audience": "开发 AI 聊天产品、AI 控制台的前端开发者",
+      "useCase": "开发可以与 AI Agent 实时交互的网页，让智能体状态和操作在界面中呈现。",
+      "featureDetails": [
+        "定义 Agent 与用户界面通信的共同约定，减少前后端对接成本。",
+        "帮助网页应用接入 AI 智能体，而不仅限于纯文本聊天窗口。",
+        "适用于需要让 Agent 与界面持续交互的产品架构。"
+      ],
+      "category": "AI / Agent",
+      "homepage": "https://ag-ui.com",
+      "readmeIntro": "Agents don't fit the request/response model. They stream tokens, call tools mid-response, update shared state, pause for a human, and spawn subagents, and every framework does it differently. AG-UI replaces that custom wiring with one bi-directional event stream: the agent emits typed events, and any client can render them, no matter which framework built th",
+      "visuals": [
+        {
+          "url": "https://raw.githubusercontent.com/ag-ui-protocol/ag-ui/main/.github/readme/wordmark.svg",
+          "alt": "AG-UI",
+          "source": "项目 README 配图",
+          "cachedUrl": "./assets/media/f7a2846ce7344c5d6809.webp"
+        },
+        {
+          "url": "https://raw.githubusercontent.com/ag-ui-protocol/ag-ui/main/.github/readme/talk-to-the-team.svg",
+          "alt": "Running AG-UI in production? Talk to the team",
+          "source": "项目 README 配图",
+          "cachedUrl": "./assets/media/b183121994ff0e57e7d7.webp"
+        },
+        {
+          "url": "https://raw.githubusercontent.com/ag-ui-protocol/ag-ui/main/.github/readme/overview.svg",
+          "alt": "AG-UI connects any agent to any app: web apps, mobile, Slack and Teams, and terminal clients connect bi-directionally through AG-U",
+          "source": "项目 README 配图",
+          "cachedUrl": "./assets/media/f06f05772be8a670bfc2.webp"
+        }
+      ]
+    },
+    {
       "name": "dream-num/univer",
       "description": "Build your own AI office with Univer Office SDK. Bring editing, calculation, collaboration, and file processing into your product for people and AI agents. Built on an extensible open-source core.",
       "language": "TypeScript",
-      "stars": 32253,
+      "stars": 32341,
       "starsApprox": false,
-      "weeklyStars": 975,
+      "weeklyStars": 826,
       "tags": [
         "board",
         "collaboration",
@@ -620,63 +671,12 @@
       ]
     },
     {
-      "name": "ag-ui-protocol/ag-ui",
-      "description": "AG-UI: the Agent-User Interaction Protocol. Bring Agents into Frontend Applications.",
-      "language": "TypeScript",
-      "stars": 22286,
-      "starsApprox": false,
-      "weeklyStars": 947,
-      "tags": [
-        "ag-ui-protocol",
-        "agent-frontend",
-        "agent-ui",
-        "agentic-workflow",
-        "ai-agents"
-      ],
-      "zhSummary": "面向 AI Agent 与前端界面的交互协议，帮助开发者把智能体能力接入网页应用。",
-      "features": [
-        "Agent 与 UI 交互协议",
-        "前端应用集成",
-        "智能体体验建设"
-      ],
-      "audience": "开发 AI 聊天产品、AI 控制台的前端开发者",
-      "useCase": "开发可以与 AI Agent 实时交互的网页，让智能体状态和操作在界面中呈现。",
-      "featureDetails": [
-        "定义 Agent 与用户界面通信的共同约定，减少前后端对接成本。",
-        "帮助网页应用接入 AI 智能体，而不仅限于纯文本聊天窗口。",
-        "适用于需要让 Agent 与界面持续交互的产品架构。"
-      ],
-      "category": "AI / Agent",
-      "homepage": "https://ag-ui.com",
-      "readmeIntro": "Agents don't fit the request/response model. They stream tokens, call tools mid-response, update shared state, pause for a human, and spawn subagents, and every framework does it differently. AG-UI replaces that custom wiring with one bi-directional event stream: the agent emits typed events, and any client can render them, no matter which framework built th",
-      "visuals": [
-        {
-          "url": "https://raw.githubusercontent.com/ag-ui-protocol/ag-ui/main/.github/readme/wordmark.svg",
-          "alt": "AG-UI",
-          "source": "项目 README 配图",
-          "cachedUrl": "./assets/media/f7a2846ce7344c5d6809.webp"
-        },
-        {
-          "url": "https://raw.githubusercontent.com/ag-ui-protocol/ag-ui/main/.github/readme/talk-to-the-team.svg",
-          "alt": "Running AG-UI in production? Talk to the team",
-          "source": "项目 README 配图",
-          "cachedUrl": "./assets/media/b183121994ff0e57e7d7.webp"
-        },
-        {
-          "url": "https://raw.githubusercontent.com/ag-ui-protocol/ag-ui/main/.github/readme/overview.svg",
-          "alt": "AG-UI connects any agent to any app: web apps, mobile, Slack and Teams, and terminal clients connect bi-directionally through AG-U",
-          "source": "项目 README 配图",
-          "cachedUrl": "./assets/media/f06f05772be8a670bfc2.webp"
-        }
-      ]
-    },
-    {
       "name": "pookjw/HermesEnabler",
       "description": "Enable Hermès Watch Faces on any Apple Watch devices",
       "language": "Objective-C",
-      "stars": 2699,
+      "stars": 2726,
       "starsApprox": false,
-      "weeklyStars": 259,
+      "weeklyStars": 253,
       "tags": [
         "Apple Watch",
         "工具"

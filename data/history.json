@@ -763,5 +763,86 @@
         "weeklyStars": 259
       }
     ]
+  },
+  {
+    "date": "2026-12-02",
+    "collectedAt": "2026-12-02T02:31:11Z",
+    "repos": [
+      {
+        "name": "mvanhorn/last30days-skill",
+        "stars": 78994,
+        "weeklyStars": 4939
+      },
+      {
+        "name": "kajisho5/ffmpeg-skill",
+        "stars": 13412,
+        "weeklyStars": 2804
+      },
+      {
+        "name": "google-labs-code/stitch-skills",
+        "stars": 15312,
+        "weeklyStars": 2622
+      },
+      {
+        "name": "n8n-io/nod",
+        "stars": 6014,
+        "weeklyStars": 2504
+      },
+      {
+        "name": "obsidianmd/obsidian-skills",
+        "stars": 55638,
+        "weeklyStars": 1935
+      },
+      {
+        "name": "alibaba/open-code-review",
+        "stars": 57723,
+        "weeklyStars": 1761
+      },
+      {
+        "name": "meta/astryx",
+        "stars": 34319,
+        "weeklyStars": 1529
+      },
+      {
+        "name": "GoogleChrome/modern-web-guidance-src",
+        "stars": 12256,
+        "weeklyStars": 1487
+      },
+      {
+        "name": "backnotprop/plannotator",
+        "stars": 16072,
+        "weeklyStars": 1222
+      },
+      {
+        "name": "tradermonty/claude-trading-skills",
+        "stars": 9390,
+        "weeklyStars": 1116
+      },
+      {
+        "name": "we-promise/sure",
+        "stars": 18730,
+        "weeklyStars": 1015
+      },
+      {
+        "name": "ChromeDevTools/chrome-devtools-mcp",
+        "stars": 60100,
+        "weeklyStars": 969
+      },
+      {
+        "name": "ag-ui-protocol/ag-ui",
+        "stars": 22403,
+        "weeklyStars": 883
+      },
+      {
+        "name": "dream-num/univer",
+        "stars": 32341,
+        "weeklyStars": 826
+      },
+      {
+        "name": "pookjw/HermesEnabler",
+        "stars": 2726,
+        "weeklyStars": 253
+      }
+    ]
   }
 ]
