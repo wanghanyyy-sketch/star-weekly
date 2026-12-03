@@ -1,5 +1,5 @@
 {
-  "collectedAt": "2026-12-02T02:31:11Z",
+  "collectedAt": "2026-12-03T02:43:43Z",
   "source": "https://github.com/trending?since=weekly",
   "sourceOriginal": "https://github.com/trending?since=weekly",
   "mode": "live",
@@ -7,11 +7,11 @@
   "repos": [
     {
       "name": "mvanhorn/last30days-skill",
-      "description": "AI agent skill that researches any topic across Reddit, X, YouTube, HN, Polymarket, and the web - then synthesizes a grounded summary",
+      "description": "The #1 agentic social search engine. AI agent skill that researches any topic across Reddit, X, YouTube, TikTok, HN, Polymarket & 15+ sources.",
       "language": "Python",
-      "stars": 78994,
+      "stars": 79643,
       "starsApprox": false,
-      "weeklyStars": 4939,
+      "weeklyStars": 4684,
       "tags": [
         "agent-skills",
         "artificial-intelligence",
@@ -53,19 +53,72 @@
       "visuals": [
         {
           "url": "https://raw.githubusercontent.com/mvanhorn/last30days-skill/main/media/pr-assets/last30days-ad.gif",
-          "alt": "last30days - an AI agent-led search engine that searches people, not editors",
+          "alt": "last30days - the #1 agentic social search engine that searches people, not editors",
           "source": "项目 README 配图",
           "cachedUrl": "./assets/media/ae4ff2f3d8f9b25f276c.webp"
         }
       ]
     },
     {
-      "name": "kajisho5/ffmpeg-skill",
-      "description": "Local video editor for coding agents: 42 FFmpeg tools with a machine-readable contract and an MCP server, for Claude Code, Cursor and Codex. Cut, captions, reframe, loudness, platform exports. No cloud, no API keys.",
-      "language": "Python",
-      "stars": 13412,
+      "name": "n8n-io/nod",
+      "description": "Open source personal agent with its own computer. It chases invoices, preps your calls and cancels trials on real websites, and asks before it acts. Runs on your machine with the model you choose. By n8n.",
+      "language": "TypeScript",
+      "stars": 6293,
       "starsApprox": false,
-      "weeklyStars": 2804,
+      "weeklyStars": 2709,
+      "tags": [
+        "agents",
+        "ai-agent",
+        "ai-assistant",
+        "anthropic",
+        "automation",
+        "browser-automation",
+        "computer-use",
+        "electron",
+        "llm",
+        "local-first",
+        "mcp",
+        "n8n",
+        "openai",
+        "personal-agent",
+        "personal-assistant",
+        "privacy",
+        "self-hosted",
+        "telegram-bot",
+        "typescript",
+        "whatsapp-bot"
+      ],
+      "category": "AI / Agent",
+      "homepage": "https://nod.n8n.io/",
+      "readmeIntro": "It runs on your machine with the model you choose, and asks before it acts for you. It learns about you only from your own messages, never from the pages or emails it reads.<br /> you([\"You<br/>app · Telegram · WhatsApp\"]):::pink server[\"Nod server<br/>Pi runtime · trust check<br/>Vault · memory · schedules\"]:::pink server --> workspace[\"Linux workspace<br/>",
+      "visuals": [
+        {
+          "url": "https://raw.githubusercontent.com/n8n-io/nod/main/docs/src/assets/readme/hero-dark.webp",
+          "alt": "n8n presents Nod: open source personal agent with its own computer",
+          "source": "项目 README 配图",
+          "cachedUrl": "./assets/media/a77dfd84c1e18f94dff8.webp"
+        },
+        {
+          "url": "https://raw.githubusercontent.com/n8n-io/nod/main/docs/src/assets/readme/hero.webp",
+          "alt": "n8n presents Nod: open source personal agent with its own computer",
+          "source": "项目 README 配图",
+          "cachedUrl": "./assets/media/a9ff4c7d7b3bd8f5574e.webp"
+        },
+        {
+          "url": "https://raw.githubusercontent.com/n8n-io/nod/main/docs/src/assets/readme/button-mac-dark.webp",
+          "alt": "Download for Mac",
+          "source": "项目 README 配图",
+          "cachedUrl": "./assets/media/f150dbc7088a74f97b18.webp"
+        }
+      ]
+    },
+    {
+      "name": "kajisho5/ffmpeg-skill",
+      "description": "Local video editor for coding agents: 41 FFmpeg tools with a machine-readable contract and an MCP server, for Claude Code, Cursor and Codex. Cut, captions, reframe, loudness, platform exports. No cloud, no API keys.",
+      "language": "Python",
+      "stars": 13741,
+      "starsApprox": false,
+      "weeklyStars": 2675,
       "tags": [
         "agent-skills",
         "ai-agents",
@@ -129,9 +182,9 @@
       "name": "google-labs-code/stitch-skills",
       "description": "A library of Agent Skills designed to work with the Stitch MCP server. Each skill follows the Agent Skills open standard, for compatibility with coding agents such as Antigravity, Gemini CLI, Claude Code, Cursor.",
       "language": "TypeScript",
-      "stars": 15312,
+      "stars": 15756,
       "starsApprox": false,
-      "weeklyStars": 2622,
+      "weeklyStars": 2668,
       "tags": [
         "Skill",
         "MCP",
@@ -156,65 +209,12 @@
       "visuals": []
     },
     {
-      "name": "n8n-io/nod",
-      "description": "Open source personal agent with its own computer. It chases invoices, preps your calls and cancels trials on real websites, and asks before it acts. Runs on your machine with the model you choose. By n8n.",
-      "language": "TypeScript",
-      "stars": 6014,
-      "starsApprox": false,
-      "weeklyStars": 2504,
-      "tags": [
-        "agents",
-        "ai-agent",
-        "ai-assistant",
-        "anthropic",
-        "automation",
-        "browser-automation",
-        "computer-use",
-        "electron",
-        "llm",
-        "local-first",
-        "mcp",
-        "n8n",
-        "openai",
-        "personal-agent",
-        "personal-assistant",
-        "privacy",
-        "self-hosted",
-        "telegram-bot",
-        "typescript",
-        "whatsapp-bot"
-      ],
-      "category": "AI / Agent",
-      "homepage": "https://nod.n8n.io/",
-      "readmeIntro": "It runs on your machine with the model you choose, and asks before it acts for you. It learns about you only from your own messages, never from the pages or emails it reads.<br /> you([\"You<br/>app · Telegram · WhatsApp\"]):::pink server[\"Nod server<br/>Pi runtime · trust check<br/>Vault · memory · schedules\"]:::pink server --> workspace[\"Linux workspace<br/>",
-      "visuals": [
-        {
-          "url": "https://raw.githubusercontent.com/n8n-io/nod/main/docs/src/assets/readme/hero-dark.webp",
-          "alt": "n8n presents Nod: open source personal agent with its own computer",
-          "source": "项目 README 配图",
-          "cachedUrl": "./assets/media/a77dfd84c1e18f94dff8.webp"
-        },
-        {
-          "url": "https://raw.githubusercontent.com/n8n-io/nod/main/docs/src/assets/readme/hero.webp",
-          "alt": "n8n presents Nod: open source personal agent with its own computer",
-          "source": "项目 README 配图",
-          "cachedUrl": "./assets/media/a9ff4c7d7b3bd8f5574e.webp"
-        },
-        {
-          "url": "https://raw.githubusercontent.com/n8n-io/nod/main/docs/src/assets/readme/button-mac-dark.webp",
-          "alt": "Download for Mac",
-          "source": "项目 README 配图",
-          "cachedUrl": "./assets/media/f150dbc7088a74f97b18.webp"
-        }
-      ]
-    },
-    {
       "name": "obsidianmd/obsidian-skills",
       "description": "Teach your agent to use Obsidian and open formats including Markdown, Bases, JSON Canvas.",
       "language": "Shell",
-      "stars": 55638,
+      "stars": 55881,
       "starsApprox": false,
-      "weeklyStars": 1935,
+      "weeklyStars": 2082,
       "tags": [
         "agents",
         "agentskills",
@@ -246,9 +246,9 @@
       "name": "alibaba/open-code-review",
       "description": "Secure, fast, efficient, battle-tested at Alibaba's scale. Hybrid architecture code review tool: deterministic pipelines + LLM Agent, precise line-level comments, built-in multi-language ruleset (NPE, thread-safety, XSS, SQL injection), OpenAI & Anthropic compatible.",
       "language": "Go",
-      "stars": 57723,
+      "stars": 57918,
       "starsApprox": false,
-      "weeklyStars": 1761,
+      "weeklyStars": 1678,
       "tags": [
         "agent",
         "agent-skills",
@@ -298,9 +298,9 @@
       "name": "meta/astryx",
       "description": "An open source design system that's fully customizable and agent ready",
       "language": "TypeScript",
-      "stars": 34319,
+      "stars": 34502,
       "starsApprox": false,
-      "weeklyStars": 1529,
+      "weeklyStars": 1429,
       "tags": [
         "Design System",
         "UI",
@@ -335,9 +335,9 @@
       "name": "GoogleChrome/modern-web-guidance-src",
       "description": "Keep your coding agent up to date with the latest web best practices",
       "language": "TypeScript",
-      "stars": 12256,
+      "stars": 12421,
       "starsApprox": false,
-      "weeklyStars": 1487,
+      "weeklyStars": 1420,
       "tags": [
         "Web",
         "AI",
@@ -384,9 +384,9 @@
       "name": "backnotprop/plannotator",
       "description": "The workspace to stay in the loop and on top of agents - shape, decide, plan, annotate, review code, share with team, and send all feedback to agents with one click. ",
       "language": "TypeScript",
-      "stars": 16072,
+      "stars": 16219,
       "starsApprox": false,
-      "weeklyStars": 1222,
+      "weeklyStars": 1177,
       "tags": [
         "agents",
         "claude-code",
@@ -439,9 +439,9 @@
       "name": "tradermonty/claude-trading-skills",
       "description": "Claude Code skills for equity investors and traders — market analysis, technical charting, economic calendars, screeners, and trading strategy development.",
       "language": "Python",
-      "stars": 9390,
+      "stars": 9525,
       "starsApprox": false,
-      "weeklyStars": 1116,
+      "weeklyStars": 1076,
       "tags": [
         "AI",
         "Finance",
@@ -488,9 +488,9 @@
       "name": "we-promise/sure",
       "description": "The personal finance app for everyone (by everyone)",
       "language": "Ruby",
-      "stars": 18730,
+      "stars": 18854,
       "starsApprox": false,
-      "weeklyStars": 1015,
+      "weeklyStars": 945,
       "tags": [
         "Finance",
         "App"
@@ -522,9 +522,9 @@
       "name": "ChromeDevTools/chrome-devtools-mcp",
       "description": "Chrome DevTools for coding agents",
       "language": "TypeScript",
-      "stars": 60100,
+      "stars": 60221,
       "starsApprox": false,
-      "weeklyStars": 969,
+      "weeklyStars": 922,
       "tags": [
         "browser",
         "chrome",
@@ -557,9 +557,9 @@
       "name": "ag-ui-protocol/ag-ui",
       "description": "AG-UI: the Agent-User Interaction Protocol. Bring Agents into Frontend Applications.",
       "language": "TypeScript",
-      "stars": 22403,
+      "stars": 22500,
       "starsApprox": false,
-      "weeklyStars": 883,
+      "weeklyStars": 808,
       "tags": [
         "ag-ui-protocol",
         "agent-frontend",
@@ -608,9 +608,9 @@
       "name": "dream-num/univer",
       "description": "Build your own AI office with Univer Office SDK. Bring editing, calculation, collaboration, and file processing into your product for people and AI agents. Built on an extensible open-source core.",
       "language": "TypeScript",
-      "stars": 32341,
+      "stars": 32429,
       "starsApprox": false,
-      "weeklyStars": 826,
+      "weeklyStars": 731,
       "tags": [
         "board",
         "collaboration",
@@ -674,9 +674,9 @@
       "name": "pookjw/HermesEnabler",
       "description": "Enable Hermès Watch Faces on any Apple Watch devices",
       "language": "Objective-C",
-      "stars": 2726,
+      "stars": 2760,
       "starsApprox": false,
-      "weeklyStars": 253,
+      "weeklyStars": 251,
       "tags": [
         "Apple Watch",
         "工具"
