@@ -1,5 +1,5 @@
 {
-  "collectedAt": "2026-12-03T02:43:43Z",
+  "collectedAt": "2026-12-04T02:35:44Z",
   "source": "https://github.com/trending?since=weekly",
   "sourceOriginal": "https://github.com/trending?since=weekly",
   "mode": "live",
@@ -9,9 +9,9 @@
       "name": "mvanhorn/last30days-skill",
       "description": "The #1 agentic social search engine. AI agent skill that researches any topic across Reddit, X, YouTube, TikTok, HN, Polymarket & 15+ sources.",
       "language": "Python",
-      "stars": 79643,
+      "stars": 80284,
       "starsApprox": false,
-      "weeklyStars": 4684,
+      "weeklyStars": 4623,
       "tags": [
         "agent-skills",
         "artificial-intelligence",
@@ -60,12 +60,42 @@
       ]
     },
     {
+      "name": "google-labs-code/stitch-skills",
+      "description": "A library of Agent Skills designed to work with the Stitch MCP server. Each skill follows the Agent Skills open standard, for compatibility with coding agents such as Antigravity, Gemini CLI, Claude Code, Cursor.",
+      "language": "TypeScript",
+      "stars": 16171,
+      "starsApprox": false,
+      "weeklyStars": 2852,
+      "tags": [
+        "Skill",
+        "MCP",
+        "AI"
+      ],
+      "zhSummary": "围绕 Stitch MCP 的智能体技能库，遵循 Agent Skills 标准，支持多种 AI 编程助手使用。",
+      "features": [
+        "可复用 Agent Skills",
+        "MCP 集成",
+        "多种 AI 编程工具兼容"
+      ],
+      "audience": "需要扩展 AI 编程助手功能的开发者",
+      "useCase": "为已有的 AI 编程助手添加设计和网页构建方面的可复用技能。",
+      "featureDetails": [
+        "把设计或构建任务组织成可重用的技能文件与工作流程。",
+        "围绕 Stitch 工具与智能体的协同使用组织能力。",
+        "遵循公开的技能标准，以便在多种 AI 编程助手中使用。"
+      ],
+      "category": "AI / Agent",
+      "homepage": "https://stitch.withgoogle.com/docs/mcp/setup",
+      "readmeIntro": "A collection of agent skills and plugins for [Google Stitch](https://stitch.withgoogle.com), following the [Agent Skills](https://agentskills.io) open standard. Compatible with coding agents including Antigravity, Claude Code, Codex, Cursor, GitHub Copilot, and OpenCode. These skills require the Stitch MCP server (https://stitch.googleapis.com/mcp). 1. Creat",
+      "visuals": []
+    },
+    {
       "name": "n8n-io/nod",
       "description": "Open source personal agent with its own computer. It chases invoices, preps your calls and cancels trials on real websites, and asks before it acts. Runs on your machine with the model you choose. By n8n.",
       "language": "TypeScript",
-      "stars": 6293,
+      "stars": 6580,
       "starsApprox": false,
-      "weeklyStars": 2709,
+      "weeklyStars": 2652,
       "tags": [
         "agents",
         "ai-agent",
@@ -116,9 +146,9 @@
       "name": "kajisho5/ffmpeg-skill",
       "description": "Local video editor for coding agents: 41 FFmpeg tools with a machine-readable contract and an MCP server, for Claude Code, Cursor and Codex. Cut, captions, reframe, loudness, platform exports. No cloud, no API keys.",
       "language": "Python",
-      "stars": 13741,
+      "stars": 14040,
       "starsApprox": false,
-      "weeklyStars": 2675,
+      "weeklyStars": 2577,
       "tags": [
         "agent-skills",
         "ai-agents",
@@ -179,42 +209,12 @@
       ]
     },
     {
-      "name": "google-labs-code/stitch-skills",
-      "description": "A library of Agent Skills designed to work with the Stitch MCP server. Each skill follows the Agent Skills open standard, for compatibility with coding agents such as Antigravity, Gemini CLI, Claude Code, Cursor.",
-      "language": "TypeScript",
-      "stars": 15756,
-      "starsApprox": false,
-      "weeklyStars": 2668,
-      "tags": [
-        "Skill",
-        "MCP",
-        "AI"
-      ],
-      "zhSummary": "围绕 Stitch MCP 的智能体技能库，遵循 Agent Skills 标准，支持多种 AI 编程助手使用。",
-      "features": [
-        "可复用 Agent Skills",
-        "MCP 集成",
-        "多种 AI 编程工具兼容"
-      ],
-      "audience": "需要扩展 AI 编程助手功能的开发者",
-      "useCase": "为已有的 AI 编程助手添加设计和网页构建方面的可复用技能。",
-      "featureDetails": [
-        "把设计或构建任务组织成可重用的技能文件与工作流程。",
-        "围绕 Stitch 工具与智能体的协同使用组织能力。",
-        "遵循公开的技能标准，以便在多种 AI 编程助手中使用。"
-      ],
-      "category": "AI / Agent",
-      "homepage": "https://stitch.withgoogle.com/docs/mcp/setup",
-      "readmeIntro": "A collection of agent skills and plugins for [Google Stitch](https://stitch.withgoogle.com), following the [Agent Skills](https://agentskills.io) open standard. Compatible with coding agents including Antigravity, Claude Code, Codex, Cursor, GitHub Copilot, and OpenCode. These skills require the Stitch MCP server (https://stitch.googleapis.com/mcp). 1. Creat",
-      "visuals": []
-    },
-    {
       "name": "obsidianmd/obsidian-skills",
       "description": "Teach your agent to use Obsidian and open formats including Markdown, Bases, JSON Canvas.",
       "language": "Shell",
-      "stars": 55881,
+      "stars": 56117,
       "starsApprox": false,
-      "weeklyStars": 2082,
+      "weeklyStars": 2175,
       "tags": [
         "agents",
         "agentskills",
@@ -246,9 +246,9 @@
       "name": "alibaba/open-code-review",
       "description": "Secure, fast, efficient, battle-tested at Alibaba's scale. Hybrid architecture code review tool: deterministic pipelines + LLM Agent, precise line-level comments, built-in multi-language ruleset (NPE, thread-safety, XSS, SQL injection), OpenAI & Anthropic compatible.",
       "language": "Go",
-      "stars": 57918,
+      "stars": 58077,
       "starsApprox": false,
-      "weeklyStars": 1678,
+      "weeklyStars": 1511,
       "tags": [
         "agent",
         "agent-skills",
@@ -298,9 +298,9 @@
       "name": "meta/astryx",
       "description": "An open source design system that's fully customizable and agent ready",
       "language": "TypeScript",
-      "stars": 34502,
+      "stars": 34758,
       "starsApprox": false,
-      "weeklyStars": 1429,
+      "weeklyStars": 1409,
       "tags": [
         "Design System",
         "UI",
@@ -335,9 +335,9 @@
       "name": "GoogleChrome/modern-web-guidance-src",
       "description": "Keep your coding agent up to date with the latest web best practices",
       "language": "TypeScript",
-      "stars": 12421,
+      "stars": 12524,
       "starsApprox": false,
-      "weeklyStars": 1420,
+      "weeklyStars": 1319,
       "tags": [
         "Web",
         "AI",
@@ -384,9 +384,9 @@
       "name": "backnotprop/plannotator",
       "description": "The workspace to stay in the loop and on top of agents - shape, decide, plan, annotate, review code, share with team, and send all feedback to agents with one click. ",
       "language": "TypeScript",
-      "stars": 16219,
+      "stars": 16375,
       "starsApprox": false,
-      "weeklyStars": 1177,
+      "weeklyStars": 1153,
       "tags": [
         "agents",
         "claude-code",
@@ -439,9 +439,9 @@
       "name": "tradermonty/claude-trading-skills",
       "description": "Claude Code skills for equity investors and traders — market analysis, technical charting, economic calendars, screeners, and trading strategy development.",
       "language": "Python",
-      "stars": 9525,
+      "stars": 9659,
       "starsApprox": false,
-      "weeklyStars": 1076,
+      "weeklyStars": 1089,
       "tags": [
         "AI",
         "Finance",
@@ -485,46 +485,12 @@
       ]
     },
     {
-      "name": "we-promise/sure",
-      "description": "The personal finance app for everyone (by everyone)",
-      "language": "Ruby",
-      "stars": 18854,
-      "starsApprox": false,
-      "weeklyStars": 945,
-      "tags": [
-        "Finance",
-        "App"
-      ],
-      "zhSummary": "开源个人财务管理应用，旨在帮助个人更集中地管理自己的财务信息。",
-      "features": [
-        "个人财务管理",
-        "开源应用"
-      ],
-      "audience": "想自行部署财务管理软件的用户",
-      "useCase": "自行部署个人财务管理工具，集中查看收支、资产和财务信息。",
-      "featureDetails": [
-        "在一个界面里管理个人财务相关信息，便于集中回顾。",
-        "代码开放，适合有部署条件的用户研究自托管方案。"
-      ],
-      "category": "生活工具",
-      "homepage": "https://sure.am",
-      "readmeIntro": "involved: [Discord](https://discord.gg/36ZGBsxYEK) • [Website](https://sure.am) • [Issues](https://github.com/we-promise/sure/issues)</b> > This repository is a community fork of the now-abandoned Maybe Finance project. <br /> > Learn more in their [final release](https://github.com/maybe-finance/maybe/releases/tag/v0.6.0) doc. The [Maybe Finance](https://gi",
-      "visuals": [
-        {
-          "url": "https://raw.githubusercontent.com/we-promise/sure/main/docs/screenshots/dashboard-light.webp",
-          "alt": "The Sure dashboard in two columns (cashflow, net worth, spending and outflows) beside the AI assistant answering a question about ",
-          "source": "项目 README 配图",
-          "cachedUrl": "./assets/media/fdd52c0f390c3bee3e98.webp"
-        }
-      ]
-    },
-    {
       "name": "ChromeDevTools/chrome-devtools-mcp",
       "description": "Chrome DevTools for coding agents",
       "language": "TypeScript",
-      "stars": 60221,
+      "stars": 60384,
       "starsApprox": false,
-      "weeklyStars": 922,
+      "weeklyStars": 933,
       "tags": [
         "browser",
         "chrome",
@@ -554,12 +520,46 @@
       "visuals": []
     },
     {
+      "name": "we-promise/sure",
+      "description": "The personal finance app for everyone (by everyone)",
+      "language": "Ruby",
+      "stars": 19023,
+      "starsApprox": false,
+      "weeklyStars": 929,
+      "tags": [
+        "Finance",
+        "App"
+      ],
+      "zhSummary": "开源个人财务管理应用，旨在帮助个人更集中地管理自己的财务信息。",
+      "features": [
+        "个人财务管理",
+        "开源应用"
+      ],
+      "audience": "想自行部署财务管理软件的用户",
+      "useCase": "自行部署个人财务管理工具，集中查看收支、资产和财务信息。",
+      "featureDetails": [
+        "在一个界面里管理个人财务相关信息，便于集中回顾。",
+        "代码开放，适合有部署条件的用户研究自托管方案。"
+      ],
+      "category": "生活工具",
+      "homepage": "https://sure.am",
+      "readmeIntro": "involved: [Discord](https://discord.gg/36ZGBsxYEK) • [Website](https://sure.am) • [Issues](https://github.com/we-promise/sure/issues)</b> > This repository is a community fork of the now-abandoned Maybe Finance project. <br /> > Learn more in their [final release](https://github.com/maybe-finance/maybe/releases/tag/v0.6.0) doc. The [Maybe Finance](https://gi",
+      "visuals": [
+        {
+          "url": "https://raw.githubusercontent.com/we-promise/sure/main/docs/screenshots/dashboard-light.webp",
+          "alt": "The Sure dashboard in two columns (cashflow, net worth, spending and outflows) beside the AI assistant answering a question about ",
+          "source": "项目 README 配图",
+          "cachedUrl": "./assets/media/fdd52c0f390c3bee3e98.webp"
+        }
+      ]
+    },
+    {
       "name": "ag-ui-protocol/ag-ui",
       "description": "AG-UI: the Agent-User Interaction Protocol. Bring Agents into Frontend Applications.",
       "language": "TypeScript",
-      "stars": 22500,
+      "stars": 22582,
       "starsApprox": false,
-      "weeklyStars": 808,
+      "weeklyStars": 753,
       "tags": [
         "ag-ui-protocol",
         "agent-frontend",
@@ -608,9 +608,9 @@
       "name": "dream-num/univer",
       "description": "Build your own AI office with Univer Office SDK. Bring editing, calculation, collaboration, and file processing into your product for people and AI agents. Built on an extensible open-source core.",
       "language": "TypeScript",
-      "stars": 32429,
+      "stars": 32505,
       "starsApprox": false,
-      "weeklyStars": 731,
+      "weeklyStars": 675,
       "tags": [
         "board",
         "collaboration",
@@ -671,12 +671,59 @@
       ]
     },
     {
+      "name": "jiwoochris/artex-global",
+      "description": "Global edition of ARTEX — an LLM multi-agent autonomous penetration-testing framework. English default, switchable to Korean/Chinese/Spanish/Japanese. For authorized, defensive and detection use only. (upstream: Autumn-27/ARTEX, AGPL-3.0)",
+      "language": "Go",
+      "stars": 5831,
+      "starsApprox": false,
+      "weeklyStars": 658,
+      "tags": [
+        "ai-agent",
+        "autonomous-agents",
+        "blue-team",
+        "cybersecurity",
+        "detection-engineering",
+        "i18n",
+        "korean",
+        "llm",
+        "penetration-testing",
+        "security",
+        "security-research",
+        "security-tools",
+        "sigma-rules",
+        "threat-detection"
+      ],
+      "category": "AI / Agent",
+      "homepage": "",
+      "readmeIntro": "The UI and generated output default to English, and can be switched to Korean, Chinese, Spanish or Japanese in Settings (System → Settings → Display language). Changing the language also changes the language of agent-generated reports, summaries and chat replies. English · [한국어](README.ko.md) · [中文](README.zh.md) · [Español](README.es.md) · [日本語](README.ja.m",
+      "visuals": [
+        {
+          "url": "https://raw.githubusercontent.com/jiwoochris/artex-global/main/screenshots/en/dashboard.png",
+          "alt": "Dashboard overview",
+          "source": "项目 README 配图",
+          "cachedUrl": "./assets/media/2074dbe86388f9c83c36.webp"
+        },
+        {
+          "url": "https://raw.githubusercontent.com/jiwoochris/artex-global/main/screenshots/en/findings.png",
+          "alt": "Findings list",
+          "source": "项目 README 配图",
+          "cachedUrl": "./assets/media/bf2c79500eed3da99775.webp"
+        },
+        {
+          "url": "https://raw.githubusercontent.com/jiwoochris/artex-global/main/screenshots/en/chat.png",
+          "alt": "Human-in-the-loop chat",
+          "source": "项目 README 配图",
+          "cachedUrl": "./assets/media/4a7e1f8978eddc66d4c9.webp"
+        }
+      ]
+    },
+    {
       "name": "pookjw/HermesEnabler",
       "description": "Enable Hermès Watch Faces on any Apple Watch devices",
       "language": "Objective-C",
-      "stars": 2760,
+      "stars": 2784,
       "starsApprox": false,
-      "weeklyStars": 251,
+      "weeklyStars": 248,
       "tags": [
         "Apple Watch",
         "工具"
