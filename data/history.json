@@ -1011,5 +1011,81 @@
         "weeklyStars": 248
       }
     ]
+  },
+  {
+    "date": "2026-12-05",
+    "collectedAt": "2026-12-05T01:43:29Z",
+    "repos": [
+      {
+        "name": "stablyai/orca",
+        "stars": 156537,
+        "weeklyStars": 14211
+      },
+      {
+        "name": "elementalsouls/Claude-BugHunter",
+        "stars": 35319,
+        "weeklyStars": 9864
+      },
+      {
+        "name": "obra/superpowers",
+        "stars": 332855,
+        "weeklyStars": 6175
+      },
+      {
+        "name": "cathrynlavery/diagram-design",
+        "stars": 79197,
+        "weeklyStars": 4880
+      },
+      {
+        "name": "zhouxiaoka/autoclip",
+        "stars": 22097,
+        "weeklyStars": 4676
+      },
+      {
+        "name": "mvanhorn/last30days-skill",
+        "stars": 80695,
+        "weeklyStars": 4550
+      },
+      {
+        "name": "HKUDS/CLI-Anything",
+        "stars": 70994,
+        "weeklyStars": 4236
+      },
+      {
+        "name": "VoltAgent/awesome-design-md",
+        "stars": 133486,
+        "weeklyStars": 3289
+      },
+      {
+        "name": "toeverything/AFFiNE",
+        "stars": 82400,
+        "weeklyStars": 3257
+      },
+      {
+        "name": "google-labs-code/stitch-skills",
+        "stars": 16482,
+        "weeklyStars": 2963
+      },
+      {
+        "name": "p-e-w/heretic",
+        "stars": 45497,
+        "weeklyStars": 2050
+      },
+      {
+        "name": "cursor/plugins",
+        "stars": 21661,
+        "weeklyStars": 1667
+      },
+      {
+        "name": "anthropics/formal-math",
+        "stars": 1920,
+        "weeklyStars": 761
+      },
+      {
+        "name": "yc-software/qm",
+        "stars": 16269,
+        "weeklyStars": 440
+      }
+    ]
   }
 ]

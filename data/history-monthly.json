@@ -1291,5 +1291,101 @@
         "monthlyStars": 4073
       }
     ]
+  },
+  {
+    "date": "2026-12-05",
+    "collectedAt": "2026-12-05T01:43:40Z",
+    "repos": [
+      {
+        "name": "pingdotgg/t3code",
+        "stars": 89514,
+        "monthlyStars": 44283
+      },
+      {
+        "name": "elementalsouls/Claude-BugHunter",
+        "stars": 35319,
+        "monthlyStars": 29974
+      },
+      {
+        "name": "sherlock-project/sherlock",
+        "stars": 121089,
+        "monthlyStars": 25867
+      },
+      {
+        "name": "obra/superpowers",
+        "stars": 332855,
+        "monthlyStars": 24626
+      },
+      {
+        "name": "milind-soni/OpenMausBot",
+        "stars": 30623,
+        "monthlyStars": 18877
+      },
+      {
+        "name": "anthropics/skills",
+        "stars": 204417,
+        "monthlyStars": 17628
+      },
+      {
+        "name": "NVIDIA/auto-ontology",
+        "stars": 19193,
+        "monthlyStars": 15591
+      },
+      {
+        "name": "mvanhorn/last30days-skill",
+        "stars": 80695,
+        "monthlyStars": 14334
+      },
+      {
+        "name": "google/elephant-goldfish-model",
+        "stars": 24999,
+        "monthlyStars": 13408
+      },
+      {
+        "name": "HKUDS/CLI-Anything",
+        "stars": 70995,
+        "monthlyStars": 12922
+      },
+      {
+        "name": "vercel-labs/agent-browser",
+        "stars": 55529,
+        "monthlyStars": 10163
+      },
+      {
+        "name": "kajisho5/ffmpeg-skill",
+        "stars": 14288,
+        "monthlyStars": 9734
+      },
+      {
+        "name": "ZhuLinsen/daily_stock_analysis",
+        "stars": 75984,
+        "monthlyStars": 8748
+      },
+      {
+        "name": "google-labs-code/stitch-skills",
+        "stars": 16482,
+        "monthlyStars": 7782
+      },
+      {
+        "name": "backnotprop/plannotator",
+        "stars": 16507,
+        "monthlyStars": 6704
+      },
+      {
+        "name": "p-e-w/heretic",
+        "stars": 45497,
+        "monthlyStars": 6402
+      },
+      {
+        "name": "tradermonty/claude-trading-skills",
+        "stars": 9773,
+        "monthlyStars": 6149
+      },
+      {
+        "name": "LadybirdBrowser/ladybird",
+        "stars": 70453,
+        "monthlyStars": 3790
+      }
+    ]
   }
 ]
