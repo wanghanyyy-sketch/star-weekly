@@ -1087,5 +1087,76 @@
         "weeklyStars": 440
       }
     ]
+  },
+  {
+    "date": "2026-12-06",
+    "collectedAt": "2026-12-06T01:29:01Z",
+    "repos": [
+      {
+        "name": "stablyai/orca",
+        "stars": 158313,
+        "weeklyStars": 14537
+      },
+      {
+        "name": "obra/superpowers",
+        "stars": 333351,
+        "weeklyStars": 5922
+      },
+      {
+        "name": "cathrynlavery/diagram-design",
+        "stars": 79569,
+        "weeklyStars": 4816
+      },
+      {
+        "name": "VoltAgent/awesome-design-md",
+        "stars": 134847,
+        "weeklyStars": 4625
+      },
+      {
+        "name": "zhouxiaoka/autoclip",
+        "stars": 22357,
+        "weeklyStars": 4478
+      },
+      {
+        "name": "mvanhorn/last30days-skill",
+        "stars": 81075,
+        "weeklyStars": 4425
+      },
+      {
+        "name": "mjmirza/app-store-compliance",
+        "stars": 11245,
+        "weeklyStars": 3008
+      },
+      {
+        "name": "google-labs-code/stitch-skills",
+        "stars": 16722,
+        "weeklyStars": 2930
+      },
+      {
+        "name": "p-e-w/heretic",
+        "stars": 45722,
+        "weeklyStars": 2158
+      },
+      {
+        "name": "thesysdev/openui",
+        "stars": 18239,
+        "weeklyStars": 2111
+      },
+      {
+        "name": "cursor/plugins",
+        "stars": 21905,
+        "weeklyStars": 1728
+      },
+      {
+        "name": "anthropics/formal-math",
+        "stars": 2033,
+        "weeklyStars": 864
+      },
+      {
+        "name": "yc-software/qm",
+        "stars": 16360,
+        "weeklyStars": 530
+      }
+    ]
   }
 ]

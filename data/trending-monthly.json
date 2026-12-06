@@ -1,5 +1,5 @@
 {
-  "collectedAt": "2026-12-05T01:43:40Z",
+  "collectedAt": "2026-12-06T01:29:11Z",
   "source": "https://github.com/trending?since=monthly",
   "sourceOriginal": "https://github.com/trending?since=monthly",
   "mode": "live",
@@ -9,9 +9,9 @@
       "name": "pingdotgg/t3code",
       "description": "The best way to control Claude Code, Codex and more from any computer or phone",
       "language": "TypeScript",
-      "stars": 89514,
+      "stars": 90322,
       "starsApprox": false,
-      "monthlyStars": 44283,
+      "monthlyStars": 43200,
       "tags": [
         "agent-orchestration",
         "agents",
@@ -24,7 +24,7 @@
       ],
       "category": "AI / Agent",
       "homepage": "https://t3.codes",
-      "readmeIntro": "T3 Code runs the coding agents on your machine and gives them one fast interface. Start a thread at your desk, then approve the next step from your phone. It works with Claude Code, Codex, Cursor, OpenCode, Grok Build, Antigravity, Kiro, Pi, Muse Code, fx, and any [ACP](./docs/user/providers-acp.md) agent. If an agent is set up on your computer, T3 Code can ",
+      "readmeIntro": "T3 Code runs the coding agents on your machine and gives them one fast interface. Start a thread at your desk, then approve the next step from your phone. It works with Claude Code, Codex, OpenCode, Grok Build, Antigravity, Kiro, Pi, Muse Code, fx, and any [ACP](./docs/user/providers-acp.md) agent. If an agent is set up on your computer, T3 Code can control ",
       "visuals": [
         {
           "url": "https://raw.githubusercontent.com/pingdotgg/t3code/main/assets/prod/t3-black-web-icon-192x192.png",
@@ -41,61 +41,12 @@
       ]
     },
     {
-      "name": "elementalsouls/Claude-BugHunter",
-      "description": "A Claude Code skill bundle for bug hunting and external red-team work - 85 skills, 16 slash commands, 681 disclosed-report patterns curated across 24 core vulnerability classes, plus enterprise identity + infrastructure attack matrices.",
-      "language": "Python",
-      "stars": 35319,
-      "starsApprox": false,
-      "monthlyStars": 29974,
-      "tags": [
-        "ai-security",
-        "anthropic",
-        "application-security",
-        "bug-bounty",
-        "bugbounty",
-        "bugcrowd",
-        "claude",
-        "claude-code",
-        "claude-skills",
-        "ethical-hacking",
-        "hackerone",
-        "offensive-security",
-        "pentesting",
-        "red-team",
-        "security-tools",
-        "web-security"
-      ],
-      "category": "AI / Agent",
-      "homepage": "https://elementalsouls.github.io/Claude-BugHunter/",
-      "readmeIntro": "> A self-contained Claude skill bundle for bug hunting and external red-team work · 85 skills · 16 slash commands · 681 disclosed-report patterns (633 now individually cited & auditable) across 24 core vulnerability classes · enterprise identity + infrastructure attack matrices · engagement-folder scaffolding · Burp MCP integration · battle-tested across aut",
-      "visuals": [
-        {
-          "url": "https://raw.githubusercontent.com/elementalsouls/Claude-BugHunter/main/assets/sponsors/apismart-light.png",
-          "alt": "ApiSmart",
-          "source": "项目 README 配图",
-          "cachedUrl": "./assets/media/66acf93b6adf556cac25.webp"
-        },
-        {
-          "url": "https://raw.githubusercontent.com/elementalsouls/Claude-BugHunter/main/assets/sponsors/tw360-light.svg",
-          "alt": "ThreatWatch360",
-          "source": "项目 README 配图",
-          "cachedUrl": "./assets/media/eb14374e28ab75dd75a8.webp"
-        },
-        {
-          "url": "https://raw.githubusercontent.com/elementalsouls/Claude-BugHunter/main/assets/banner-v2.svg",
-          "alt": "claude-bughunter banner",
-          "source": "项目 README 配图",
-          "cachedUrl": "./assets/media/abb4436f565ff626f2e2.webp"
-        }
-      ]
-    },
-    {
       "name": "sherlock-project/sherlock",
       "description": "Hunt down social media accounts by username across social networks",
       "language": "Python",
-      "stars": 121089,
+      "stars": 121341,
       "starsApprox": false,
-      "monthlyStars": 25867,
+      "monthlyStars": 25862,
       "tags": [
         "cli",
         "cti",
@@ -136,9 +87,9 @@
       "name": "obra/superpowers",
       "description": "An agentic skills framework & software development methodology that works.",
       "language": "Shell",
-      "stars": 332855,
+      "stars": 333351,
       "starsApprox": false,
-      "monthlyStars": 24626,
+      "monthlyStars": 24523,
       "tags": [
         "ai",
         "brainstorming",
@@ -158,9 +109,9 @@
       "name": "milind-soni/OpenMausBot",
       "description": "Open-source Grok Bot alternative with a virtual machine that bots can use",
       "language": "TypeScript",
-      "stars": 30623,
+      "stars": 30851,
       "starsApprox": false,
-      "monthlyStars": 18877,
+      "monthlyStars": 18546,
       "tags": [
         "ai-agents",
         "claude-code",
@@ -202,9 +153,9 @@
       "name": "anthropics/skills",
       "description": "Public repository for Agent Skills",
       "language": "Python",
-      "stars": 204417,
+      "stars": 204781,
       "starsApprox": false,
-      "monthlyStars": 17628,
+      "monthlyStars": 17641,
       "tags": [
         "agent-skills"
       ],
@@ -214,38 +165,12 @@
       "visuals": []
     },
     {
-      "name": "NVIDIA/auto-ontology",
-      "description": "Auto Ontology is a Python framework for building semantic, graph-based reasoning layers over data. It enables deterministic query generation, better context retrieval, and more explainable AI for LLM and agent workflows.",
-      "language": "Python",
-      "stars": 19193,
-      "starsApprox": false,
-      "monthlyStars": 15591,
-      "tags": [],
-      "category": "AI / Agent",
-      "homepage": "",
-      "readmeIntro": "SPDX-FileCopyrightText: Copyright (c) 2026, NVIDIA CORPORATION & AFFILIATES. Agents can retrieve documents and query databases, but reliability gates agentic analytics: a revenue metric answered faster is worth nothing if the number is wrong. Agents need context to answer accurately: what each business concept means, where it lives, how it connects, how to c",
-      "visuals": [
-        {
-          "url": "https://raw.githubusercontent.com/NVIDIA/auto-ontology/main/docs/assets/ontology-graph.png",
-          "alt": "Semantic graph of the Wide World Importers ontology, with the Order term selected",
-          "source": "项目 README 配图",
-          "cachedUrl": "./assets/media/eebe345f82af1e758f05.webp"
-        },
-        {
-          "url": "https://raw.githubusercontent.com/NVIDIA/auto-ontology/main/docs/assets/qa-example.png",
-          "alt": "Chat answering which products drive the most revenue and highest customer count, with the generated SQL and a revenue chart",
-          "source": "项目 README 配图",
-          "cachedUrl": "./assets/media/866022c22638fca706ec.webp"
-        }
-      ]
-    },
-    {
       "name": "mvanhorn/last30days-skill",
       "description": "The #1 agentic social search engine. AI agent skill that researches any topic across Reddit, X, YouTube, TikTok, HN, Polymarket & 15+ sources.",
       "language": "Python",
-      "stars": 80695,
+      "stars": 81075,
       "starsApprox": false,
-      "monthlyStars": 14334,
+      "monthlyStars": 14560,
       "tags": [
         "agent-skills",
         "artificial-intelligence",
@@ -297,9 +222,9 @@
       "name": "google/elephant-goldfish-model",
       "description": "Open-source plugin for designing and reviewing software with agents",
       "language": "Python",
-      "stars": 24999,
+      "stars": 25295,
       "starsApprox": false,
-      "monthlyStars": 13408,
+      "monthlyStars": 13183,
       "tags": [
         "agent-skills",
         "ai-agents",
@@ -346,9 +271,9 @@
       "name": "HKUDS/CLI-Anything",
       "description": "\"CLI-Anything: Making ALL Software Agent-Native\" -- CLI-Hub: https://clianything.cc/",
       "language": "Python",
-      "stars": 70995,
+      "stars": 71283,
       "starsApprox": false,
-      "monthlyStars": 12922,
+      "monthlyStars": 13168,
       "tags": [],
       "category": "AI / Agent",
       "homepage": "https://clianything.cc/",
@@ -375,12 +300,38 @@
       ]
     },
     {
+      "name": "NVIDIA/auto-ontology",
+      "description": "Auto Ontology is a Python framework for building semantic, graph-based reasoning layers over data. It enables deterministic query generation, better context retrieval, and more explainable AI for LLM and agent workflows.",
+      "language": "Python",
+      "stars": 19366,
+      "starsApprox": false,
+      "monthlyStars": 13148,
+      "tags": [],
+      "category": "AI / Agent",
+      "homepage": "",
+      "readmeIntro": "SPDX-FileCopyrightText: Copyright (c) 2026, NVIDIA CORPORATION & AFFILIATES. Agents can retrieve documents and query databases, but reliability gates agentic analytics: a revenue metric answered faster is worth nothing if the number is wrong. Agents need context to answer accurately: what each business concept means, where it lives, how it connects, how to c",
+      "visuals": [
+        {
+          "url": "https://raw.githubusercontent.com/NVIDIA/auto-ontology/main/docs/assets/ontology-graph.png",
+          "alt": "Semantic graph of the Wide World Importers ontology, with the Order term selected",
+          "source": "项目 README 配图",
+          "cachedUrl": "./assets/media/eebe345f82af1e758f05.webp"
+        },
+        {
+          "url": "https://raw.githubusercontent.com/NVIDIA/auto-ontology/main/docs/assets/qa-example.png",
+          "alt": "Chat answering which products drive the most revenue and highest customer count, with the generated SQL and a revenue chart",
+          "source": "项目 README 配图",
+          "cachedUrl": "./assets/media/866022c22638fca706ec.webp"
+        }
+      ]
+    },
+    {
       "name": "vercel-labs/agent-browser",
       "description": "Browser automation CLI for AI agents",
       "language": "Rust",
-      "stars": 55529,
+      "stars": 55659,
       "starsApprox": false,
-      "monthlyStars": 10163,
+      "monthlyStars": 10182,
       "tags": [],
       "category": "AI / Agent",
       "homepage": "https://agent-browser.dev",
@@ -391,9 +342,9 @@
       "name": "kajisho5/ffmpeg-skill",
       "description": "Local video editor for coding agents: 41 FFmpeg tools with a machine-readable contract and an MCP server, for Claude Code, Cursor and Codex. Cut, captions, reframe, loudness, platform exports. No cloud, no API keys.",
       "language": "Python",
-      "stars": 14288,
+      "stars": 14519,
       "starsApprox": false,
-      "monthlyStars": 9734,
+      "monthlyStars": 9887,
       "tags": [
         "agent-skills",
         "ai-agents",
@@ -457,9 +408,9 @@
       "name": "ZhuLinsen/daily_stock_analysis",
       "description": "LLM 驱动的多市场股票智能分析系统：多源行情、实时新闻、决策看板与自动推送，支持零成本定时运行。  LLM-powered multi-market stock analysis system with multi-source market data, real-time news, decision dashboard, automated notifications, and cost-free scheduled runs.",
       "language": "Python",
-      "stars": 75984,
+      "stars": 76171,
       "starsApprox": false,
-      "monthlyStars": 8748,
+      "monthlyStars": 8847,
       "tags": [
         "a-stock",
         "ai-agent",
@@ -496,9 +447,9 @@
       "name": "google-labs-code/stitch-skills",
       "description": "A library of Agent Skills designed to work with the Stitch MCP server. Each skill follows the Agent Skills open standard, for compatibility with coding agents such as Antigravity, Gemini CLI, Claude Code, Cursor.",
       "language": "TypeScript",
-      "stars": 16482,
+      "stars": 16722,
       "starsApprox": false,
-      "monthlyStars": 7782,
+      "monthlyStars": 8026,
       "tags": [
         "Skill",
         "MCP",
@@ -526,9 +477,9 @@
       "name": "backnotprop/plannotator",
       "description": "The workspace to stay in the loop and on top of agents - shape, decide, plan, annotate, review code, share with team, and send all feedback to agents with one click. ",
       "language": "TypeScript",
-      "stars": 16507,
+      "stars": 16615,
       "starsApprox": false,
-      "monthlyStars": 6704,
+      "monthlyStars": 6788,
       "tags": [
         "agents",
         "claude-code",
@@ -555,7 +506,7 @@
       ],
       "category": "AI / Agent",
       "homepage": "https://plannotator.ai",
-      "readmeIntro": "Plannotator is a local, browser-based review surface for AI coding agents: Claude Code, Codex, Copilot CLI, Gemini CLI, OpenCode, Kiro, Droid, Amp, DeepSeek Harness, and Pi. Plannotator Inbox also works with personal assistants (Grok Bot, Muse, Hermes, OpenClaw). Annotate plans, specs, messages, html, then send the feedback to your agent. Review local change",
+      "readmeIntro": "English | <a href=\"README.zh-CN.md\">简体中文</a> | <a href=\"README.vi.md\">Tiếng Việt</a> Plannotator is a local, browser-based review surface for AI coding agents: Claude Code, Codex, Copilot CLI, Gemini CLI, OpenCode, Kiro, Droid, Amp, DeepSeek Harness, ZCode, and Pi. Plannotator Inbox also works with personal assistants (Grok Bot, Muse, Hermes, OpenClaw). Anno",
       "visuals": [
         {
           "url": "https://raw.githubusercontent.com/backnotprop/plannotator/main/.github/assets/banner.webp",
@@ -581,9 +532,9 @@
       "name": "p-e-w/heretic",
       "description": "Training-free language model modification: Remove censorship, suppress slop, reduce sycophancy, and more",
       "language": "Python",
-      "stars": 45497,
+      "stars": 45722,
       "starsApprox": false,
-      "monthlyStars": 6402,
+      "monthlyStars": 6332,
       "tags": [
         "abliteration",
         "anti-censorship",
@@ -602,9 +553,9 @@
       "name": "tradermonty/claude-trading-skills",
       "description": "Claude Code skills for equity investors and traders — market analysis, technical charting, economic calendars, screeners, and trading strategy development.",
       "language": "Python",
-      "stars": 9773,
+      "stars": 9922,
       "starsApprox": false,
-      "monthlyStars": 6149,
+      "monthlyStars": 6238,
       "tags": [],
       "category": "AI / Agent",
       "homepage": "https://tradermonty.github.io/claude-trading-skills/",
@@ -631,19 +582,37 @@
       ]
     },
     {
-      "name": "LadybirdBrowser/ladybird",
-      "description": "Truly independent web browser",
-      "language": "Rust",
-      "stars": 70453,
+      "name": "obsidianmd/obsidian-skills",
+      "description": "Teach your agent to use Obsidian and open formats including Markdown, Bases, JSON Canvas.",
+      "language": "Shell",
+      "stars": 56461,
       "starsApprox": false,
-      "monthlyStars": 3790,
+      "monthlyStars": 5713,
       "tags": [
-        "browser",
-        "browser-engine"
+        "agents",
+        "agentskills",
+        "bases",
+        "chatgpt",
+        "claude",
+        "claude-code",
+        "claude-skills",
+        "cli",
+        "codex",
+        "defuddle",
+        "grok-bot",
+        "hermes",
+        "jsoncanvas",
+        "knap",
+        "markdown",
+        "md",
+        "obsidian",
+        "openclaw",
+        "opencode",
+        "skills"
       ],
-      "category": "网页开发",
-      "homepage": "https://ladybird.org",
-      "readmeIntro": "> Ladybird is alpha software, so some websites won’t work, and it will crash sometimes. > When that happens, tell us! You can report a broken site from inside the browser. > After a crash, you can read the crash report and decide whether to send it. > Our [privacy policy](https://ladybird.org/privacy/) has the details. We aim to build a complete, usable brow",
+      "category": "AI / Agent",
+      "homepage": "",
+      "readmeIntro": "These skills follow the [Agent Skills specification](https://agentskills.io/specification), so they work with any agent that supports skills, including Claude Code, Claude, ChatGPT, Antigravity, Cursor, GitHub Copilot, Grok Bot, Hermes Agent, Kiro, Muse, OpenCode, and [many more](https://agentskills.io/clients). Obsidian is an official plugin for Claude, Cha",
       "visuals": []
     }
   ]
