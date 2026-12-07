@@ -1478,5 +1478,96 @@
         "monthlyStars": 5713
       }
     ]
+  },
+  {
+    "date": "2026-12-07",
+    "collectedAt": "2026-12-07T01:34:50Z",
+    "repos": [
+      {
+        "name": "pingdotgg/t3code",
+        "stars": 91208,
+        "monthlyStars": 42374
+      },
+      {
+        "name": "elementalsouls/Claude-BugHunter",
+        "stars": 35922,
+        "monthlyStars": 30664
+      },
+      {
+        "name": "obra/superpowers",
+        "stars": 333925,
+        "monthlyStars": 24444
+      },
+      {
+        "name": "sherlock-project/sherlock",
+        "stars": 121638,
+        "monthlyStars": 24249
+      },
+      {
+        "name": "Nutlope/hallmark",
+        "stars": 67839,
+        "monthlyStars": 18721
+      },
+      {
+        "name": "anthropics/skills",
+        "stars": 205165,
+        "monthlyStars": 17647
+      },
+      {
+        "name": "milind-soni/OpenMausBot",
+        "stars": 31036,
+        "monthlyStars": 16838
+      },
+      {
+        "name": "mvanhorn/last30days-skill",
+        "stars": 81465,
+        "monthlyStars": 14858
+      },
+      {
+        "name": "HKUDS/CLI-Anything",
+        "stars": 71499,
+        "monthlyStars": 13363
+      },
+      {
+        "name": "kajisho5/ffmpeg-skill",
+        "stars": 14757,
+        "monthlyStars": 10064
+      },
+      {
+        "name": "ZhuLinsen/daily_stock_analysis",
+        "stars": 76426,
+        "monthlyStars": 9048
+      },
+      {
+        "name": "google-labs-code/stitch-skills",
+        "stars": 16979,
+        "monthlyStars": 8309
+      },
+      {
+        "name": "backnotprop/plannotator",
+        "stars": 16729,
+        "monthlyStars": 6904
+      },
+      {
+        "name": "p-e-w/heretic",
+        "stars": 46048,
+        "monthlyStars": 6385
+      },
+      {
+        "name": "tradermonty/claude-trading-skills",
+        "stars": 10078,
+        "monthlyStars": 6372
+      },
+      {
+        "name": "obsidianmd/obsidian-skills",
+        "stars": 56802,
+        "monthlyStars": 5952
+      },
+      {
+        "name": "LadybirdBrowser/ladybird",
+        "stars": 70782,
+        "monthlyStars": 4100
+      }
+    ]
   }
 ]

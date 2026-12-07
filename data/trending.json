@@ -1,5 +1,5 @@
 {
-  "collectedAt": "2026-12-06T01:29:01Z",
+  "collectedAt": "2026-12-07T01:34:39Z",
   "source": "https://github.com/trending?since=weekly",
   "sourceOriginal": "https://github.com/trending?since=weekly",
   "mode": "live",
@@ -9,9 +9,9 @@
       "name": "stablyai/orca",
       "description": "Orca lets you run a fleet of bots with your own subscription (e.g. Claude Code, Grok, Agy, Codex). Available on desktop, mobile and remote runtime.",
       "language": "TypeScript",
-      "stars": 158313,
+      "stars": 160336,
       "starsApprox": false,
-      "weeklyStars": 14537,
+      "weeklyStars": 15240,
       "tags": [
         "agent-ide",
         "ai-agents",
@@ -59,12 +59,84 @@
       ]
     },
     {
+      "name": "elementalsouls/Claude-BugHunter",
+      "description": "A Claude Code skill bundle for bug hunting and external red-team work - 85 skills, 16 slash commands, 681 disclosed-report patterns curated across 24 core vulnerability classes, plus enterprise identity + infrastructure attack matrices.",
+      "language": "Python",
+      "stars": 35922,
+      "starsApprox": false,
+      "weeklyStars": 7983,
+      "tags": [
+        "ai-security",
+        "anthropic",
+        "application-security",
+        "bug-bounty",
+        "bugbounty",
+        "bugcrowd",
+        "claude",
+        "claude-code",
+        "claude-skills",
+        "ethical-hacking",
+        "hackerone",
+        "offensive-security",
+        "pentesting",
+        "red-team",
+        "security-tools",
+        "web-security"
+      ],
+      "category": "AI / Agent",
+      "homepage": "https://elementalsouls.github.io/Claude-BugHunter/",
+      "readmeIntro": "> A self-contained Claude skill bundle for bug hunting and external red-team work · 85 skills · 16 slash commands · 681 disclosed-report patterns (633 now individually cited & auditable) across 24 core vulnerability classes · enterprise identity + infrastructure attack matrices · engagement-folder scaffolding · Burp MCP integration · battle-tested across aut",
+      "visuals": [
+        {
+          "url": "https://raw.githubusercontent.com/elementalsouls/Claude-BugHunter/main/assets/sponsors/apismart-light.png",
+          "alt": "ApiSmart",
+          "source": "项目 README 配图",
+          "cachedUrl": "./assets/media/66acf93b6adf556cac25.webp"
+        },
+        {
+          "url": "https://raw.githubusercontent.com/elementalsouls/Claude-BugHunter/main/assets/sponsors/tw360-light.svg",
+          "alt": "ThreatWatch360",
+          "source": "项目 README 配图",
+          "cachedUrl": "./assets/media/eb14374e28ab75dd75a8.webp"
+        },
+        {
+          "url": "https://raw.githubusercontent.com/elementalsouls/Claude-BugHunter/main/assets/banner-v2.svg",
+          "alt": "claude-bughunter banner",
+          "source": "项目 README 配图",
+          "cachedUrl": "./assets/media/abb4436f565ff626f2e2.webp"
+        }
+      ]
+    },
+    {
+      "name": "VoltAgent/awesome-design-md",
+      "description": "A collection of DESIGN.md files analysis by popular brand design systems. Drop one into your project and let coding agents generate a matching UI.",
+      "language": "未知",
+      "stars": 135830,
+      "starsApprox": false,
+      "weeklyStars": 5939,
+      "tags": [
+        "awesome-list",
+        "design-md",
+        "design-system",
+        "design-tokens",
+        "figma",
+        "landing-page",
+        "vibe-coding",
+        "vibe-design",
+        "vibecoding"
+      ],
+      "category": "AI / Agent",
+      "homepage": "https://getdesign.md/design-md-pro",
+      "readmeIntro": "Copy a DESIGN.md into your project, tell your AI agent “build me a page that looks like this,” and generate high-quality UI that stays visually consistent with the design language. Built with real design depth — including analyzed patterns, tokens, and rules — for high-quality UI generation, not surface-level outputs. DESIGN.md is a plain-text design system ",
+      "visuals": []
+    },
+    {
       "name": "obra/superpowers",
       "description": "An agentic skills framework & software development methodology that works.",
       "language": "Shell",
-      "stars": 333351,
+      "stars": 333925,
       "starsApprox": false,
-      "weeklyStars": 5922,
+      "weeklyStars": 5642,
       "tags": [
         "ai",
         "brainstorming",
@@ -84,9 +156,9 @@
       "name": "cathrynlavery/diagram-design",
       "description": "Editorial diagram design for Claude Code, Codex, GitHub Copilot, Cursor, Factory Droid, Qoder, and Pi. 54 diagram types. Self-contained HTML + SVG. No shadows. No Mermaid slop.",
       "language": "HTML",
-      "stars": 79569,
+      "stars": 79923,
       "starsApprox": false,
-      "weeklyStars": 4816,
+      "weeklyStars": 4658,
       "tags": [
         "agent-skills",
         "claude-code",
@@ -122,88 +194,12 @@
       ]
     },
     {
-      "name": "VoltAgent/awesome-design-md",
-      "description": "A collection of DESIGN.md files analysis by popular brand design systems. Drop one into your project and let coding agents generate a matching UI.",
-      "language": "未知",
-      "stars": 134847,
-      "starsApprox": false,
-      "weeklyStars": 4625,
-      "tags": [
-        "awesome-list",
-        "design-md",
-        "design-system",
-        "design-tokens",
-        "figma",
-        "landing-page",
-        "vibe-coding",
-        "vibe-design",
-        "vibecoding"
-      ],
-      "category": "AI / Agent",
-      "homepage": "https://getdesign.md/design-md-pro",
-      "readmeIntro": "Copy a DESIGN.md into your project, tell your AI agent “build me a page that looks like this,” and generate high-quality UI that stays visually consistent with the design language. Built with real design depth — including analyzed patterns, tokens, and rules — for high-quality UI generation, not surface-level outputs. DESIGN.md is a plain-text design system ",
-      "visuals": []
-    },
-    {
-      "name": "zhouxiaoka/autoclip",
-      "description": "AutoClip｜The open-source OpusClip alternative — local-first AI clipping & MCP server, zero subscriptions. 一个链接，一键出片。开源 AI 视频剪辑桌面工具，将播客、访谈、课程等长视频自动剪成短视频，生成字幕、封面和发布文案，适配抖音、小红书、TikTok、Reels 与 YouTube Shorts。",
-      "language": "Python",
-      "stars": 22357,
-      "starsApprox": false,
-      "weeklyStars": 4478,
-      "tags": [
-        "ai-agent",
-        "ai-video-editor",
-        "claude-code",
-        "content-repurposing",
-        "desktop-app",
-        "douyin",
-        "instagram-reels",
-        "local-first",
-        "mcp",
-        "mcp-server",
-        "open-source",
-        "opusclip-alternative",
-        "podcast",
-        "subtitles",
-        "tiktok",
-        "video-clipping",
-        "video-editing-software",
-        "whisper",
-        "xiaohongshu",
-        "youtube-shorts"
-      ],
-      "category": "AI / Agent",
-      "homepage": "https://autoclip.tv/",
-      "readmeIntro": "⭐ <em>Free, MIT-licensed, zero subscriptions — everything cuts and renders on your machine. Star the repo if you find it useful!</em> Drop in a link, local video, or live stream replay — AutoClip finds the best moments, tracks the speaker, burns in captions, generates covers, and exports ready-to-post clips for TikTok, Shorts, Reels, YouTube, Douyin, Xiaohon",
-      "visuals": [
-        {
-          "url": "https://raw.githubusercontent.com/zhouxiaoka/autoclip/main/src-tauri/icons/128x128.png",
-          "alt": "AutoClip",
-          "source": "项目 README 配图",
-          "cachedUrl": "./assets/media/58644bb18434025fb4d8.webp"
-        },
-        {
-          "url": "https://raw.githubusercontent.com/zhouxiaoka/autoclip/main/docs/images/download-button.svg",
-          "alt": "Download AutoClip",
-          "source": "项目 README 配图",
-          "cachedUrl": "./assets/media/6454f9398a46ae1a1b5a.webp"
-        },
-        {
-          "url": "https://raw.githubusercontent.com/zhouxiaoka/autoclip/main/docs/images/v1.6/style-cloner-bar.png",
-          "alt": "AutoClip Style Picker with Brand Variables, Clone Style, and Zip Import",
-          "source": "项目 README 配图",
-          "cachedUrl": "./assets/media/ecff4f47ccbe98c83547.webp"
-        }
-      ]
-    },
-    {
       "name": "mvanhorn/last30days-skill",
       "description": "The #1 agentic social search engine. AI agent skill that researches any topic across Reddit, X, YouTube, TikTok, HN, Polymarket & 15+ sources.",
       "language": "Python",
-      "stars": 81075,
+      "stars": 81465,
       "starsApprox": false,
-      "weeklyStars": 4425,
+      "weeklyStars": 4233,
       "tags": [
         "agent-skills",
         "artificial-intelligence",
@@ -252,116 +248,65 @@
       ]
     },
     {
-      "name": "mjmirza/app-store-compliance",
-      "description": "Avoid common App Store and Google Play rejections. Open playbook and pre-submission guard with 128 documented rejection patterns and fixes, privacy manifest and Data safety checks, 117 tracked deadlines (EU AI Act, DSA, COPPA, age laws), and a skill for AI coding agents.",
-      "language": "Shell",
-      "stars": 11245,
+      "name": "zhouxiaoka/autoclip",
+      "description": "AutoClip｜The open-source OpusClip alternative — local-first AI clipping & MCP server, zero subscriptions. 一个链接，一键出片。开源 AI 视频剪辑桌面工具，将播客、访谈、课程等长视频自动剪成短视频，生成字幕、封面和发布文案，适配抖音、小红书、TikTok、Reels 与 YouTube Shorts。",
+      "language": "Python",
+      "stars": 22666,
       "starsApprox": false,
-      "weeklyStars": 3008,
+      "weeklyStars": 4162,
       "tags": [
-        "accessibility",
-        "ai-agents",
-        "android",
-        "app-review-guidelines",
-        "app-store",
-        "app-store-connect",
-        "app-store-rejection",
-        "app-store-review",
+        "ai-agent",
+        "ai-video-editor",
         "claude-code",
-        "coppa",
-        "data-safety",
-        "eu-ai-act",
-        "gdpr",
-        "google-play",
-        "google-play-policy",
-        "ios",
-        "mobile-compliance",
-        "play-console",
-        "pre-submission-checklist",
-        "privacy-manifest"
+        "content-repurposing",
+        "desktop-app",
+        "douyin",
+        "instagram-reels",
+        "local-first",
+        "mcp",
+        "mcp-server",
+        "open-source",
+        "opusclip-alternative",
+        "podcast",
+        "subtitles",
+        "tiktok",
+        "video-clipping",
+        "video-editing-software",
+        "whisper",
+        "xiaohongshu",
+        "youtube-shorts"
       ],
       "category": "AI / Agent",
-      "homepage": "https://mjmirza.github.io/app-store-compliance/",
-      "readmeIntro": "Catch App Store and Google Play rejection causes before the reviewer does. A reference and a pre-submission guard for iOS and Android apps that is plain about what a scan can prove and what still needs a person. It does not guarantee approval. Read it as a website at [mjmirza.github.io/app-store-compliance](https://mjmirza.github.io/app-store-compliance/). P",
+      "homepage": "https://autoclip.tv/",
+      "readmeIntro": "⭐ <em>Free, MIT-licensed, zero subscriptions — everything cuts and renders on your machine. Star the repo if you find it useful!</em> Drop in a link, local video, or live stream replay — AutoClip finds the best moments, tracks the speaker, burns in captions, generates covers, and exports ready-to-post clips for TikTok, Shorts, Reels, YouTube, Douyin, Xiaohon",
       "visuals": [
         {
-          "url": "https://raw.githubusercontent.com/mjmirza/app-store-compliance/main/assets/apple.png",
-          "alt": "Apple",
+          "url": "https://raw.githubusercontent.com/zhouxiaoka/autoclip/main/src-tauri/icons/128x128.png",
+          "alt": "AutoClip",
           "source": "项目 README 配图",
-          "cachedUrl": "./assets/media/68e3a57cf70a472ee34f.webp"
+          "cachedUrl": "./assets/media/58644bb18434025fb4d8.webp"
         },
         {
-          "url": "https://raw.githubusercontent.com/mjmirza/app-store-compliance/main/assets/android.png",
-          "alt": "Android",
+          "url": "https://raw.githubusercontent.com/zhouxiaoka/autoclip/main/docs/images/download-button.svg",
+          "alt": "Download AutoClip",
           "source": "项目 README 配图",
-          "cachedUrl": "./assets/media/d84f3f9e812e1cf36243.webp"
+          "cachedUrl": "./assets/media/6454f9398a46ae1a1b5a.webp"
         },
         {
-          "url": "https://raw.githubusercontent.com/mjmirza/app-store-compliance/main/assets/first-try-approval.png",
-          "alt": "Reddit thread in which a developer reports that after running the one time check and fixing what it found, their app was approved ",
+          "url": "https://raw.githubusercontent.com/zhouxiaoka/autoclip/main/docs/images/v1.6/style-cloner-bar.png",
+          "alt": "AutoClip Style Picker with Brand Variables, Clone Style, and Zip Import",
           "source": "项目 README 配图",
-          "cachedUrl": "./assets/media/f9fbe642b4c77d6d38be.webp"
+          "cachedUrl": "./assets/media/ecff4f47ccbe98c83547.webp"
         }
       ]
-    },
-    {
-      "name": "google-labs-code/stitch-skills",
-      "description": "A library of Agent Skills designed to work with the Stitch MCP server. Each skill follows the Agent Skills open standard, for compatibility with coding agents such as Antigravity, Gemini CLI, Claude Code, Cursor.",
-      "language": "TypeScript",
-      "stars": 16722,
-      "starsApprox": false,
-      "weeklyStars": 2930,
-      "tags": [
-        "Skill",
-        "MCP",
-        "AI"
-      ],
-      "zhSummary": "围绕 Stitch MCP 的智能体技能库，遵循 Agent Skills 标准，支持多种 AI 编程助手使用。",
-      "features": [
-        "可复用 Agent Skills",
-        "MCP 集成",
-        "多种 AI 编程工具兼容"
-      ],
-      "audience": "需要扩展 AI 编程助手功能的开发者",
-      "useCase": "为已有的 AI 编程助手添加设计和网页构建方面的可复用技能。",
-      "featureDetails": [
-        "把设计或构建任务组织成可重用的技能文件与工作流程。",
-        "围绕 Stitch 工具与智能体的协同使用组织能力。",
-        "遵循公开的技能标准，以便在多种 AI 编程助手中使用。"
-      ],
-      "category": "AI / Agent",
-      "homepage": "https://stitch.withgoogle.com/docs/mcp/setup",
-      "readmeIntro": "A collection of agent skills and plugins for [Google Stitch](https://stitch.withgoogle.com), following the [Agent Skills](https://agentskills.io) open standard. Compatible with coding agents including Antigravity, Claude Code, Codex, Cursor, GitHub Copilot, and OpenCode. These skills require the Stitch MCP server (https://stitch.googleapis.com/mcp). 1. Creat",
-      "visuals": []
-    },
-    {
-      "name": "p-e-w/heretic",
-      "description": "Training-free language model modification: Remove censorship, suppress slop, reduce sycophancy, and more",
-      "language": "Python",
-      "stars": 45722,
-      "starsApprox": false,
-      "weeklyStars": 2158,
-      "tags": [
-        "abliteration",
-        "anti-censorship",
-        "anticensorship",
-        "censorship",
-        "censorship-resistance",
-        "llm",
-        "transformer"
-      ],
-      "category": "其他",
-      "homepage": "https://heretic-project.org",
-      "readmeIntro": "which can reduce the amount of VRAM required to process a model to the same amount that is used to run a typical quantized version of it, at a slight accuracy cost. Set the quantization option to bnb4bit to enable this. Heretic is a unique tool that lets you do what only corporations with access to massive computing power usually do: Modify, rather than mere",
-      "visuals": []
     },
     {
       "name": "thesysdev/openui",
       "description": "The Open Standard for Generative UI",
       "language": "TypeScript",
-      "stars": 18239,
+      "stars": 19351,
       "starsApprox": false,
-      "weeklyStars": 2111,
+      "weeklyStars": 3232,
       "tags": [
         "ag-ui",
         "agent",
@@ -393,12 +338,110 @@
       ]
     },
     {
+      "name": "google-labs-code/stitch-skills",
+      "description": "A library of Agent Skills designed to work with the Stitch MCP server. Each skill follows the Agent Skills open standard, for compatibility with coding agents such as Antigravity, Gemini CLI, Claude Code, Cursor.",
+      "language": "TypeScript",
+      "stars": 16979,
+      "starsApprox": false,
+      "weeklyStars": 2853,
+      "tags": [
+        "Skill",
+        "MCP",
+        "AI"
+      ],
+      "zhSummary": "围绕 Stitch MCP 的智能体技能库，遵循 Agent Skills 标准，支持多种 AI 编程助手使用。",
+      "features": [
+        "可复用 Agent Skills",
+        "MCP 集成",
+        "多种 AI 编程工具兼容"
+      ],
+      "audience": "需要扩展 AI 编程助手功能的开发者",
+      "useCase": "为已有的 AI 编程助手添加设计和网页构建方面的可复用技能。",
+      "featureDetails": [
+        "把设计或构建任务组织成可重用的技能文件与工作流程。",
+        "围绕 Stitch 工具与智能体的协同使用组织能力。",
+        "遵循公开的技能标准，以便在多种 AI 编程助手中使用。"
+      ],
+      "category": "AI / Agent",
+      "homepage": "https://stitch.withgoogle.com/docs/mcp/setup",
+      "readmeIntro": "A collection of agent skills and plugins for [Google Stitch](https://stitch.withgoogle.com), following the [Agent Skills](https://agentskills.io) open standard. Compatible with coding agents including Antigravity, Claude Code, Codex, Cursor, GitHub Copilot, and OpenCode. These skills require the Stitch MCP server (https://stitch.googleapis.com/mcp). 1. Creat",
+      "visuals": []
+    },
+    {
+      "name": "kunkundi/crossdesk",
+      "description": "A lightweight, cross-platform remote desktop software with support for Web Client access | 一款支持 Web 客户端访问的轻量级跨平台远程桌面软件。",
+      "language": "C++",
+      "stars": 12071,
+      "starsApprox": false,
+      "weeklyStars": 2822,
+      "tags": [
+        "cli",
+        "cplusplus",
+        "dsh-plugin",
+        "libdatachannel",
+        "mcp",
+        "remote-control",
+        "remote-desktop",
+        "rtc",
+        "rtp",
+        "slint",
+        "video-streaming",
+        "web-client",
+        "webrtc",
+        "xmake"
+      ],
+      "category": "网页开发",
+      "homepage": "https://www.crossdesk.cn",
+      "readmeIntro": "CrossDesk connects your computers from desktop, browser, mobile, and terminal clients, with a desktop wall for viewing and controlling multiple devices together. It is built on [MiniRTC](https://github.com/kunkundi/minirtc) and supports self-hosting. Get a package matching your OS and CPU architecture from the [website](https://www.crossdesk.cn/) or [GitHub ",
+      "visuals": [
+        {
+          "url": "https://raw.githubusercontent.com/kunkundi/crossdesk/dev/docs/images/crossdesk-banner.svg",
+          "alt": "CrossDesk logo with the icon on the left and a two-tone wordmark on the right",
+          "source": "项目 README 配图",
+          "cachedUrl": "./assets/media/08ca8a5f31e7c15bd442.webp"
+        },
+        {
+          "url": "https://raw.githubusercontent.com/kunkundi/crossdesk/dev/apps/desktop/src/gui/ui/icons/sponsors/hualongai.png",
+          "alt": "HuaLongAI 华龙算力",
+          "source": "项目 README 配图",
+          "cachedUrl": "./assets/media/7a96cf489248dbf8d12a.webp"
+        },
+        {
+          "url": "https://raw.githubusercontent.com/kunkundi/crossdesk/dev/apps/desktop/src/gui/ui/icons/sponsors/zhenapi.png",
+          "alt": "ZhenAPI.AI 真API",
+          "source": "项目 README 配图",
+          "cachedUrl": "./assets/media/fdf15fe3eff2905b23ca.webp"
+        }
+      ]
+    },
+    {
+      "name": "p-e-w/heretic",
+      "description": "Training-free language model modification: Remove censorship, suppress slop, reduce sycophancy, and more",
+      "language": "Python",
+      "stars": 46048,
+      "starsApprox": false,
+      "weeklyStars": 2057,
+      "tags": [
+        "abliteration",
+        "anti-censorship",
+        "anticensorship",
+        "censorship",
+        "censorship-resistance",
+        "llm",
+        "transformer"
+      ],
+      "category": "其他",
+      "homepage": "https://heretic-project.org",
+      "readmeIntro": "which can reduce the amount of VRAM required to process a model to the same amount that is used to run a typical quantized version of it, at a slight accuracy cost. Set the quantization option to bnb4bit to enable this. Heretic is a unique tool that lets you do what only corporations with access to massive computing power usually do: Modify, rather than mere",
+      "visuals": []
+    },
+    {
       "name": "cursor/plugins",
       "description": "Cursor plugin specification and official plugins",
       "language": "TypeScript",
-      "stars": 21905,
+      "stars": 22124,
       "starsApprox": false,
-      "weeklyStars": 1728,
+      "weeklyStars": 1798,
       "tags": [],
       "category": "其他",
       "homepage": "",
@@ -409,9 +452,9 @@
       "name": "anthropics/formal-math",
       "description": "",
       "language": "Lean",
-      "stars": 2033,
+      "stars": 2133,
       "starsApprox": false,
-      "weeklyStars": 864,
+      "weeklyStars": 949,
       "tags": [],
       "category": "其他",
       "homepage": "",
@@ -419,12 +462,31 @@
       "visuals": []
     },
     {
+      "name": "bitcoin/bitcoin",
+      "description": "Bitcoin Core integration/staging tree",
+      "language": "C++",
+      "stars": 91710,
+      "starsApprox": false,
+      "weeklyStars": 724,
+      "tags": [
+        "bitcoin",
+        "c-plus-plus",
+        "cryptocurrency",
+        "cryptography",
+        "p2p"
+      ],
+      "category": "其他",
+      "homepage": "https://bitcoincore.org/en/download",
+      "readmeIntro": "For an immediately usable, binary version of the Bitcoin Core software, see Bitcoin Core connects to the Bitcoin peer-to-peer network to download and fully validate blocks and transactions. It also includes a wallet and graphical user Further information about Bitcoin Core is available in the [doc folder](/doc). Bitcoin Core is released under the terms of th",
+      "visuals": []
+    },
+    {
       "name": "yc-software/qm",
       "description": "Multiplayer agent harness for teams",
       "language": "TypeScript",
-      "stars": 16360,
+      "stars": 16424,
       "starsApprox": false,
-      "weeklyStars": 530,
+      "weeklyStars": 405,
       "tags": [
         "ai",
         "assistant",

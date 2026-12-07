@@ -1,5 +1,5 @@
 {
-  "collectedAt": "2026-12-06T01:29:11Z",
+  "collectedAt": "2026-12-07T01:34:50Z",
   "source": "https://github.com/trending?since=monthly",
   "sourceOriginal": "https://github.com/trending?since=monthly",
   "mode": "live",
@@ -9,9 +9,9 @@
       "name": "pingdotgg/t3code",
       "description": "The best way to control Claude Code, Codex and more from any computer or phone",
       "language": "TypeScript",
-      "stars": 90322,
+      "stars": 91208,
       "starsApprox": false,
-      "monthlyStars": 43200,
+      "monthlyStars": 42374,
       "tags": [
         "agent-orchestration",
         "agents",
@@ -41,12 +41,83 @@
       ]
     },
     {
+      "name": "elementalsouls/Claude-BugHunter",
+      "description": "A Claude Code skill bundle for bug hunting and external red-team work - 85 skills, 16 slash commands, 681 disclosed-report patterns curated across 24 core vulnerability classes, plus enterprise identity + infrastructure attack matrices.",
+      "language": "Python",
+      "stars": 35922,
+      "starsApprox": false,
+      "monthlyStars": 30664,
+      "tags": [
+        "ai-security",
+        "anthropic",
+        "application-security",
+        "bug-bounty",
+        "bugbounty",
+        "bugcrowd",
+        "claude",
+        "claude-code",
+        "claude-skills",
+        "ethical-hacking",
+        "hackerone",
+        "offensive-security",
+        "pentesting",
+        "red-team",
+        "security-tools",
+        "web-security"
+      ],
+      "category": "AI / Agent",
+      "homepage": "https://elementalsouls.github.io/Claude-BugHunter/",
+      "readmeIntro": "> A self-contained Claude skill bundle for bug hunting and external red-team work · 85 skills · 16 slash commands · 681 disclosed-report patterns (633 now individually cited & auditable) across 24 core vulnerability classes · enterprise identity + infrastructure attack matrices · engagement-folder scaffolding · Burp MCP integration · battle-tested across aut",
+      "visuals": [
+        {
+          "url": "https://raw.githubusercontent.com/elementalsouls/Claude-BugHunter/main/assets/sponsors/apismart-light.png",
+          "alt": "ApiSmart",
+          "source": "项目 README 配图",
+          "cachedUrl": "./assets/media/66acf93b6adf556cac25.webp"
+        },
+        {
+          "url": "https://raw.githubusercontent.com/elementalsouls/Claude-BugHunter/main/assets/sponsors/tw360-light.svg",
+          "alt": "ThreatWatch360",
+          "source": "项目 README 配图",
+          "cachedUrl": "./assets/media/eb14374e28ab75dd75a8.webp"
+        },
+        {
+          "url": "https://raw.githubusercontent.com/elementalsouls/Claude-BugHunter/main/assets/banner-v2.svg",
+          "alt": "claude-bughunter banner",
+          "source": "项目 README 配图",
+          "cachedUrl": "./assets/media/abb4436f565ff626f2e2.webp"
+        }
+      ]
+    },
+    {
+      "name": "obra/superpowers",
+      "description": "An agentic skills framework & software development methodology that works.",
+      "language": "Shell",
+      "stars": 333925,
+      "starsApprox": false,
+      "monthlyStars": 24444,
+      "tags": [
+        "ai",
+        "brainstorming",
+        "coding",
+        "obra",
+        "sdlc",
+        "skills",
+        "subagent-driven-development",
+        "superpowers"
+      ],
+      "category": "AI / Agent",
+      "homepage": "",
+      "readmeIntro": "Superpowers is a complete software development methodology for your coding agents, built on top of a set of composable skills and some initial instructions that make sure your agent uses them. It starts from the moment you fire up your coding agent. As soon as it sees that you're building something, it doesn't just jump into trying to write code. Instead, it",
+      "visuals": []
+    },
+    {
       "name": "sherlock-project/sherlock",
       "description": "Hunt down social media accounts by username across social networks",
       "language": "Python",
-      "stars": 121341,
+      "stars": 121638,
       "starsApprox": false,
-      "monthlyStars": 25862,
+      "monthlyStars": 24249,
       "tags": [
         "cli",
         "cti",
@@ -84,34 +155,59 @@
       ]
     },
     {
-      "name": "obra/superpowers",
-      "description": "An agentic skills framework & software development methodology that works.",
-      "language": "Shell",
-      "stars": 333351,
+      "name": "Nutlope/hallmark",
+      "description": "Anti-AI-slop design skill for Claude Code, Cursor, and Codex.",
+      "language": "CSS",
+      "stars": 67839,
       "starsApprox": false,
-      "monthlyStars": 24523,
+      "monthlyStars": 18721,
+      "tags": [],
+      "category": "AI / Agent",
+      "homepage": "https://www.usehallmark.com/",
+      "readmeIntro": "Hallmark holds a hard floor and then gets out of the way. It deals three themes from a catalog of fifty materials, builds the page around what the visitor came to do, and lints the result in a real browser against the tells that read as machine-made: the eyebrow above every heading, tracked-capital labels, one coloured word in a headline, a page of empty fra",
+      "visuals": [
+        {
+          "url": "https://raw.githubusercontent.com/Nutlope/hallmark/main/site/OG-hallmark.png",
+          "alt": "Hallmark, the design skill that ends AI slop",
+          "source": "项目 README 配图",
+          "cachedUrl": "./assets/media/95ddb4a09f735cffccc1.webp"
+        },
+        {
+          "url": "https://raw.githubusercontent.com/Nutlope/hallmark/main/docs/screenshots/dusk.jpg",
+          "alt": "Dusk theme: Closewise, bank reconciliation",
+          "source": "项目 README 配图",
+          "cachedUrl": "./assets/media/23ab46e138b6335d4e46.webp"
+        },
+        {
+          "url": "https://raw.githubusercontent.com/Nutlope/hallmark/main/docs/screenshots/cobalt.jpg",
+          "alt": "Cobalt theme: Relay, a webhook API",
+          "source": "项目 README 配图",
+          "cachedUrl": "./assets/media/a0a63c9cccf2c4ace4eb.webp"
+        }
+      ]
+    },
+    {
+      "name": "anthropics/skills",
+      "description": "Public repository for Agent Skills",
+      "language": "Python",
+      "stars": 205165,
+      "starsApprox": false,
+      "monthlyStars": 17647,
       "tags": [
-        "ai",
-        "brainstorming",
-        "coding",
-        "obra",
-        "sdlc",
-        "skills",
-        "subagent-driven-development",
-        "superpowers"
+        "agent-skills"
       ],
       "category": "AI / Agent",
       "homepage": "",
-      "readmeIntro": "Superpowers is a complete software development methodology for your coding agents, built on top of a set of composable skills and some initial instructions that make sure your agent uses them. It starts from the moment you fire up your coding agent. As soon as it sees that you're building something, it doesn't just jump into trying to write code. Instead, it",
+      "readmeIntro": "> Note: This repository contains Anthropic's implementation of skills for Claude. For information about the Agent Skills standard, see [agentskills.io](http://agentskills.io). Skills are folders of instructions, scripts, and resources that Claude loads dynamically to improve performance on specialized tasks. Skills teach Claude how to complete specific tasks",
       "visuals": []
     },
     {
       "name": "milind-soni/OpenMausBot",
       "description": "Open-source Grok Bot alternative with a virtual machine that bots can use",
       "language": "TypeScript",
-      "stars": 30851,
+      "stars": 31036,
       "starsApprox": false,
-      "monthlyStars": 18546,
+      "monthlyStars": 16838,
       "tags": [
         "ai-agents",
         "claude-code",
@@ -150,27 +246,12 @@
       ]
     },
     {
-      "name": "anthropics/skills",
-      "description": "Public repository for Agent Skills",
-      "language": "Python",
-      "stars": 204781,
-      "starsApprox": false,
-      "monthlyStars": 17641,
-      "tags": [
-        "agent-skills"
-      ],
-      "category": "AI / Agent",
-      "homepage": "",
-      "readmeIntro": "> Note: This repository contains Anthropic's implementation of skills for Claude. For information about the Agent Skills standard, see [agentskills.io](http://agentskills.io). Skills are folders of instructions, scripts, and resources that Claude loads dynamically to improve performance on specialized tasks. Skills teach Claude how to complete specific tasks",
-      "visuals": []
-    },
-    {
       "name": "mvanhorn/last30days-skill",
       "description": "The #1 agentic social search engine. AI agent skill that researches any topic across Reddit, X, YouTube, TikTok, HN, Polymarket & 15+ sources.",
       "language": "Python",
-      "stars": 81075,
+      "stars": 81465,
       "starsApprox": false,
-      "monthlyStars": 14560,
+      "monthlyStars": 14858,
       "tags": [
         "agent-skills",
         "artificial-intelligence",
@@ -219,61 +300,12 @@
       ]
     },
     {
-      "name": "google/elephant-goldfish-model",
-      "description": "Open-source plugin for designing and reviewing software with agents",
-      "language": "Python",
-      "stars": 25295,
-      "starsApprox": false,
-      "monthlyStars": 13183,
-      "tags": [
-        "agent-skills",
-        "ai-agents",
-        "antigravity",
-        "claude-code",
-        "claude-code-plugin",
-        "claude-skills",
-        "codex",
-        "codex-plugin",
-        "coding-agents",
-        "context-engineering",
-        "developer-tools",
-        "gemini",
-        "llm",
-        "multi-agent",
-        "prompt-engineering",
-        "spec-driven-development"
-      ],
-      "category": "AI / Agent",
-      "homepage": "https://egm.dev",
-      "readmeIntro": "Develop ideas with context and review documents with fresh eyes. EGM is an open-source plugin for AI assistants. The built-in draft and design-review workflow targets software specifications. For other documents, choose reviewers and standards with /egm-review-loop. Bootstrap and drift reporting apply to software codebases. https://github.com/user-attachment",
-      "visuals": [
-        {
-          "url": "https://raw.githubusercontent.com/google/elephant-goldfish-model/main/docs/assets/readme-header.svg",
-          "alt": "Elephant-Goldfish Model",
-          "source": "项目 README 配图",
-          "cachedUrl": "./assets/media/e69b8892c8404d22320b.webp"
-        },
-        {
-          "url": "https://raw.githubusercontent.com/google/elephant-goldfish-model/main/skills/egm-review/assets/icon.svg",
-          "alt": "项目 README 官方配图",
-          "source": "项目 README 配图",
-          "cachedUrl": "./assets/media/0b4e2c18ee3e39a8aea8.webp"
-        },
-        {
-          "url": "https://raw.githubusercontent.com/google/elephant-goldfish-model/main/skills/egm-drift-report/assets/icon.svg",
-          "alt": "项目 README 官方配图",
-          "source": "项目 README 配图",
-          "cachedUrl": "./assets/media/863ffc1b6b005ebbe5b2.webp"
-        }
-      ]
-    },
-    {
       "name": "HKUDS/CLI-Anything",
       "description": "\"CLI-Anything: Making ALL Software Agent-Native\" -- CLI-Hub: https://clianything.cc/",
       "language": "Python",
-      "stars": 71283,
+      "stars": 71499,
       "starsApprox": false,
-      "monthlyStars": 13168,
+      "monthlyStars": 13363,
       "tags": [],
       "category": "AI / Agent",
       "homepage": "https://clianything.cc/",
@@ -300,51 +332,12 @@
       ]
     },
     {
-      "name": "NVIDIA/auto-ontology",
-      "description": "Auto Ontology is a Python framework for building semantic, graph-based reasoning layers over data. It enables deterministic query generation, better context retrieval, and more explainable AI for LLM and agent workflows.",
-      "language": "Python",
-      "stars": 19366,
-      "starsApprox": false,
-      "monthlyStars": 13148,
-      "tags": [],
-      "category": "AI / Agent",
-      "homepage": "",
-      "readmeIntro": "SPDX-FileCopyrightText: Copyright (c) 2026, NVIDIA CORPORATION & AFFILIATES. Agents can retrieve documents and query databases, but reliability gates agentic analytics: a revenue metric answered faster is worth nothing if the number is wrong. Agents need context to answer accurately: what each business concept means, where it lives, how it connects, how to c",
-      "visuals": [
-        {
-          "url": "https://raw.githubusercontent.com/NVIDIA/auto-ontology/main/docs/assets/ontology-graph.png",
-          "alt": "Semantic graph of the Wide World Importers ontology, with the Order term selected",
-          "source": "项目 README 配图",
-          "cachedUrl": "./assets/media/eebe345f82af1e758f05.webp"
-        },
-        {
-          "url": "https://raw.githubusercontent.com/NVIDIA/auto-ontology/main/docs/assets/qa-example.png",
-          "alt": "Chat answering which products drive the most revenue and highest customer count, with the generated SQL and a revenue chart",
-          "source": "项目 README 配图",
-          "cachedUrl": "./assets/media/866022c22638fca706ec.webp"
-        }
-      ]
-    },
-    {
-      "name": "vercel-labs/agent-browser",
-      "description": "Browser automation CLI for AI agents",
-      "language": "Rust",
-      "stars": 55659,
-      "starsApprox": false,
-      "monthlyStars": 10182,
-      "tags": [],
-      "category": "AI / Agent",
-      "homepage": "https://agent-browser.dev",
-      "readmeIntro": "Browser automation for AI agents: open pages, read them as an accessibility tree, and act on elements from the shell. agent-browser is a native Rust CLI that gives an AI agent a browser it can drive one command at a time. snapshot returns the page as compact text with a ref such as @e1 for each element. The agent acts on a ref, reads the page again to check ",
-      "visuals": []
-    },
-    {
       "name": "kajisho5/ffmpeg-skill",
       "description": "Local video editor for coding agents: 41 FFmpeg tools with a machine-readable contract and an MCP server, for Claude Code, Cursor and Codex. Cut, captions, reframe, loudness, platform exports. No cloud, no API keys.",
       "language": "Python",
-      "stars": 14519,
+      "stars": 14757,
       "starsApprox": false,
-      "monthlyStars": 9887,
+      "monthlyStars": 10064,
       "tags": [
         "agent-skills",
         "ai-agents",
@@ -408,9 +401,9 @@
       "name": "ZhuLinsen/daily_stock_analysis",
       "description": "LLM 驱动的多市场股票智能分析系统：多源行情、实时新闻、决策看板与自动推送，支持零成本定时运行。  LLM-powered multi-market stock analysis system with multi-source market data, real-time news, decision dashboard, automated notifications, and cost-free scheduled runs.",
       "language": "Python",
-      "stars": 76171,
+      "stars": 76426,
       "starsApprox": false,
-      "monthlyStars": 8847,
+      "monthlyStars": 9048,
       "tags": [
         "a-stock",
         "ai-agent",
@@ -422,7 +415,7 @@
       ],
       "category": "AI / Agent",
       "homepage": "https://dsa.zhulinsen.tech",
-      "readmeIntro": "> 🤖 基于 AI 大模型的 A股/港股/美股/日股/韩股/台股自选股智能分析系统，每日自动分析并推送「决策仪表盘」到企业微信/飞书/Telegram/Discord/Slack/邮箱 简体中文 | [English](docs/READMEEN.md) | [繁體中文](docs/READMECHT.md) > 🔎 不知道选哪只股？ 开源选股 [AlphaSift](https://github.com/ZhuLinsen/alphasift) 每日选股+策略跟踪 → [免安装在线看今日选股](https://alphasift.zhulinsen.tech/?lang=zh&utmsource=dsareadme) > 功能细节、字段契约、基本面 P0 超时语义、交易纪律、数据源优先级、Web/API 行为",
+      "readmeIntro": "> 🤖 基于 AI 大模型的 A股/港股/美股/日股/韩股/台股/澳股自选股智能分析系统，每日自动分析并推送「决策仪表盘」到企业微信/飞书/Telegram/Discord/Slack/邮箱 简体中文 | [English](docs/READMEEN.md) | [繁體中文](docs/READMECHT.md) > 🔎 不知道选哪只股？ 开源选股 [AlphaSift](https://github.com/ZhuLinsen/alphasift) 每日选股+策略跟踪 → [免安装在线看今日选股](https://alphasift.zhulinsen.tech/?lang=zh&utmsource=dsareadme) > 功能细节、字段契约、基本面 P0 超时语义、交易纪律、数据源优先级、Web/API",
       "visuals": [
         {
           "url": "https://raw.githubusercontent.com/ZhuLinsen/daily_stock_analysis/main/docs/assets/modelflare_banner_zh.png",
@@ -447,9 +440,9 @@
       "name": "google-labs-code/stitch-skills",
       "description": "A library of Agent Skills designed to work with the Stitch MCP server. Each skill follows the Agent Skills open standard, for compatibility with coding agents such as Antigravity, Gemini CLI, Claude Code, Cursor.",
       "language": "TypeScript",
-      "stars": 16722,
+      "stars": 16979,
       "starsApprox": false,
-      "monthlyStars": 8026,
+      "monthlyStars": 8309,
       "tags": [
         "Skill",
         "MCP",
@@ -477,9 +470,9 @@
       "name": "backnotprop/plannotator",
       "description": "The workspace to stay in the loop and on top of agents - shape, decide, plan, annotate, review code, share with team, and send all feedback to agents with one click. ",
       "language": "TypeScript",
-      "stars": 16615,
+      "stars": 16729,
       "starsApprox": false,
-      "monthlyStars": 6788,
+      "monthlyStars": 6904,
       "tags": [
         "agents",
         "claude-code",
@@ -532,9 +525,9 @@
       "name": "p-e-w/heretic",
       "description": "Training-free language model modification: Remove censorship, suppress slop, reduce sycophancy, and more",
       "language": "Python",
-      "stars": 45722,
+      "stars": 46048,
       "starsApprox": false,
-      "monthlyStars": 6332,
+      "monthlyStars": 6385,
       "tags": [
         "abliteration",
         "anti-censorship",
@@ -553,9 +546,9 @@
       "name": "tradermonty/claude-trading-skills",
       "description": "Claude Code skills for equity investors and traders — market analysis, technical charting, economic calendars, screeners, and trading strategy development.",
       "language": "Python",
-      "stars": 9922,
+      "stars": 10078,
       "starsApprox": false,
-      "monthlyStars": 6238,
+      "monthlyStars": 6372,
       "tags": [],
       "category": "AI / Agent",
       "homepage": "https://tradermonty.github.io/claude-trading-skills/",
@@ -585,9 +578,9 @@
       "name": "obsidianmd/obsidian-skills",
       "description": "Teach your agent to use Obsidian and open formats including Markdown, Bases, JSON Canvas.",
       "language": "Shell",
-      "stars": 56461,
+      "stars": 56802,
       "starsApprox": false,
-      "monthlyStars": 5713,
+      "monthlyStars": 5952,
       "tags": [
         "agents",
         "agentskills",
@@ -613,6 +606,22 @@
       "category": "AI / Agent",
       "homepage": "",
       "readmeIntro": "These skills follow the [Agent Skills specification](https://agentskills.io/specification), so they work with any agent that supports skills, including Claude Code, Claude, ChatGPT, Antigravity, Cursor, GitHub Copilot, Grok Bot, Hermes Agent, Kiro, Muse, OpenCode, and [many more](https://agentskills.io/clients). Obsidian is an official plugin for Claude, Cha",
+      "visuals": []
+    },
+    {
+      "name": "LadybirdBrowser/ladybird",
+      "description": "Truly independent web browser",
+      "language": "Rust",
+      "stars": 70782,
+      "starsApprox": false,
+      "monthlyStars": 4100,
+      "tags": [
+        "browser",
+        "browser-engine"
+      ],
+      "category": "网页开发",
+      "homepage": "https://ladybird.org",
+      "readmeIntro": "> Ladybird is alpha software, so some websites won’t work, and it will crash sometimes. > When that happens, tell us! You can report a broken site from inside the browser. > After a crash, you can read the crash report and decide whether to send it. > Our [privacy policy](https://ladybird.org/privacy/) has the details. We aim to build a complete, usable brow",
       "visuals": []
     }
   ]
