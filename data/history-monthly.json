@@ -1569,5 +1569,101 @@
         "monthlyStars": 4100
       }
     ]
+  },
+  {
+    "date": "2026-12-08",
+    "collectedAt": "2026-12-08T01:35:10Z",
+    "repos": [
+      {
+        "name": "pingdotgg/t3code",
+        "stars": 92446,
+        "monthlyStars": 42034
+      },
+      {
+        "name": "elementalsouls/Claude-BugHunter",
+        "stars": 36362,
+        "monthlyStars": 31033
+      },
+      {
+        "name": "obra/superpowers",
+        "stars": 334474,
+        "monthlyStars": 24541
+      },
+      {
+        "name": "Nutlope/hallmark",
+        "stars": 68306,
+        "monthlyStars": 18533
+      },
+      {
+        "name": "anthropics/skills",
+        "stars": 205545,
+        "monthlyStars": 17676
+      },
+      {
+        "name": "milind-soni/OpenMausBot",
+        "stars": 31238,
+        "monthlyStars": 15264
+      },
+      {
+        "name": "mvanhorn/last30days-skill",
+        "stars": 81957,
+        "monthlyStars": 15187
+      },
+      {
+        "name": "nextlevelbuilder/ui-ux-pro-max-skill",
+        "stars": 160574,
+        "monthlyStars": 14411
+      },
+      {
+        "name": "HKUDS/CLI-Anything",
+        "stars": 71775,
+        "monthlyStars": 13558
+      },
+      {
+        "name": "jingyaogong/minimind",
+        "stars": 75961,
+        "monthlyStars": 11195
+      },
+      {
+        "name": "kajisho5/ffmpeg-skill",
+        "stars": 15004,
+        "monthlyStars": 10248
+      },
+      {
+        "name": "ZhuLinsen/daily_stock_analysis",
+        "stars": 76657,
+        "monthlyStars": 9253
+      },
+      {
+        "name": "google-labs-code/stitch-skills",
+        "stars": 17202,
+        "monthlyStars": 8521
+      },
+      {
+        "name": "backnotprop/plannotator",
+        "stars": 16868,
+        "monthlyStars": 7015
+      },
+      {
+        "name": "p-e-w/heretic",
+        "stars": 46285,
+        "monthlyStars": 6560
+      },
+      {
+        "name": "tradermonty/claude-trading-skills",
+        "stars": 10184,
+        "monthlyStars": 6495
+      },
+      {
+        "name": "obsidianmd/obsidian-skills",
+        "stars": 57142,
+        "monthlyStars": 6218
+      },
+      {
+        "name": "LadybirdBrowser/ladybird",
+        "stars": 70943,
+        "monthlyStars": 4251
+      }
+    ]
   }
 ]

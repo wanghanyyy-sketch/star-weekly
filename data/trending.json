@@ -1,5 +1,5 @@
 {
-  "collectedAt": "2026-12-07T01:34:39Z",
+  "collectedAt": "2026-12-08T01:34:59Z",
   "source": "https://github.com/trending?since=weekly",
   "sourceOriginal": "https://github.com/trending?since=weekly",
   "mode": "live",
@@ -9,9 +9,9 @@
       "name": "stablyai/orca",
       "description": "Orca lets you run a fleet of bots with your own subscription (e.g. Claude Code, Grok, Agy, Codex). Available on desktop, mobile and remote runtime.",
       "language": "TypeScript",
-      "stars": 160336,
+      "stars": 163392,
       "starsApprox": false,
-      "weeklyStars": 15240,
+      "weeklyStars": 15894,
       "tags": [
         "agent-ide",
         "ai-agents",
@@ -62,9 +62,9 @@
       "name": "elementalsouls/Claude-BugHunter",
       "description": "A Claude Code skill bundle for bug hunting and external red-team work - 85 skills, 16 slash commands, 681 disclosed-report patterns curated across 24 core vulnerability classes, plus enterprise identity + infrastructure attack matrices.",
       "language": "Python",
-      "stars": 35922,
+      "stars": 36362,
       "starsApprox": false,
-      "weeklyStars": 7983,
+      "weeklyStars": 6959,
       "tags": [
         "ai-security",
         "anthropic",
@@ -111,9 +111,9 @@
       "name": "VoltAgent/awesome-design-md",
       "description": "A collection of DESIGN.md files analysis by popular brand design systems. Drop one into your project and let coding agents generate a matching UI.",
       "language": "未知",
-      "stars": 135830,
+      "stars": 136849,
       "starsApprox": false,
-      "weeklyStars": 5939,
+      "weeklyStars": 6680,
       "tags": [
         "awesome-list",
         "design-md",
@@ -134,9 +134,9 @@
       "name": "obra/superpowers",
       "description": "An agentic skills framework & software development methodology that works.",
       "language": "Shell",
-      "stars": 333925,
+      "stars": 334474,
       "starsApprox": false,
-      "weeklyStars": 5642,
+      "weeklyStars": 5405,
       "tags": [
         "ai",
         "brainstorming",
@@ -153,12 +153,49 @@
       "visuals": []
     },
     {
+      "name": "thesysdev/openui",
+      "description": "The Open Standard for Generative UI",
+      "language": "TypeScript",
+      "stars": 20634,
+      "starsApprox": false,
+      "weeklyStars": 4419,
+      "tags": [
+        "ag-ui",
+        "agent",
+        "agents",
+        "ai",
+        "generative-ui",
+        "javascript",
+        "langchain",
+        "llm",
+        "mastra",
+        "react"
+      ],
+      "category": "网页开发",
+      "homepage": "https://www.openui.com",
+      "readmeIntro": "alt=\"OpenUI - The Open Standard for Generative UI\" OpenUI is a full-stack, framework-agnostic Generative UI framework built around a compact, streaming-first language. A framework-agnostic core powers first-party runtimes for React, Vue, Svelte, Angular, SwiftUI, and Jetpack Compose, and @openuidev/channels renders the same output as native, interactive mess",
+      "visuals": [
+        {
+          "url": "https://raw.githubusercontent.com/thesysdev/openui/main/assets/banner.png",
+          "alt": "OpenUI - The Open Standard for Generative UI",
+          "source": "项目 README 配图",
+          "cachedUrl": "./assets/media/2a9ac4d9afba71e8e943.webp"
+        },
+        {
+          "url": "https://raw.githubusercontent.com/thesysdev/openui/main/assets/demo.gif",
+          "alt": "OpenUI Demo",
+          "source": "项目 README 配图",
+          "cachedUrl": "./assets/media/1cda11de6d5d4fa3b413.webp"
+        }
+      ]
+    },
+    {
       "name": "cathrynlavery/diagram-design",
       "description": "Editorial diagram design for Claude Code, Codex, GitHub Copilot, Cursor, Factory Droid, Qoder, and Pi. 54 diagram types. Self-contained HTML + SVG. No shadows. No Mermaid slop.",
       "language": "HTML",
-      "stars": 79923,
+      "stars": 80380,
       "starsApprox": false,
-      "weeklyStars": 4658,
+      "weeklyStars": 4403,
       "tags": [
         "agent-skills",
         "claude-code",
@@ -197,9 +234,9 @@
       "name": "mvanhorn/last30days-skill",
       "description": "The #1 agentic social search engine. AI agent skill that researches any topic across Reddit, X, YouTube, TikTok, HN, Polymarket & 15+ sources.",
       "language": "Python",
-      "stars": 81465,
+      "stars": 81957,
       "starsApprox": false,
-      "weeklyStars": 4233,
+      "weeklyStars": 3959,
       "tags": [
         "agent-skills",
         "artificial-intelligence",
@@ -251,9 +288,9 @@
       "name": "zhouxiaoka/autoclip",
       "description": "AutoClip｜The open-source OpusClip alternative — local-first AI clipping & MCP server, zero subscriptions. 一个链接，一键出片。开源 AI 视频剪辑桌面工具，将播客、访谈、课程等长视频自动剪成短视频，生成字幕、封面和发布文案，适配抖音、小红书、TikTok、Reels 与 YouTube Shorts。",
       "language": "Python",
-      "stars": 22666,
+      "stars": 23033,
       "starsApprox": false,
-      "weeklyStars": 4162,
+      "weeklyStars": 3834,
       "tags": [
         "ai-agent",
         "ai-video-editor",
@@ -301,79 +338,12 @@
       ]
     },
     {
-      "name": "thesysdev/openui",
-      "description": "The Open Standard for Generative UI",
-      "language": "TypeScript",
-      "stars": 19351,
-      "starsApprox": false,
-      "weeklyStars": 3232,
-      "tags": [
-        "ag-ui",
-        "agent",
-        "agents",
-        "ai",
-        "generative-ui",
-        "javascript",
-        "langchain",
-        "llm",
-        "mastra",
-        "react"
-      ],
-      "category": "网页开发",
-      "homepage": "https://www.openui.com",
-      "readmeIntro": "alt=\"OpenUI - The Open Standard for Generative UI\" OpenUI is a full-stack, framework-agnostic Generative UI framework built around a compact, streaming-first language. A framework-agnostic core powers first-party runtimes for React, Vue, Svelte, and Angular, and React additionally ships built-in component libraries and ready-to-use chat interfaces. OpenUI La",
-      "visuals": [
-        {
-          "url": "https://raw.githubusercontent.com/thesysdev/openui/main/assets/banner.png",
-          "alt": "OpenUI - The Open Standard for Generative UI",
-          "source": "项目 README 配图",
-          "cachedUrl": "./assets/media/2a9ac4d9afba71e8e943.webp"
-        },
-        {
-          "url": "https://raw.githubusercontent.com/thesysdev/openui/main/assets/demo.gif",
-          "alt": "OpenUI Demo",
-          "source": "项目 README 配图",
-          "cachedUrl": "./assets/media/1cda11de6d5d4fa3b413.webp"
-        }
-      ]
-    },
-    {
-      "name": "google-labs-code/stitch-skills",
-      "description": "A library of Agent Skills designed to work with the Stitch MCP server. Each skill follows the Agent Skills open standard, for compatibility with coding agents such as Antigravity, Gemini CLI, Claude Code, Cursor.",
-      "language": "TypeScript",
-      "stars": 16979,
-      "starsApprox": false,
-      "weeklyStars": 2853,
-      "tags": [
-        "Skill",
-        "MCP",
-        "AI"
-      ],
-      "zhSummary": "围绕 Stitch MCP 的智能体技能库，遵循 Agent Skills 标准，支持多种 AI 编程助手使用。",
-      "features": [
-        "可复用 Agent Skills",
-        "MCP 集成",
-        "多种 AI 编程工具兼容"
-      ],
-      "audience": "需要扩展 AI 编程助手功能的开发者",
-      "useCase": "为已有的 AI 编程助手添加设计和网页构建方面的可复用技能。",
-      "featureDetails": [
-        "把设计或构建任务组织成可重用的技能文件与工作流程。",
-        "围绕 Stitch 工具与智能体的协同使用组织能力。",
-        "遵循公开的技能标准，以便在多种 AI 编程助手中使用。"
-      ],
-      "category": "AI / Agent",
-      "homepage": "https://stitch.withgoogle.com/docs/mcp/setup",
-      "readmeIntro": "A collection of agent skills and plugins for [Google Stitch](https://stitch.withgoogle.com), following the [Agent Skills](https://agentskills.io) open standard. Compatible with coding agents including Antigravity, Claude Code, Codex, Cursor, GitHub Copilot, and OpenCode. These skills require the Stitch MCP server (https://stitch.googleapis.com/mcp). 1. Creat",
-      "visuals": []
-    },
-    {
       "name": "kunkundi/crossdesk",
       "description": "A lightweight, cross-platform remote desktop software with support for Web Client access | 一款支持 Web 客户端访问的轻量级跨平台远程桌面软件。",
       "language": "C++",
-      "stars": 12071,
+      "stars": 12417,
       "starsApprox": false,
-      "weeklyStars": 2822,
+      "weeklyStars": 2738,
       "tags": [
         "cli",
         "cplusplus",
@@ -415,12 +385,42 @@
       ]
     },
     {
+      "name": "google-labs-code/stitch-skills",
+      "description": "A library of Agent Skills designed to work with the Stitch MCP server. Each skill follows the Agent Skills open standard, for compatibility with coding agents such as Antigravity, Gemini CLI, Claude Code, Cursor.",
+      "language": "TypeScript",
+      "stars": 17202,
+      "starsApprox": false,
+      "weeklyStars": 2534,
+      "tags": [
+        "Skill",
+        "MCP",
+        "AI"
+      ],
+      "zhSummary": "围绕 Stitch MCP 的智能体技能库，遵循 Agent Skills 标准，支持多种 AI 编程助手使用。",
+      "features": [
+        "可复用 Agent Skills",
+        "MCP 集成",
+        "多种 AI 编程工具兼容"
+      ],
+      "audience": "需要扩展 AI 编程助手功能的开发者",
+      "useCase": "为已有的 AI 编程助手添加设计和网页构建方面的可复用技能。",
+      "featureDetails": [
+        "把设计或构建任务组织成可重用的技能文件与工作流程。",
+        "围绕 Stitch 工具与智能体的协同使用组织能力。",
+        "遵循公开的技能标准，以便在多种 AI 编程助手中使用。"
+      ],
+      "category": "AI / Agent",
+      "homepage": "https://stitch.withgoogle.com/docs/mcp/setup",
+      "readmeIntro": "A collection of agent skills and plugins for [Google Stitch](https://stitch.withgoogle.com), following the [Agent Skills](https://agentskills.io) open standard. Compatible with coding agents including Antigravity, Claude Code, Codex, Cursor, GitHub Copilot, and OpenCode. These skills require the Stitch MCP server (https://stitch.googleapis.com/mcp). 1. Creat",
+      "visuals": []
+    },
+    {
       "name": "p-e-w/heretic",
       "description": "Training-free language model modification: Remove censorship, suppress slop, reduce sycophancy, and more",
       "language": "Python",
-      "stars": 46048,
+      "stars": 46285,
       "starsApprox": false,
-      "weeklyStars": 2057,
+      "weeklyStars": 2245,
       "tags": [
         "abliteration",
         "anti-censorship",
@@ -439,9 +439,9 @@
       "name": "cursor/plugins",
       "description": "Cursor plugin specification and official plugins",
       "language": "TypeScript",
-      "stars": 22124,
+      "stars": 22319,
       "starsApprox": false,
-      "weeklyStars": 1798,
+      "weeklyStars": 1750,
       "tags": [],
       "category": "其他",
       "homepage": "",
@@ -449,61 +449,49 @@
       "visuals": []
     },
     {
+      "name": "jesdga95/basalt",
+      "description": "Local inference engine optimized for NVIDIA Blackwell",
+      "language": "C++",
+      "stars": 4044,
+      "starsApprox": false,
+      "weeklyStars": 1296,
+      "tags": [],
+      "category": "其他",
+      "homepage": "https://basalt.jgulfo.com",
+      "readmeIntro": "Basalt is a local inference engine for large language models: Qwen3.8-Flash-Next, DeepSeek-V4.1-Flash, Qwen3.8-27B, Qwen4-35B-A3B, Qwen3.6-35B-A3B, Hy4-flash, Inkling 2 Mini, ERNIE-5.5-Flash, Gemma 4 and GLM-5.3-Flash. It runs on an NVIDIA Blackwell GPU (sm120) on Linux and Windows x64, and on the DGX Spark (GB10, Arm64), with what does not fit in VRAM (the ",
+      "visuals": [
+        {
+          "url": "https://raw.githubusercontent.com/jesdga95/basalt/main/assets/basalt-lockup-light.png",
+          "alt": "Basalt",
+          "source": "项目 README 配图",
+          "cachedUrl": "./assets/media/0f9603f903d18a3f5a76.webp"
+        },
+        {
+          "url": "https://raw.githubusercontent.com/jesdga95/basalt/main/docs/img/frontend.gif",
+          "alt": "The Basalt web UI while a reply streams",
+          "source": "项目 README 配图",
+          "cachedUrl": "./assets/media/c906b93e13ddb41ce649.webp"
+        },
+        {
+          "url": "https://raw.githubusercontent.com/jesdga95/basalt/main/assets/donate/github.svg",
+          "alt": "Sponsor on GitHub",
+          "source": "项目 README 配图",
+          "cachedUrl": "./assets/media/70a05db84ba56e819be8.webp"
+        }
+      ]
+    },
+    {
       "name": "anthropics/formal-math",
       "description": "",
       "language": "Lean",
-      "stars": 2133,
+      "stars": 2232,
       "starsApprox": false,
-      "weeklyStars": 949,
+      "weeklyStars": 1039,
       "tags": [],
       "category": "其他",
       "homepage": "",
       "readmeIntro": "Machine-checked Lean 4 formalizations published by Anthropic. Each subdirectory is a self-contained Lake project with its own toolchain pin, README and build instructions; build from inside the subdirectory. Projects follow the layout of the [Palomar](https://palomar-registry.org/) submission template (Challenge.lean / Solution.lean / comparator.json / forma",
       "visuals": []
-    },
-    {
-      "name": "bitcoin/bitcoin",
-      "description": "Bitcoin Core integration/staging tree",
-      "language": "C++",
-      "stars": 91710,
-      "starsApprox": false,
-      "weeklyStars": 724,
-      "tags": [
-        "bitcoin",
-        "c-plus-plus",
-        "cryptocurrency",
-        "cryptography",
-        "p2p"
-      ],
-      "category": "其他",
-      "homepage": "https://bitcoincore.org/en/download",
-      "readmeIntro": "For an immediately usable, binary version of the Bitcoin Core software, see Bitcoin Core connects to the Bitcoin peer-to-peer network to download and fully validate blocks and transactions. It also includes a wallet and graphical user Further information about Bitcoin Core is available in the [doc folder](/doc). Bitcoin Core is released under the terms of th",
-      "visuals": []
-    },
-    {
-      "name": "yc-software/qm",
-      "description": "Multiplayer agent harness for teams",
-      "language": "TypeScript",
-      "stars": 16424,
-      "starsApprox": false,
-      "weeklyStars": 405,
-      "tags": [
-        "ai",
-        "assistant",
-        "harness",
-        "qm"
-      ],
-      "category": "AI / Agent",
-      "homepage": "https://labs.ycombinator.com/qm",
-      "readmeIntro": "Run it in your own cloud, with your own models and keys. Most agents are designed like personal assistants. You can make one work for a whole team, but it quickly gets complex. QM is designed for teams. Everyone gets their own isolated workspace, and can also collaborate with the agent in channels, group messages, and projects. Each person and each room has ",
-      "visuals": [
-        {
-          "url": "https://raw.githubusercontent.com/yc-software/qm/main/docs/images/qm-logo.png",
-          "alt": "QM",
-          "source": "项目 README 配图",
-          "cachedUrl": "./assets/media/65aaaf01dfc2fa9a6e34.webp"
-        }
-      ]
     }
   ]
 }
