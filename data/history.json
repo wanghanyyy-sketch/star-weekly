@@ -1315,5 +1315,86 @@
         "weeklyStars": 1039
       }
     ]
+  },
+  {
+    "date": "2026-12-09",
+    "collectedAt": "2026-12-09T01:36:54Z",
+    "repos": [
+      {
+        "name": "stablyai/orca",
+        "stars": 166578,
+        "weeklyStars": 17137
+      },
+      {
+        "name": "VoltAgent/awesome-design-md",
+        "stars": 137560,
+        "weeklyStars": 7273
+      },
+      {
+        "name": "cathrynlavery/diagram-design",
+        "stars": 80813,
+        "weeklyStars": 3943
+      },
+      {
+        "name": "mvanhorn/last30days-skill",
+        "stars": 82417,
+        "weeklyStars": 3692
+      },
+      {
+        "name": "zhouxiaoka/autoclip",
+        "stars": 23379,
+        "weeklyStars": 3360
+      },
+      {
+        "name": "magnitudedev/magnitude",
+        "stars": 13141,
+        "weeklyStars": 3172
+      },
+      {
+        "name": "kunkundi/crossdesk",
+        "stars": 12768,
+        "weeklyStars": 2514
+      },
+      {
+        "name": "Infisical/infisical",
+        "stars": 33388,
+        "weeklyStars": 2408
+      },
+      {
+        "name": "andrewyng/openworker",
+        "stars": 22198,
+        "weeklyStars": 2300
+      },
+      {
+        "name": "p-e-w/heretic",
+        "stars": 46446,
+        "weeklyStars": 1942
+      },
+      {
+        "name": "jesdga95/basalt",
+        "stars": 4616,
+        "weeklyStars": 1879
+      },
+      {
+        "name": "cursor/plugins",
+        "stars": 22563,
+        "weeklyStars": 1782
+      },
+      {
+        "name": "bitcoin/bitcoin",
+        "stars": 92227,
+        "weeklyStars": 1486
+      },
+      {
+        "name": "jundot/omlx",
+        "stars": 25171,
+        "weeklyStars": 1007
+      },
+      {
+        "name": "anthropics/formal-math",
+        "stars": 2322,
+        "weeklyStars": 804
+      }
+    ]
   }
 ]

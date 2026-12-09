@@ -1,5 +1,5 @@
 {
-  "collectedAt": "2026-12-08T01:35:10Z",
+  "collectedAt": "2026-12-09T01:37:04Z",
   "source": "https://github.com/trending?since=monthly",
   "sourceOriginal": "https://github.com/trending?since=monthly",
   "mode": "live",
@@ -9,9 +9,9 @@
       "name": "pingdotgg/t3code",
       "description": "The best way to control Claude Code, Codex and more from any computer or phone",
       "language": "TypeScript",
-      "stars": 92446,
+      "stars": 93597,
       "starsApprox": false,
-      "monthlyStars": 42034,
+      "monthlyStars": 41921,
       "tags": [
         "agent-orchestration",
         "agents",
@@ -44,9 +44,9 @@
       "name": "elementalsouls/Claude-BugHunter",
       "description": "A Claude Code skill bundle for bug hunting and external red-team work - 85 skills, 16 slash commands, 681 disclosed-report patterns curated across 24 core vulnerability classes, plus enterprise identity + infrastructure attack matrices.",
       "language": "Python",
-      "stars": 36362,
+      "stars": 36756,
       "starsApprox": false,
-      "monthlyStars": 31033,
+      "monthlyStars": 31462,
       "tags": [
         "ai-security",
         "anthropic",
@@ -93,9 +93,9 @@
       "name": "obra/superpowers",
       "description": "An agentic skills framework & software development methodology that works.",
       "language": "Shell",
-      "stars": 334474,
+      "stars": 335048,
       "starsApprox": false,
-      "monthlyStars": 24541,
+      "monthlyStars": 24572,
       "tags": [
         "ai",
         "brainstorming",
@@ -112,34 +112,22 @@
       "visuals": []
     },
     {
-      "name": "Nutlope/hallmark",
-      "description": "Anti-AI-slop design skill for Claude Code, Cursor, and Codex.",
-      "language": "CSS",
-      "stars": 68306,
+      "name": "meta/astryx",
+      "description": "An open source design system that's fully customizable and agent ready",
+      "language": "TypeScript",
+      "stars": 35580,
       "starsApprox": false,
-      "monthlyStars": 18533,
+      "monthlyStars": 20739,
       "tags": [],
       "category": "AI / Agent",
-      "homepage": "https://www.usehallmark.com/",
-      "readmeIntro": "Hallmark holds a hard floor and then gets out of the way. It deals three themes from a catalog of fifty materials, builds the page around what the visitor came to do, and lints the result in a real browser against the tells that read as machine-made: the eyebrow above every heading, tracked-capital labels, one coloured word in a headline, a page of empty fra",
+      "homepage": "http://astryx.atmeta.com",
+      "readmeIntro": "An open source design system that's fully customizable and built for how we build now: <br/> by people and the agents working alongside them. Astryx is an open source design system that grew inside Meta over the last eight years, where it became the most-used and largest design system in the company — powering 13,000+ apps and shaped by the engineers, design",
       "visuals": [
         {
-          "url": "https://raw.githubusercontent.com/Nutlope/hallmark/main/site/OG-hallmark.png",
-          "alt": "Hallmark, the design skill that ends AI slop",
+          "url": "https://lookaside.facebook.com/assets/astryx/Astryx-Banner.png",
+          "alt": "Astryx",
           "source": "项目 README 配图",
-          "cachedUrl": "./assets/media/95ddb4a09f735cffccc1.webp"
-        },
-        {
-          "url": "https://raw.githubusercontent.com/Nutlope/hallmark/main/docs/screenshots/dusk.jpg",
-          "alt": "Dusk theme: Closewise, bank reconciliation",
-          "source": "项目 README 配图",
-          "cachedUrl": "./assets/media/23ab46e138b6335d4e46.webp"
-        },
-        {
-          "url": "https://raw.githubusercontent.com/Nutlope/hallmark/main/docs/screenshots/cobalt.jpg",
-          "alt": "Cobalt theme: Relay, a webhook API",
-          "source": "项目 README 配图",
-          "cachedUrl": "./assets/media/a0a63c9cccf2c4ace4eb.webp"
+          "cachedUrl": "./assets/media/c29b025e1e113b706775.webp"
         }
       ]
     },
@@ -147,9 +135,9 @@
       "name": "anthropics/skills",
       "description": "Public repository for Agent Skills",
       "language": "Python",
-      "stars": 205545,
+      "stars": 205950,
       "starsApprox": false,
-      "monthlyStars": 17676,
+      "monthlyStars": 17301,
       "tags": [
         "agent-skills"
       ],
@@ -159,56 +147,12 @@
       "visuals": []
     },
     {
-      "name": "milind-soni/OpenMausBot",
-      "description": "Open-source Grok Bot alternative with a virtual machine that bots can use",
-      "language": "TypeScript",
-      "stars": 31238,
-      "starsApprox": false,
-      "monthlyStars": 15264,
-      "tags": [
-        "ai-agents",
-        "claude-code",
-        "codex",
-        "computer-use",
-        "docker",
-        "electron",
-        "grok",
-        "grok-bot",
-        "grok-bot-alternative",
-        "self-hosted",
-        "typescript"
-      ],
-      "category": "其他",
-      "homepage": "https://www.mausbot.com/",
-      "readmeIntro": "Every bot in the sidebar is a real agent — Claude or Codex running locally under the hood — with its own personality, its own model, its own cloud computer, and its own connected apps. Talk to them like contacts. Watch them work. Approve what matters. > ⚠️ No affiliation with any cryptocurrency. OpenMausBot has no token. Any coin using the OpenMausBot, Maus,",
-      "visuals": [
-        {
-          "url": "https://raw.githubusercontent.com/milind-soni/OpenMausBot/main/docs/assets/sponsors/boat-logo.svg",
-          "alt": "Boat (boat.dev)",
-          "source": "项目 README 配图",
-          "cachedUrl": "./assets/media/f77eb4a3ebbed747d97d.webp"
-        },
-        {
-          "url": "https://raw.githubusercontent.com/milind-soni/OpenMausBot/main/docs/assets/sponsors/modelgo-logo.svg",
-          "alt": "ModelGo (modelgo.ai)",
-          "source": "项目 README 配图",
-          "cachedUrl": "./assets/media/4742188822068dd62b91.webp"
-        },
-        {
-          "url": "https://raw.githubusercontent.com/milind-soni/OpenMausBot/main/docs/screenshots/hero.png",
-          "alt": "OpenMausBot — a Telegram-style chat app where every chat is a real AI agent",
-          "source": "项目 README 配图",
-          "cachedUrl": "./assets/media/dc8a3c01607d5444181e.webp"
-        }
-      ]
-    },
-    {
       "name": "mvanhorn/last30days-skill",
       "description": "The #1 agentic social search engine. AI agent skill that researches any topic across Reddit, X, YouTube, TikTok, HN, Polymarket & 15+ sources.",
       "language": "Python",
-      "stars": 81957,
+      "stars": 82417,
       "starsApprox": false,
-      "monthlyStars": 15187,
+      "monthlyStars": 15596,
       "tags": [
         "agent-skills",
         "artificial-intelligence",
@@ -257,52 +201,12 @@
       ]
     },
     {
-      "name": "nextlevelbuilder/ui-ux-pro-max-skill",
-      "description": "An AI skill that provides design intelligence for building professional UI/UX across multiple platforms.",
-      "language": "Python",
-      "stars": 160574,
-      "starsApprox": false,
-      "monthlyStars": 14411,
-      "tags": [
-        "ai-skills",
-        "antigravity",
-        "claude",
-        "claude-code",
-        "codex",
-        "command-line",
-        "copilot",
-        "cursor-ai",
-        "html5",
-        "kiro",
-        "landing-page",
-        "mobile-ui",
-        "qoder",
-        "react",
-        "tailwindcss",
-        "trae",
-        "ui-design",
-        "uikit",
-        "windsurf-ai"
-      ],
-      "category": "其他",
-      "homepage": "https://www.uupm.cc/",
-      "readmeIntro": "An AI skill that provides design intelligence for building professional UI/UX across multiple platforms and frameworks. 🤌 Website: <a href=\"https://3dviz.dev/\" target=\"blank\">https://3dviz.dev/</a> The flagship feature of v2.0 is the Design System Generator - an AI-powered reasoning engine that analyzes your project requirements and generates a complete, tai",
-      "visuals": [
-        {
-          "url": "https://raw.githubusercontent.com/nextlevelbuilder/ui-ux-pro-max-skill/main/screenshots/website.png",
-          "alt": "UI UX Pro Max",
-          "source": "项目 README 配图",
-          "cachedUrl": "./assets/media/390d5ce27039db65009a.webp"
-        }
-      ]
-    },
-    {
       "name": "HKUDS/CLI-Anything",
       "description": "\"CLI-Anything: Making ALL Software Agent-Native\" -- CLI-Hub: https://clianything.cc/",
       "language": "Python",
-      "stars": 71775,
+      "stars": 72009,
       "starsApprox": false,
-      "monthlyStars": 13558,
+      "monthlyStars": 13760,
       "tags": [],
       "category": "AI / Agent",
       "homepage": "https://clianything.cc/",
@@ -332,9 +236,9 @@
       "name": "jingyaogong/minimind",
       "description": "🧠 两小时从 0 训出你的 64M 大模型。Train your own 64M LLM from scratch in 2 hours.",
       "language": "Python",
-      "stars": 75961,
+      "stars": 76122,
       "starsApprox": false,
-      "monthlyStars": 11195,
+      "monthlyStars": 11339,
       "tags": [
         "artificial-intelligence",
         "large-language-model"
@@ -367,9 +271,9 @@
       "name": "kajisho5/ffmpeg-skill",
       "description": "Local video editor for coding agents: 41 FFmpeg tools with a machine-readable contract and an MCP server, for Claude Code, Cursor and Codex. Cut, captions, reframe, loudness, platform exports. No cloud, no API keys.",
       "language": "Python",
-      "stars": 15004,
+      "stars": 15239,
       "starsApprox": false,
-      "monthlyStars": 10248,
+      "monthlyStars": 10400,
       "tags": [
         "agent-skills",
         "ai-agents",
@@ -433,9 +337,9 @@
       "name": "ZhuLinsen/daily_stock_analysis",
       "description": "LLM 驱动的多市场股票智能分析系统：多源行情、实时新闻、决策看板与自动推送，支持零成本定时运行。  LLM-powered multi-market stock analysis system with multi-source market data, real-time news, decision dashboard, automated notifications, and cost-free scheduled runs.",
       "language": "Python",
-      "stars": 76657,
+      "stars": 76900,
       "starsApprox": false,
-      "monthlyStars": 9253,
+      "monthlyStars": 9209,
       "tags": [
         "a-stock",
         "ai-agent",
@@ -472,9 +376,9 @@
       "name": "google-labs-code/stitch-skills",
       "description": "A library of Agent Skills designed to work with the Stitch MCP server. Each skill follows the Agent Skills open standard, for compatibility with coding agents such as Antigravity, Gemini CLI, Claude Code, Cursor.",
       "language": "TypeScript",
-      "stars": 17202,
+      "stars": 17419,
       "starsApprox": false,
-      "monthlyStars": 8521,
+      "monthlyStars": 8707,
       "tags": [
         "Skill",
         "MCP",
@@ -502,9 +406,9 @@
       "name": "backnotprop/plannotator",
       "description": "The workspace to stay in the loop and on top of agents - shape, decide, plan, annotate, review code, share with team, and send all feedback to agents with one click. ",
       "language": "TypeScript",
-      "stars": 16868,
+      "stars": 16976,
       "starsApprox": false,
-      "monthlyStars": 7015,
+      "monthlyStars": 7132,
       "tags": [
         "agents",
         "claude-code",
@@ -554,33 +458,12 @@
       ]
     },
     {
-      "name": "p-e-w/heretic",
-      "description": "Training-free language model modification: Remove censorship, suppress slop, reduce sycophancy, and more",
-      "language": "Python",
-      "stars": 46285,
-      "starsApprox": false,
-      "monthlyStars": 6560,
-      "tags": [
-        "abliteration",
-        "anti-censorship",
-        "anticensorship",
-        "censorship",
-        "censorship-resistance",
-        "llm",
-        "transformer"
-      ],
-      "category": "其他",
-      "homepage": "https://heretic-project.org",
-      "readmeIntro": "which can reduce the amount of VRAM required to process a model to the same amount that is used to run a typical quantized version of it, at a slight accuracy cost. Set the quantization option to bnb4bit to enable this. Heretic is a unique tool that lets you do what only corporations with access to massive computing power usually do: Modify, rather than mere",
-      "visuals": []
-    },
-    {
       "name": "tradermonty/claude-trading-skills",
       "description": "Claude Code skills for equity investors and traders — market analysis, technical charting, economic calendars, screeners, and trading strategy development.",
       "language": "Python",
-      "stars": 10184,
+      "stars": 10298,
       "starsApprox": false,
-      "monthlyStars": 6495,
+      "monthlyStars": 6588,
       "tags": [],
       "category": "AI / Agent",
       "homepage": "https://tradermonty.github.io/claude-trading-skills/",
@@ -607,12 +490,33 @@
       ]
     },
     {
+      "name": "p-e-w/heretic",
+      "description": "Training-free language model modification: Remove censorship, suppress slop, reduce sycophancy, and more",
+      "language": "Python",
+      "stars": 46446,
+      "starsApprox": false,
+      "monthlyStars": 6583,
+      "tags": [
+        "abliteration",
+        "anti-censorship",
+        "anticensorship",
+        "censorship",
+        "censorship-resistance",
+        "llm",
+        "transformer"
+      ],
+      "category": "其他",
+      "homepage": "https://heretic-project.org",
+      "readmeIntro": "which can reduce the amount of VRAM required to process a model to the same amount that is used to run a typical quantized version of it, at a slight accuracy cost. Set the quantization option to bnb4bit to enable this. Heretic is a unique tool that lets you do what only corporations with access to massive computing power usually do: Modify, rather than mere",
+      "visuals": []
+    },
+    {
       "name": "obsidianmd/obsidian-skills",
       "description": "Teach your agent to use Obsidian and open formats including Markdown, Bases, JSON Canvas.",
       "language": "Shell",
-      "stars": 57142,
+      "stars": 57419,
       "starsApprox": false,
-      "monthlyStars": 6218,
+      "monthlyStars": 6464,
       "tags": [
         "agents",
         "agentskills",
@@ -641,12 +545,34 @@
       "visuals": []
     },
     {
+      "name": "ggml-org/llama.cpp",
+      "description": "LLM inference in C/C++",
+      "language": "C++",
+      "stars": 138309,
+      "starsApprox": false,
+      "monthlyStars": 5822,
+      "tags": [
+        "ggml"
+      ],
+      "category": "AI / Agent",
+      "homepage": "https://llama.app",
+      "readmeIntro": "The main goal of llama.cpp is to enable LLM (and MLLM) inference with minimal setup and state-of-the-art performance on a wide range of hardware - locally and in the cloud. The llama.cpp project is built on top of the [ggml](https://github.com/ggml-org/ggml) library. A few options to get llama.cpp installed on your machine:",
+      "visuals": [
+        {
+          "url": "https://raw.githubusercontent.com/ggml-org/llama-brand/refs/heads/master/logo/svg/cover/llama-cpp/cover-llama-cpp-dark.svg",
+          "alt": "llama.cpp",
+          "source": "项目 README 配图",
+          "cachedUrl": "./assets/media/1ba6bd169758177e9533.webp"
+        }
+      ]
+    },
+    {
       "name": "LadybirdBrowser/ladybird",
       "description": "Truly independent web browser",
       "language": "Rust",
-      "stars": 70943,
+      "stars": 71094,
       "starsApprox": false,
-      "monthlyStars": 4251,
+      "monthlyStars": 4369,
       "tags": [
         "browser",
         "browser-engine"
