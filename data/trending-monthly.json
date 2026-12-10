@@ -1,5 +1,5 @@
 {
-  "collectedAt": "2026-12-09T01:37:04Z",
+  "collectedAt": "2026-12-10T01:58:57Z",
   "source": "https://github.com/trending?since=monthly",
   "sourceOriginal": "https://github.com/trending?since=monthly",
   "mode": "live",
@@ -9,9 +9,9 @@
       "name": "pingdotgg/t3code",
       "description": "The best way to control Claude Code, Codex and more from any computer or phone",
       "language": "TypeScript",
-      "stars": 93597,
+      "stars": 94764,
       "starsApprox": false,
-      "monthlyStars": 41921,
+      "monthlyStars": 41588,
       "tags": [
         "agent-orchestration",
         "agents",
@@ -44,9 +44,9 @@
       "name": "elementalsouls/Claude-BugHunter",
       "description": "A Claude Code skill bundle for bug hunting and external red-team work - 85 skills, 16 slash commands, 681 disclosed-report patterns curated across 24 core vulnerability classes, plus enterprise identity + infrastructure attack matrices.",
       "language": "Python",
-      "stars": 36756,
+      "stars": 37048,
       "starsApprox": false,
-      "monthlyStars": 31462,
+      "monthlyStars": 31784,
       "tags": [
         "ai-security",
         "anthropic",
@@ -93,9 +93,9 @@
       "name": "obra/superpowers",
       "description": "An agentic skills framework & software development methodology that works.",
       "language": "Shell",
-      "stars": 335048,
+      "stars": 335524,
       "starsApprox": false,
-      "monthlyStars": 24572,
+      "monthlyStars": 24598,
       "tags": [
         "ai",
         "brainstorming",
@@ -115,9 +115,9 @@
       "name": "meta/astryx",
       "description": "An open source design system that's fully customizable and agent ready",
       "language": "TypeScript",
-      "stars": 35580,
+      "stars": 35766,
       "starsApprox": false,
-      "monthlyStars": 20739,
+      "monthlyStars": 17557,
       "tags": [],
       "category": "AI / Agent",
       "homepage": "http://astryx.atmeta.com",
@@ -135,9 +135,9 @@
       "name": "anthropics/skills",
       "description": "Public repository for Agent Skills",
       "language": "Python",
-      "stars": 205950,
+      "stars": 206401,
       "starsApprox": false,
-      "monthlyStars": 17301,
+      "monthlyStars": 16651,
       "tags": [
         "agent-skills"
       ],
@@ -150,9 +150,9 @@
       "name": "mvanhorn/last30days-skill",
       "description": "The #1 agentic social search engine. AI agent skill that researches any topic across Reddit, X, YouTube, TikTok, HN, Polymarket & 15+ sources.",
       "language": "Python",
-      "stars": 82417,
+      "stars": 82853,
       "starsApprox": false,
-      "monthlyStars": 15596,
+      "monthlyStars": 15941,
       "tags": [
         "agent-skills",
         "artificial-intelligence",
@@ -204,9 +204,9 @@
       "name": "HKUDS/CLI-Anything",
       "description": "\"CLI-Anything: Making ALL Software Agent-Native\" -- CLI-Hub: https://clianything.cc/",
       "language": "Python",
-      "stars": 72009,
+      "stars": 72238,
       "starsApprox": false,
-      "monthlyStars": 13760,
+      "monthlyStars": 13954,
       "tags": [],
       "category": "AI / Agent",
       "homepage": "https://clianything.cc/",
@@ -236,9 +236,9 @@
       "name": "jingyaogong/minimind",
       "description": "🧠 两小时从 0 训出你的 64M 大模型。Train your own 64M LLM from scratch in 2 hours.",
       "language": "Python",
-      "stars": 76122,
+      "stars": 76299,
       "starsApprox": false,
-      "monthlyStars": 11339,
+      "monthlyStars": 11466,
       "tags": [
         "artificial-intelligence",
         "large-language-model"
@@ -271,9 +271,9 @@
       "name": "kajisho5/ffmpeg-skill",
       "description": "Local video editor for coding agents: 41 FFmpeg tools with a machine-readable contract and an MCP server, for Claude Code, Cursor and Codex. Cut, captions, reframe, loudness, platform exports. No cloud, no API keys.",
       "language": "Python",
-      "stars": 15239,
+      "stars": 15511,
       "starsApprox": false,
-      "monthlyStars": 10400,
+      "monthlyStars": 10563,
       "tags": [
         "agent-skills",
         "ai-agents",
@@ -334,51 +334,34 @@
       ]
     },
     {
-      "name": "ZhuLinsen/daily_stock_analysis",
-      "description": "LLM 驱动的多市场股票智能分析系统：多源行情、实时新闻、决策看板与自动推送，支持零成本定时运行。  LLM-powered multi-market stock analysis system with multi-source market data, real-time news, decision dashboard, automated notifications, and cost-free scheduled runs.",
-      "language": "Python",
-      "stars": 76900,
+      "name": "nightly-labs/openbot",
+      "description": "A local-first desktop workspace for persistent AI teammates. Run Codex, Claude, and Grok with dedicated workspaces, task queues, file sharing, browser control, and agent-to-agent collaboration.",
+      "language": "TypeScript",
+      "stars": 15777,
       "starsApprox": false,
-      "monthlyStars": 9209,
+      "monthlyStars": 9066,
       "tags": [
-        "a-stock",
-        "ai-agent",
-        "aigc",
-        "llm",
-        "quant",
-        "quantitative-finance",
-        "quantitative-trading"
+        "ai-agents",
+        "bun",
+        "codex",
+        "electron",
+        "local-first",
+        "macos",
+        "solidjs",
+        "typescript"
       ],
       "category": "AI / Agent",
-      "homepage": "https://dsa.zhulinsen.tech",
-      "readmeIntro": "> 🤖 基于 AI 大模型的 A股/港股/美股/日股/韩股/台股/澳股自选股智能分析系统，每日自动分析并推送「决策仪表盘」到企业微信/飞书/Telegram/Discord/Slack/邮箱 简体中文 | [English](docs/READMEEN.md) | [繁體中文](docs/READMECHT.md) > 🔎 不知道选哪只股？ 开源选股 [AlphaSift](https://github.com/ZhuLinsen/alphasift) 每日选股+策略跟踪 → [免安装在线看今日选股](https://alphasift.zhulinsen.tech/?lang=zh&utmsource=dsareadme) > 功能细节、字段契约、基本面 P0 超时语义、交易纪律、数据源优先级、Web/API",
-      "visuals": [
-        {
-          "url": "https://raw.githubusercontent.com/ZhuLinsen/daily_stock_analysis/main/docs/assets/modelflare_banner_zh.png",
-          "alt": "Modelflare",
-          "source": "项目 README 配图",
-          "cachedUrl": "./assets/media/4c595ae1dbd23db21017.webp"
-        },
-        {
-          "url": "https://raw.githubusercontent.com/ZhuLinsen/daily_stock_analysis/main/docs/assets/x6ai_banner.png",
-          "alt": "x6.ai",
-          "source": "项目 README 配图",
-          "cachedUrl": "./assets/media/94739244cb1dd8168632.webp"
-        },
-        {
-          "url": "https://raw.githubusercontent.com/ZhuLinsen/daily_stock_analysis/main/docs/assets/serpapi_banner_zh.png",
-          "alt": "轻松抓取搜索引擎上的实时金融新闻数据 - SerpApi",
-          "source": "项目 README 配图"
-        }
-      ]
+      "homepage": "https://openbot.run/",
+      "readmeIntro": "OpenBot is a local-first desktop workspace for persistent AI teammates. It supports the local OpenCode, Gemini, [Cursor CLI](https://cursor.com/cli), [Cline CLI](https://cline.bot/cli), [Kimi Code CLI](https://github.com/MoonshotAI/kimi-cli), conversation, and provides local queues, file transfers, an embedded browser, and agent-to-agent OpenBot is ready for",
+      "visuals": []
     },
     {
       "name": "google-labs-code/stitch-skills",
       "description": "A library of Agent Skills designed to work with the Stitch MCP server. Each skill follows the Agent Skills open standard, for compatibility with coding agents such as Antigravity, Gemini CLI, Claude Code, Cursor.",
       "language": "TypeScript",
-      "stars": 17419,
+      "stars": 17572,
       "starsApprox": false,
-      "monthlyStars": 8707,
+      "monthlyStars": 8912,
       "tags": [
         "Skill",
         "MCP",
@@ -406,9 +389,9 @@
       "name": "backnotprop/plannotator",
       "description": "The workspace to stay in the loop and on top of agents - shape, decide, plan, annotate, review code, share with team, and send all feedback to agents with one click. ",
       "language": "TypeScript",
-      "stars": 16976,
+      "stars": 17060,
       "starsApprox": false,
-      "monthlyStars": 7132,
+      "monthlyStars": 7184,
       "tags": [
         "agents",
         "claude-code",
@@ -461,9 +444,9 @@
       "name": "tradermonty/claude-trading-skills",
       "description": "Claude Code skills for equity investors and traders — market analysis, technical charting, economic calendars, screeners, and trading strategy development.",
       "language": "Python",
-      "stars": 10298,
+      "stars": 10419,
       "starsApprox": false,
-      "monthlyStars": 6588,
+      "monthlyStars": 6700,
       "tags": [],
       "category": "AI / Agent",
       "homepage": "https://tradermonty.github.io/claude-trading-skills/",
@@ -493,9 +476,9 @@
       "name": "p-e-w/heretic",
       "description": "Training-free language model modification: Remove censorship, suppress slop, reduce sycophancy, and more",
       "language": "Python",
-      "stars": 46446,
+      "stars": 46575,
       "starsApprox": false,
-      "monthlyStars": 6583,
+      "monthlyStars": 6628,
       "tags": [
         "abliteration",
         "anti-censorship",
@@ -514,9 +497,9 @@
       "name": "obsidianmd/obsidian-skills",
       "description": "Teach your agent to use Obsidian and open formats including Markdown, Bases, JSON Canvas.",
       "language": "Shell",
-      "stars": 57419,
+      "stars": 57685,
       "starsApprox": false,
-      "monthlyStars": 6464,
+      "monthlyStars": 6518,
       "tags": [
         "agents",
         "agentskills",
@@ -548,9 +531,9 @@
       "name": "ggml-org/llama.cpp",
       "description": "LLM inference in C/C++",
       "language": "C++",
-      "stars": 138309,
+      "stars": 138444,
       "starsApprox": false,
-      "monthlyStars": 5822,
+      "monthlyStars": 5979,
       "tags": [
         "ggml"
       ],
@@ -570,9 +553,9 @@
       "name": "LadybirdBrowser/ladybird",
       "description": "Truly independent web browser",
       "language": "Rust",
-      "stars": 71094,
+      "stars": 71214,
       "starsApprox": false,
-      "monthlyStars": 4369,
+      "monthlyStars": 4509,
       "tags": [
         "browser",
         "browser-engine"
