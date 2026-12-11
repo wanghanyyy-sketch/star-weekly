@@ -1492,5 +1492,106 @@
         "weeklyStars": 268
       }
     ]
+  },
+  {
+    "date": "2026-12-11",
+    "collectedAt": "2026-12-11T01:58:32Z",
+    "repos": [
+      {
+        "name": "stablyai/orca",
+        "stars": 172972,
+        "weeklyStars": 18651
+      },
+      {
+        "name": "Niko1221/Strata",
+        "stars": 59848,
+        "weeklyStars": 9398
+      },
+      {
+        "name": "VoltAgent/awesome-design-md",
+        "stars": 138723,
+        "weeklyStars": 6790
+      },
+      {
+        "name": "magnitudedev/magnitude",
+        "stars": 16553,
+        "weeklyStars": 6347
+      },
+      {
+        "name": "thesysdev/openui",
+        "stars": 22457,
+        "weeklyStars": 5893
+      },
+      {
+        "name": "tt-a1i/archify",
+        "stars": 107481,
+        "weeklyStars": 4584
+      },
+      {
+        "name": "BitterSecurity/Decepticon",
+        "stars": 10661,
+        "weeklyStars": 3337
+      },
+      {
+        "name": "andrewyng/openworker",
+        "stars": 22925,
+        "weeklyStars": 2909
+      },
+      {
+        "name": "jesdga95/basalt",
+        "stars": 5685,
+        "weeklyStars": 2859
+      },
+      {
+        "name": "Infisical/infisical",
+        "stars": 33662,
+        "weeklyStars": 2610
+      },
+      {
+        "name": "unslothai/unsloth",
+        "stars": 83197,
+        "weeklyStars": 2496
+      },
+      {
+        "name": "langbot-app/LangBot",
+        "stars": 21865,
+        "weeklyStars": 1916
+      },
+      {
+        "name": "cursor/plugins",
+        "stars": 23102,
+        "weeklyStars": 1756
+      },
+      {
+        "name": "bitcoin/bitcoin",
+        "stars": 92324,
+        "weeklyStars": 1566
+      },
+      {
+        "name": "ArnasDon/wacrm",
+        "stars": 4323,
+        "weeklyStars": 1372
+      },
+      {
+        "name": "jundot/omlx",
+        "stars": 25386,
+        "weeklyStars": 1179
+      },
+      {
+        "name": "laravel/rust",
+        "stars": 3128,
+        "weeklyStars": 945
+      },
+      {
+        "name": "laravel/rust-framework",
+        "stars": 1237,
+        "weeklyStars": 349
+      },
+      {
+        "name": "figma/mcp-server-guide",
+        "stars": 2574,
+        "weeklyStars": 304
+      }
+    ]
   }
 ]

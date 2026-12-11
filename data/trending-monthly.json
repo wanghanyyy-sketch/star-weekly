@@ -1,5 +1,5 @@
 {
-  "collectedAt": "2026-12-10T01:58:57Z",
+  "collectedAt": "2026-12-11T01:58:41Z",
   "source": "https://github.com/trending?since=monthly",
   "sourceOriginal": "https://github.com/trending?since=monthly",
   "mode": "live",
@@ -9,9 +9,9 @@
       "name": "pingdotgg/t3code",
       "description": "The best way to control Claude Code, Codex and more from any computer or phone",
       "language": "TypeScript",
-      "stars": 94764,
+      "stars": 95924,
       "starsApprox": false,
-      "monthlyStars": 41588,
+      "monthlyStars": 41066,
       "tags": [
         "agent-orchestration",
         "agents",
@@ -41,12 +41,65 @@
       ]
     },
     {
+      "name": "BaaRai/ARTEX",
+      "description": "ARTEX: AI autonomous penetration testing system. Self-hosted, model-agnostic, evidence-backed findings. Community continuation of Autumn-27/ARTEX, AGPL-3.0.",
+      "language": "Go",
+      "stars": 36652,
+      "starsApprox": false,
+      "monthlyStars": 34521,
+      "tags": [
+        "ai",
+        "ai-agents",
+        "artex",
+        "autonomous-agents",
+        "bug-bounty",
+        "docker",
+        "golang",
+        "linux",
+        "llm",
+        "mcp",
+        "nextjs",
+        "penetration-testing",
+        "pentest",
+        "postgresql",
+        "rea",
+        "red-team",
+        "security",
+        "security-automation",
+        "sqlite",
+        "typescript"
+      ],
+      "category": "其他",
+      "homepage": "",
+      "readmeIntro": "Self-hosted multi-agent offensive security. A planner explores, workers run real tools, and every finding stays bound to the assets and HTTP traffic that prove it. ARTEX is a self-hosted, LLM-driven penetration testing platform. It is not a chat wrapper around a scanner: a planner splits a goal into intents, workers execute them with real tools, and the resu",
+      "visuals": [
+        {
+          "url": "https://raw.githubusercontent.com/BaaRai/ARTEX/main/web/public/logo.svg",
+          "alt": "ARTEX logo",
+          "source": "项目 README 配图",
+          "cachedUrl": "./assets/media/038be69184b5d5219b07.webp"
+        },
+        {
+          "url": "https://raw.githubusercontent.com/BaaRai/ARTEX/main/screenshots/tasks.png",
+          "alt": "Tasks",
+          "source": "项目 README 配图",
+          "cachedUrl": "./assets/media/e0c35c8c5f6d48bb5d41.webp"
+        },
+        {
+          "url": "https://raw.githubusercontent.com/BaaRai/ARTEX/main/screenshots/findings.png",
+          "alt": "Findings",
+          "source": "项目 README 配图",
+          "cachedUrl": "./assets/media/ccaea21891d358b9f81b.webp"
+        }
+      ]
+    },
+    {
       "name": "elementalsouls/Claude-BugHunter",
       "description": "A Claude Code skill bundle for bug hunting and external red-team work - 85 skills, 16 slash commands, 681 disclosed-report patterns curated across 24 core vulnerability classes, plus enterprise identity + infrastructure attack matrices.",
       "language": "Python",
-      "stars": 37048,
+      "stars": 37375,
       "starsApprox": false,
-      "monthlyStars": 31784,
+      "monthlyStars": 32111,
       "tags": [
         "ai-security",
         "anthropic",
@@ -93,9 +146,9 @@
       "name": "obra/superpowers",
       "description": "An agentic skills framework & software development methodology that works.",
       "language": "Shell",
-      "stars": 335524,
+      "stars": 336017,
       "starsApprox": false,
-      "monthlyStars": 24598,
+      "monthlyStars": 24535,
       "tags": [
         "ai",
         "brainstorming",
@@ -112,47 +165,12 @@
       "visuals": []
     },
     {
-      "name": "meta/astryx",
-      "description": "An open source design system that's fully customizable and agent ready",
-      "language": "TypeScript",
-      "stars": 35766,
-      "starsApprox": false,
-      "monthlyStars": 17557,
-      "tags": [],
-      "category": "AI / Agent",
-      "homepage": "http://astryx.atmeta.com",
-      "readmeIntro": "An open source design system that's fully customizable and built for how we build now: <br/> by people and the agents working alongside them. Astryx is an open source design system that grew inside Meta over the last eight years, where it became the most-used and largest design system in the company — powering 13,000+ apps and shaped by the engineers, design",
-      "visuals": [
-        {
-          "url": "https://lookaside.facebook.com/assets/astryx/Astryx-Banner.png",
-          "alt": "Astryx",
-          "source": "项目 README 配图",
-          "cachedUrl": "./assets/media/c29b025e1e113b706775.webp"
-        }
-      ]
-    },
-    {
-      "name": "anthropics/skills",
-      "description": "Public repository for Agent Skills",
-      "language": "Python",
-      "stars": 206401,
-      "starsApprox": false,
-      "monthlyStars": 16651,
-      "tags": [
-        "agent-skills"
-      ],
-      "category": "AI / Agent",
-      "homepage": "",
-      "readmeIntro": "> Note: This repository contains Anthropic's implementation of skills for Claude. For information about the Agent Skills standard, see [agentskills.io](http://agentskills.io). Skills are folders of instructions, scripts, and resources that Claude loads dynamically to improve performance on specialized tasks. Skills teach Claude how to complete specific tasks",
-      "visuals": []
-    },
-    {
       "name": "mvanhorn/last30days-skill",
       "description": "The #1 agentic social search engine. AI agent skill that researches any topic across Reddit, X, YouTube, TikTok, HN, Polymarket & 15+ sources.",
       "language": "Python",
-      "stars": 82853,
+      "stars": 83260,
       "starsApprox": false,
-      "monthlyStars": 15941,
+      "monthlyStars": 16266,
       "tags": [
         "agent-skills",
         "artificial-intelligence",
@@ -190,7 +208,7 @@
       ],
       "category": "AI / Agent",
       "homepage": "",
-      "readmeIntro": "English | [Français](README.fr.md) | [Deutsch](README.de.md) | [Español](README.es.md) | [Português (Brasil)](README.pt-BR.md) | [日本語](README.ja.md) | [简体中文](README.zh-CN.md) | [العربية](README.ar.md) | [فارسی](README.fa.md) | [Türkçe](README.tr.md) | [Tiếng Việt](README.vi.md) | [Русский](README.ru.md) | [Українська](README.uk.md) This README tracks the cur",
+      "readmeIntro": "English | [Français](README.fr.md) | [Deutsch](README.de.md) | [Español](README.es.md) | [Português (Brasil)](README.pt-BR.md) | [日本語](README.ja.md) | [简体中文](README.zh-CN.md) | [العربية](README.ar.md) | [فارسی](README.fa.md) | [Türkçe](README.tr.md) | [Tiếng Việt](README.vi.md) | [Русский](README.ru.md) | [Українська](README.uk.md) | [Bahasa Indonesia](READM",
       "visuals": [
         {
           "url": "https://raw.githubusercontent.com/mvanhorn/last30days-skill/main/media/pr-assets/last30days-ad.gif",
@@ -201,12 +219,27 @@
       ]
     },
     {
+      "name": "anthropics/skills",
+      "description": "Public repository for Agent Skills",
+      "language": "Python",
+      "stars": 206787,
+      "starsApprox": false,
+      "monthlyStars": 15417,
+      "tags": [
+        "agent-skills"
+      ],
+      "category": "AI / Agent",
+      "homepage": "",
+      "readmeIntro": "> Note: This repository contains Anthropic's implementation of skills for Claude. For information about the Agent Skills standard, see [agentskills.io](http://agentskills.io). Skills are folders of instructions, scripts, and resources that Claude loads dynamically to improve performance on specialized tasks. Skills teach Claude how to complete specific tasks",
+      "visuals": []
+    },
+    {
       "name": "HKUDS/CLI-Anything",
       "description": "\"CLI-Anything: Making ALL Software Agent-Native\" -- CLI-Hub: https://clianything.cc/",
       "language": "Python",
-      "stars": 72238,
+      "stars": 72541,
       "starsApprox": false,
-      "monthlyStars": 13954,
+      "monthlyStars": 14158,
       "tags": [],
       "category": "AI / Agent",
       "homepage": "https://clianything.cc/",
@@ -233,12 +266,53 @@
       ]
     },
     {
+      "name": "lemomo-ai/lemo-opuscar",
+      "description": "A toolbox of film styles made in code for Claude Code: 99 ready to use, and your own. Each style is a style prompt plus a demo film made entirely in code by Claude Opus 5.5, with no video model. By Lemomo. · 一套用代码做片的风格工具箱：99 种现成风格，也能做出你自己的",
+      "language": "JavaScript",
+      "stars": 27969,
+      "starsApprox": false,
+      "monthlyStars": 13554,
+      "tags": [
+        "agent-skills",
+        "ai-agents",
+        "ai-short-film",
+        "ai-video",
+        "animation",
+        "canvas",
+        "claude",
+        "claude-code",
+        "claude-code-plugin",
+        "claude-code-skill",
+        "creative-coding",
+        "ffmpeg",
+        "filmmaking",
+        "motion-graphics",
+        "opus-5-5",
+        "prompt-library",
+        "text-to-speech",
+        "threejs",
+        "video-production",
+        "webgl"
+      ],
+      "category": "AI / Agent",
+      "homepage": "https://lemomo-ai.github.io/lemo-opuscar/",
+      "readmeIntro": "> This release was audited and improved with Claude Fable 5.2. > Built for Claude. Claude Fable, Opus and Sonnet all work; set effort to high (in Claude Code, type /effort high). Other models may not reproduce the styles well, so use them with care. 1. Pick a style. Browse the [gallery](https://lemomo-ai.github.io/lemo-opuscar/) by what the picture looks lik",
+      "visuals": [
+        {
+          "url": "https://raw.githubusercontent.com/lemomo-ai/lemo-opuscar/main/docs/readme/cover-en.webp",
+          "alt": "Lemo-Opuscar: the long workbench at night, OPUSCAR set in wood type",
+          "source": "项目 README 配图",
+          "cachedUrl": "./assets/media/9bda124cc81215fc4862.webp"
+        }
+      ]
+    },
+    {
       "name": "jingyaogong/minimind",
       "description": "🧠 两小时从 0 训出你的 64M 大模型。Train your own 64M LLM from scratch in 2 hours.",
       "language": "Python",
-      "stars": 76299,
+      "stars": 76458,
       "starsApprox": false,
-      "monthlyStars": 11466,
+      "monthlyStars": 11593,
       "tags": [
         "artificial-intelligence",
         "large-language-model"
@@ -271,9 +345,9 @@
       "name": "kajisho5/ffmpeg-skill",
       "description": "Local video editor for coding agents: 41 FFmpeg tools with a machine-readable contract and an MCP server, for Claude Code, Cursor and Codex. Cut, captions, reframe, loudness, platform exports. No cloud, no API keys.",
       "language": "Python",
-      "stars": 15511,
+      "stars": 15775,
       "starsApprox": false,
-      "monthlyStars": 10563,
+      "monthlyStars": 10809,
       "tags": [
         "agent-skills",
         "ai-agents",
@@ -334,34 +408,12 @@
       ]
     },
     {
-      "name": "nightly-labs/openbot",
-      "description": "A local-first desktop workspace for persistent AI teammates. Run Codex, Claude, and Grok with dedicated workspaces, task queues, file sharing, browser control, and agent-to-agent collaboration.",
-      "language": "TypeScript",
-      "stars": 15777,
-      "starsApprox": false,
-      "monthlyStars": 9066,
-      "tags": [
-        "ai-agents",
-        "bun",
-        "codex",
-        "electron",
-        "local-first",
-        "macos",
-        "solidjs",
-        "typescript"
-      ],
-      "category": "AI / Agent",
-      "homepage": "https://openbot.run/",
-      "readmeIntro": "OpenBot is a local-first desktop workspace for persistent AI teammates. It supports the local OpenCode, Gemini, [Cursor CLI](https://cursor.com/cli), [Cline CLI](https://cline.bot/cli), [Kimi Code CLI](https://github.com/MoonshotAI/kimi-cli), conversation, and provides local queues, file transfers, an embedded browser, and agent-to-agent OpenBot is ready for",
-      "visuals": []
-    },
-    {
       "name": "google-labs-code/stitch-skills",
       "description": "A library of Agent Skills designed to work with the Stitch MCP server. Each skill follows the Agent Skills open standard, for compatibility with coding agents such as Antigravity, Gemini CLI, Claude Code, Cursor.",
       "language": "TypeScript",
-      "stars": 17572,
+      "stars": 17735,
       "starsApprox": false,
-      "monthlyStars": 8912,
+      "monthlyStars": 9074,
       "tags": [
         "Skill",
         "MCP",
@@ -389,9 +441,9 @@
       "name": "backnotprop/plannotator",
       "description": "The workspace to stay in the loop and on top of agents - shape, decide, plan, annotate, review code, share with team, and send all feedback to agents with one click. ",
       "language": "TypeScript",
-      "stars": 17060,
+      "stars": 17159,
       "starsApprox": false,
-      "monthlyStars": 7184,
+      "monthlyStars": 7241,
       "tags": [
         "agents",
         "claude-code",
@@ -444,9 +496,9 @@
       "name": "tradermonty/claude-trading-skills",
       "description": "Claude Code skills for equity investors and traders — market analysis, technical charting, economic calendars, screeners, and trading strategy development.",
       "language": "Python",
-      "stars": 10419,
+      "stars": 10546,
       "starsApprox": false,
-      "monthlyStars": 6700,
+      "monthlyStars": 6808,
       "tags": [],
       "category": "AI / Agent",
       "homepage": "https://tradermonty.github.io/claude-trading-skills/",
@@ -476,9 +528,9 @@
       "name": "p-e-w/heretic",
       "description": "Training-free language model modification: Remove censorship, suppress slop, reduce sycophancy, and more",
       "language": "Python",
-      "stars": 46575,
+      "stars": 46694,
       "starsApprox": false,
-      "monthlyStars": 6628,
+      "monthlyStars": 6655,
       "tags": [
         "abliteration",
         "anti-censorship",
@@ -497,9 +549,9 @@
       "name": "obsidianmd/obsidian-skills",
       "description": "Teach your agent to use Obsidian and open formats including Markdown, Bases, JSON Canvas.",
       "language": "Shell",
-      "stars": 57685,
+      "stars": 57945,
       "starsApprox": false,
-      "monthlyStars": 6518,
+      "monthlyStars": 6508,
       "tags": [
         "agents",
         "agentskills",
@@ -531,9 +583,9 @@
       "name": "ggml-org/llama.cpp",
       "description": "LLM inference in C/C++",
       "language": "C++",
-      "stars": 138444,
+      "stars": 138654,
       "starsApprox": false,
-      "monthlyStars": 5979,
+      "monthlyStars": 6088,
       "tags": [
         "ggml"
       ],
@@ -553,9 +605,9 @@
       "name": "LadybirdBrowser/ladybird",
       "description": "Truly independent web browser",
       "language": "Rust",
-      "stars": 71214,
+      "stars": 71312,
       "starsApprox": false,
-      "monthlyStars": 4509,
+      "monthlyStars": 4548,
       "tags": [
         "browser",
         "browser-engine"
@@ -564,6 +616,38 @@
       "homepage": "https://ladybird.org",
       "readmeIntro": "> Ladybird is alpha software, so some websites won’t work, and it will crash sometimes. > When that happens, tell us! You can report a broken site from inside the browser. > After a crash, you can read the crash report and decide whether to send it. > Our [privacy policy](https://ladybird.org/privacy/) has the details. We aim to build a complete, usable brow",
       "visuals": []
+    },
+    {
+      "name": "arjun988/blender-skills",
+      "description": "94 specialist Blender skills for Cursor, Claude Code, Kiro & Codex -> MCP-powered production pipeline from blockout to engine export.",
+      "language": "TypeScript",
+      "stars": 6687,
+      "starsApprox": false,
+      "monthlyStars": 4221,
+      "tags": [
+        "3d-models",
+        "agent",
+        "agent-skills",
+        "blender",
+        "blender-addon",
+        "blender-mcp",
+        "claude-code",
+        "claude-skills",
+        "cursor-ai",
+        "game-development",
+        "mcp"
+      ],
+      "category": "AI / Agent",
+      "homepage": "https://blender-skills.vercel.app",
+      "readmeIntro": "> Marketplace listing is currently under review by Anthropic. > Install directly from GitHub in the meantime. Works with Cursor, Claude Code, Kiro, and Codex — same skill pack, Blender MCP execution. git clone https://github.com/arjun988/blender-skills.git cp -r blender-skills/.claude/skills /path/to/your/project/.claude/skills/ git clone https://github.com/",
+      "visuals": [
+        {
+          "url": "https://raw.githubusercontent.com/arjun988/blender-skills/main/assets/Blender.png",
+          "alt": "Blender Skills",
+          "source": "项目 README 配图",
+          "cachedUrl": "./assets/media/51796c0a6010c6b926e9.webp"
+        }
+      ]
     }
   ]
 }

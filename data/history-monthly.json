@@ -1847,5 +1847,101 @@
         "monthlyStars": 4509
       }
     ]
+  },
+  {
+    "date": "2026-12-11",
+    "collectedAt": "2026-12-11T01:58:41Z",
+    "repos": [
+      {
+        "name": "pingdotgg/t3code",
+        "stars": 95924,
+        "monthlyStars": 41066
+      },
+      {
+        "name": "BaaRai/ARTEX",
+        "stars": 36652,
+        "monthlyStars": 34521
+      },
+      {
+        "name": "elementalsouls/Claude-BugHunter",
+        "stars": 37375,
+        "monthlyStars": 32111
+      },
+      {
+        "name": "obra/superpowers",
+        "stars": 336017,
+        "monthlyStars": 24535
+      },
+      {
+        "name": "mvanhorn/last30days-skill",
+        "stars": 83260,
+        "monthlyStars": 16266
+      },
+      {
+        "name": "anthropics/skills",
+        "stars": 206787,
+        "monthlyStars": 15417
+      },
+      {
+        "name": "HKUDS/CLI-Anything",
+        "stars": 72541,
+        "monthlyStars": 14158
+      },
+      {
+        "name": "lemomo-ai/lemo-opuscar",
+        "stars": 27969,
+        "monthlyStars": 13554
+      },
+      {
+        "name": "jingyaogong/minimind",
+        "stars": 76458,
+        "monthlyStars": 11593
+      },
+      {
+        "name": "kajisho5/ffmpeg-skill",
+        "stars": 15775,
+        "monthlyStars": 10809
+      },
+      {
+        "name": "google-labs-code/stitch-skills",
+        "stars": 17735,
+        "monthlyStars": 9074
+      },
+      {
+        "name": "backnotprop/plannotator",
+        "stars": 17159,
+        "monthlyStars": 7241
+      },
+      {
+        "name": "tradermonty/claude-trading-skills",
+        "stars": 10546,
+        "monthlyStars": 6808
+      },
+      {
+        "name": "p-e-w/heretic",
+        "stars": 46694,
+        "monthlyStars": 6655
+      },
+      {
+        "name": "obsidianmd/obsidian-skills",
+        "stars": 57945,
+        "monthlyStars": 6508
+      },
+      {
+        "name": "ggml-org/llama.cpp",
+        "stars": 138654,
+        "monthlyStars": 6088
+      },
+      {
+        "name": "LadybirdBrowser/ladybird",
+        "stars": 71312,
+        "monthlyStars": 4548
+      },
+      {
+        "name": "arjun988/blender-skills",
+        "stars": 6687,
+        "monthlyStars": 4221
+      }
+    ]
   }
 ]
