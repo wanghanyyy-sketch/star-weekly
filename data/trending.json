@@ -1,5 +1,5 @@
 {
-  "collectedAt": "2026-12-11T01:58:32Z",
+  "collectedAt": "2026-12-12T01:55:35Z",
   "source": "https://github.com/trending?since=weekly",
   "sourceOriginal": "https://github.com/trending?since=weekly",
   "mode": "live",
@@ -9,9 +9,9 @@
       "name": "stablyai/orca",
       "description": "Orca lets you run a fleet of bots with your own subscription (e.g. Claude Code, Grok, Agy, Codex). Available on desktop, mobile and remote runtime.",
       "language": "TypeScript",
-      "stars": 172972,
+      "stars": 175872,
       "starsApprox": false,
-      "weeklyStars": 18651,
+      "weeklyStars": 19578,
       "tags": [
         "agent-ide",
         "ai-agents",
@@ -62,9 +62,9 @@
       "name": "Niko1221/Strata",
       "description": "Big AI models on any consumer hardware: one-click install for Windows / Linux / Mac. Strata inference engine supports all Intel, AMD, Nvidia and Apple hardware.",
       "language": "C++",
-      "stars": 59848,
+      "stars": 60730,
       "starsApprox": false,
-      "weeklyStars": 9398,
+      "weeklyStars": 9831,
       "tags": [],
       "category": "开发工具",
       "homepage": "",
@@ -91,35 +91,12 @@
       ]
     },
     {
-      "name": "VoltAgent/awesome-design-md",
-      "description": "A collection of DESIGN.md files analysis by popular brand design systems. Drop one into your project and let coding agents generate a matching UI.",
-      "language": "未知",
-      "stars": 138723,
-      "starsApprox": false,
-      "weeklyStars": 6790,
-      "tags": [
-        "awesome-list",
-        "design-md",
-        "design-system",
-        "design-tokens",
-        "figma",
-        "landing-page",
-        "vibe-coding",
-        "vibe-design",
-        "vibecoding"
-      ],
-      "category": "AI / Agent",
-      "homepage": "https://getdesign.md/design-md-pro",
-      "readmeIntro": "Copy a DESIGN.md into your project, tell your AI agent “build me a page that looks like this,” and generate high-quality UI that stays visually consistent with the design language. Built with real design depth — including analyzed patterns, tokens, and rules — for high-quality UI generation, not surface-level outputs. DESIGN.md is a plain-text design system ",
-      "visuals": []
-    },
-    {
       "name": "magnitudedev/magnitude",
       "description": "Open source inference engine that spreads models across your GPU, RAM, and SSD so they run on everyday Macs and PCs. Works on Apple Silicon, NVIDIA, AMD, Intel, or just a CPU.",
       "language": "Rust",
-      "stars": 16553,
+      "stars": 17624,
       "starsApprox": false,
-      "weeklyStars": 6347,
+      "weeklyStars": 7587,
       "tags": [],
       "category": "其他",
       "homepage": "https://magnitude.dev",
@@ -140,12 +117,35 @@
       ]
     },
     {
+      "name": "VoltAgent/awesome-design-md",
+      "description": "A collection of DESIGN.md files analysis by popular brand design systems. Drop one into your project and let coding agents generate a matching UI.",
+      "language": "未知",
+      "stars": 139209,
+      "starsApprox": false,
+      "weeklyStars": 6685,
+      "tags": [
+        "awesome-list",
+        "design-md",
+        "design-system",
+        "design-tokens",
+        "figma",
+        "landing-page",
+        "vibe-coding",
+        "vibe-design",
+        "vibecoding"
+      ],
+      "category": "AI / Agent",
+      "homepage": "https://getdesign.md/design-md-pro",
+      "readmeIntro": "Copy a DESIGN.md into your project, tell your AI agent “build me a page that looks like this,” and generate high-quality UI that stays visually consistent with the design language. Built with real design depth — including analyzed patterns, tokens, and rules — for high-quality UI generation, not surface-level outputs. DESIGN.md is a plain-text design system ",
+      "visuals": []
+    },
+    {
       "name": "thesysdev/openui",
       "description": "The Open Standard for Generative UI",
       "language": "TypeScript",
-      "stars": 22457,
+      "stars": 22795,
       "starsApprox": false,
-      "weeklyStars": 5893,
+      "weeklyStars": 5928,
       "tags": [
         "ag-ui",
         "agent",
@@ -183,65 +183,12 @@
       ]
     },
     {
-      "name": "tt-a1i/archify",
-      "description": "Turn any idea, plan, or codebase into an interactive diagram or one-page answer: 10 diagram types, Architecture Diagnosis, Story video and PR walkthroughs. An Agent Skill for Claude Code, Codex, Cursor and more.",
-      "language": "JavaScript",
-      "stars": 107481,
-      "starsApprox": false,
-      "weeklyStars": 4584,
-      "tags": [
-        "agent-skills",
-        "ai-agents",
-        "architecture-diagram",
-        "claude-code",
-        "claude-skills",
-        "code-analysis",
-        "codex",
-        "coding-agents",
-        "deepseek-harness",
-        "developer-tools",
-        "diagrams",
-        "diagrams-as-code",
-        "dsh-plugin",
-        "flowchart",
-        "llm",
-        "mermaid",
-        "opencode",
-        "software-architecture",
-        "system-design",
-        "visualization"
-      ],
-      "category": "AI / Agent",
-      "homepage": "https://archify.si",
-      "readmeIntro": "https://github.com/user-attachments/assets/6a0d6637-e3af-43af-a733-4b4b53da0542 Works with Cursor, Claude Code, Codex CLI, and OpenCode. See installation options below for additional integrations. Install Archify for me by reading https://raw.githubusercontent.com/tt-a1i/archify/main/llms.txt Use Archify to diagram a web request: Browser calls the API, the A",
-      "visuals": [
-        {
-          "url": "https://raw.githubusercontent.com/tt-a1i/archify/main/docs/assets/archify-lockup-light.svg",
-          "alt": "Archify",
-          "source": "项目 README 配图",
-          "cachedUrl": "./assets/media/99e9f2fe4e1dba3f229f.webp"
-        },
-        {
-          "url": "https://raw.githubusercontent.com/tt-a1i/archify/main/docs/assets/archify-readme-hero.png",
-          "alt": "Archify — interactive diagrams",
-          "source": "项目 README 配图",
-          "cachedUrl": "./assets/media/539ba175c23980d83748.webp"
-        },
-        {
-          "url": "https://raw.githubusercontent.com/tt-a1i/archify/main/docs/assets/sponsors/Devin_Primary_Logo.svg",
-          "alt": "Devin",
-          "source": "项目 README 配图",
-          "cachedUrl": "./assets/media/d6b918caa58c0f07b33a.webp"
-        }
-      ]
-    },
-    {
       "name": "BitterSecurity/Decepticon",
       "description": "Autonomous Hacking Agent for Red Team",
       "language": "Python",
-      "stars": 10661,
+      "stars": 11056,
       "starsApprox": false,
-      "weeklyStars": 3337,
+      "weeklyStars": 3748,
       "tags": [
         "agent",
         "ai",
@@ -281,168 +228,12 @@
       ]
     },
     {
-      "name": "andrewyng/openworker",
-      "description": "",
-      "language": "Python",
-      "stars": 22925,
-      "starsApprox": false,
-      "weeklyStars": 2909,
-      "tags": [],
-      "category": "其他",
-      "homepage": "http://openworker.com",
-      "readmeIntro": "Use the OpenWorker Desktop App to research, write, review code, and carry out tasks across the tools you already use. Or build your own agentic desktop and web apps with the OpenWorker harness SDK. Bring your choice of cloud or local models. Set permissions for your agents and decide which actions need your approval. > This README mainly covers the OpenWorke",
-      "visuals": [
-        {
-          "url": "https://raw.githubusercontent.com/andrewyng/openworker/main/docs/assets/how-it-works.png",
-          "alt": "How the OpenWorker Desktop App works",
-          "source": "项目 README 配图",
-          "cachedUrl": "./assets/media/3a2e9880ec49cb9252e5.webp"
-        },
-        {
-          "url": "https://raw.githubusercontent.com/andrewyng/openworker/main/docs/assets/first-task.svg",
-          "alt": "Example workflow: meeting notes become a brief after you review the proposed write",
-          "source": "项目 README 配图",
-          "cachedUrl": "./assets/media/7dec9a5c347749443874.webp"
-        }
-      ]
-    },
-    {
-      "name": "jesdga95/basalt",
-      "description": "Local inference engine optimized for NVIDIA Blackwell",
-      "language": "C++",
-      "stars": 5685,
-      "starsApprox": false,
-      "weeklyStars": 2859,
-      "tags": [],
-      "category": "其他",
-      "homepage": "https://basalt.jgulfo.com",
-      "readmeIntro": "Basalt is a local inference engine for large language models: Qwen3.8-Flash-Next, DeepSeek-V4.1-Flash, Qwen3.8-27B, Qwen4-35B-A3B, Qwen3.6-35B-A3B, Hy4-flash, Inkling 2 Mini, ERNIE-5.5-Flash, Gemma 4 and GLM-5.3-Flash. It runs on an NVIDIA Blackwell GPU (sm120) on Linux and Windows x64, and on the integrated Blackwell of the DGX Spark and the RTX Spark (Arm6",
-      "visuals": [
-        {
-          "url": "https://raw.githubusercontent.com/jesdga95/basalt/main/assets/basalt-lockup-light.png",
-          "alt": "Basalt",
-          "source": "项目 README 配图",
-          "cachedUrl": "./assets/media/0f9603f903d18a3f5a76.webp"
-        },
-        {
-          "url": "https://raw.githubusercontent.com/jesdga95/basalt/main/docs/img/frontend.gif",
-          "alt": "The Basalt web UI while a reply streams",
-          "source": "项目 README 配图",
-          "cachedUrl": "./assets/media/c906b93e13ddb41ce649.webp"
-        },
-        {
-          "url": "https://raw.githubusercontent.com/jesdga95/basalt/main/assets/donate/github.svg",
-          "alt": "Sponsor on GitHub",
-          "source": "项目 README 配图",
-          "cachedUrl": "./assets/media/70a05db84ba56e819be8.webp"
-        }
-      ]
-    },
-    {
-      "name": "Infisical/infisical",
-      "description": "Infisical is the open-source platform for securing secrets, certificates, access, and AI Agents.",
-      "language": "TypeScript",
-      "stars": 33662,
-      "starsApprox": false,
-      "weeklyStars": 2610,
-      "tags": [
-        "acme",
-        "agents",
-        "ai-agents",
-        "certificate-management",
-        "devsecops",
-        "environment-variables",
-        "kubernetes",
-        "open-source",
-        "pam",
-        "pki",
-        "postgres",
-        "private-ca",
-        "privileged-access-management",
-        "secret-management",
-        "secret-manager",
-        "secrets",
-        "secrets-management",
-        "security",
-        "security-tools",
-        "vault"
-      ],
-      "category": "AI / Agent",
-      "homepage": "https://infisical.com",
-      "readmeIntro": "We're on a mission to make security tooling more accessible to everyone, not just security teams, and that means redesigning the entire developer experience from ground up. Centralize your application secrets and configuration across every environment, with versioning, rotation, and leak prevention built in. Find secrets that were committed to your code, and",
-      "visuals": [
-        {
-          "url": "https://raw.githubusercontent.com/img/logoname-black.svg",
-          "alt": "infisical",
-          "source": "项目 README 配图"
-        },
-        {
-          "url": "https://raw.githubusercontent.com/img/infisical_github_repo4.png",
-          "alt": "Infisical secrets management dashboard",
-          "source": "项目 README 配图"
-        }
-      ]
-    },
-    {
-      "name": "unslothai/unsloth",
-      "description": "Local UI to run and train LLMs and diffusion models. Supports GGUF, MLX, Qwen4, DeepSeek-V4.1, MiniMax-H3, Gemma 4, FLUX and more.",
-      "language": "Python",
-      "stars": 83197,
-      "starsApprox": false,
-      "weeklyStars": 2496,
-      "tags": [
-        "agent",
-        "ai",
-        "chatgpt",
-        "deepseek",
-        "fine-tuning",
-        "gemma",
-        "image-generation",
-        "llama",
-        "llm",
-        "llms",
-        "openai",
-        "python",
-        "qwen",
-        "reinforcement-learning",
-        "self-hosted",
-        "stable-diffusion",
-        "text-to-speech",
-        "tts",
-        "ui",
-        "unsloth"
-      ],
-      "category": "AI / Agent",
-      "homepage": "https://unsloth.ai",
-      "readmeIntro": "Unsloth is the first desktop app to run and train models. Download the native Unsloth Desktop app for your operating system: Download from [Unsloth](https://unsloth.ai/download) or [GitHub Releases](https://github.com/unslothai/unsloth/releases). The [Unsloth Docker image](https://hub.docker.com/r/unsloth/unsloth) unsloth/unsloth is available on Docker. [Rea",
-      "visuals": [
-        {
-          "url": "https://raw.githubusercontent.com/unslothai/unsloth/main/images/unsloth%20logo%20black%20text.png",
-          "alt": "Unsloth logo",
-          "source": "项目 README 配图",
-          "cachedUrl": "./assets/media/10122f7b186c580991dc.webp"
-        },
-        {
-          "url": "https://raw.githubusercontent.com/unslothai/unsloth/main/images/unsloth%20logo%20white%20text.png",
-          "alt": "Unsloth logo",
-          "source": "项目 README 配图",
-          "cachedUrl": "./assets/media/f1ea004bb2febf8c157a.webp"
-        },
-        {
-          "url": "https://raw.githubusercontent.com/unslothai/unsloth/main/images/unsloth-desktop-qwen4.png",
-          "alt": "unsloth desktop",
-          "source": "项目 README 配图",
-          "cachedUrl": "./assets/media/93b10b3080e298f621bd.webp"
-        }
-      ]
-    },
-    {
       "name": "langbot-app/LangBot",
       "description": "AI agents that work in your chats - 让 AI 在对话里干活 / Workflow、Agent、知识库编排、插件系统 / Bots for Discord / Slack / LINE / Telegram / WeChat(企业微信, 企微智能机器人, 公众号) / 飞书 / 钉钉 / QQ / Matrix e.g. Integrated with ChatGPT(GPT), DeepSeek, Dify, n8n, Langflow, Coze, Claude, Gemini, GLM, Ollama, SiliconFlow, Kimi, openclaw / hermes agent, Multica",
       "language": "Python",
-      "stars": 21865,
+      "stars": 23085,
       "starsApprox": false,
-      "weeklyStars": 1916,
+      "weeklyStars": 3346,
       "tags": [
         "agent",
         "coze",
@@ -490,25 +281,292 @@
       ]
     },
     {
-      "name": "cursor/plugins",
-      "description": "Cursor plugin specification and official plugins",
-      "language": "TypeScript",
-      "stars": 23102,
+      "name": "jesdga95/basalt",
+      "description": "Local inference engine optimized for NVIDIA Blackwell",
+      "language": "C++",
+      "stars": 6135,
       "starsApprox": false,
-      "weeklyStars": 1756,
+      "weeklyStars": 3232,
       "tags": [],
       "category": "其他",
-      "homepage": "",
-      "readmeIntro": "Official Cursor plugins for popular developer tools, frameworks, and SaaS products. Each plugin is a standalone directory at the repository root with its own .cursor-plugin/plugin.json manifest. Author values match each plugin’s plugin.json author.name (Cursor lists plugins@cursor.com in the manifest). This is a multi-plugin marketplace repository. The root ",
-      "visuals": []
+      "homepage": "https://basalt.jgulfo.com",
+      "readmeIntro": "Basalt is a local inference engine for large language models: Qwen3.8-Flash-Next, DeepSeek-V4.1-Flash, Qwen3.8-27B, Qwen4-35B-A3B, Qwen3.6-35B-A3B, Hy4-flash, Inkling 2 Mini, ERNIE-5.5-Flash, Gemma 4 and GLM-5.3-Flash. It runs on an NVIDIA Blackwell GPU (sm120) on Linux and Windows x64, and on the integrated Blackwell of the DGX Spark and the RTX Spark (Arm6",
+      "visuals": [
+        {
+          "url": "https://raw.githubusercontent.com/jesdga95/basalt/main/assets/basalt-lockup-light.png",
+          "alt": "Basalt",
+          "source": "项目 README 配图",
+          "cachedUrl": "./assets/media/0f9603f903d18a3f5a76.webp"
+        },
+        {
+          "url": "https://raw.githubusercontent.com/jesdga95/basalt/main/docs/img/frontend.gif",
+          "alt": "The Basalt web UI while a reply streams",
+          "source": "项目 README 配图",
+          "cachedUrl": "./assets/media/c906b93e13ddb41ce649.webp"
+        },
+        {
+          "url": "https://raw.githubusercontent.com/jesdga95/basalt/main/assets/donate/github.svg",
+          "alt": "Sponsor on GitHub",
+          "source": "项目 README 配图",
+          "cachedUrl": "./assets/media/70a05db84ba56e819be8.webp"
+        }
+      ]
+    },
+    {
+      "name": "andrewyng/openworker",
+      "description": "",
+      "language": "Python",
+      "stars": 23207,
+      "starsApprox": false,
+      "weeklyStars": 2919,
+      "tags": [],
+      "category": "其他",
+      "homepage": "http://openworker.com",
+      "readmeIntro": "Use the OpenWorker Desktop App to research, write, review code, and carry out tasks across the tools you already use. Or build your own agentic desktop and web apps with the OpenWorker harness SDK. Bring your choice of cloud or local models. Set permissions for your agents and decide which actions need your approval. > This README mainly covers the OpenWorke",
+      "visuals": [
+        {
+          "url": "https://raw.githubusercontent.com/andrewyng/openworker/main/docs/assets/how-it-works.png",
+          "alt": "How the OpenWorker Desktop App works",
+          "source": "项目 README 配图",
+          "cachedUrl": "./assets/media/3a2e9880ec49cb9252e5.webp"
+        },
+        {
+          "url": "https://raw.githubusercontent.com/andrewyng/openworker/main/docs/assets/first-task.svg",
+          "alt": "Example workflow: meeting notes become a brief after you review the proposed write",
+          "source": "项目 README 配图",
+          "cachedUrl": "./assets/media/7dec9a5c347749443874.webp"
+        }
+      ]
+    },
+    {
+      "name": "Infisical/infisical",
+      "description": "Infisical is the open-source platform for securing secrets, certificates, access, and AI Agents.",
+      "language": "TypeScript",
+      "stars": 33781,
+      "starsApprox": false,
+      "weeklyStars": 2684,
+      "tags": [
+        "acme",
+        "agents",
+        "ai-agents",
+        "certificate-management",
+        "devsecops",
+        "environment-variables",
+        "kubernetes",
+        "open-source",
+        "pam",
+        "pki",
+        "postgres",
+        "private-ca",
+        "privileged-access-management",
+        "secret-management",
+        "secret-manager",
+        "secrets",
+        "secrets-management",
+        "security",
+        "security-tools",
+        "vault"
+      ],
+      "category": "AI / Agent",
+      "homepage": "https://infisical.com",
+      "readmeIntro": "We're on a mission to make security tooling more accessible to everyone, not just security teams, and that means redesigning the entire developer experience from ground up. Centralize your application secrets and configuration across every environment, with versioning, rotation, and leak prevention built in. Find secrets that were committed to your code, and",
+      "visuals": [
+        {
+          "url": "https://raw.githubusercontent.com/img/logoname-black.svg",
+          "alt": "infisical",
+          "source": "项目 README 配图"
+        },
+        {
+          "url": "https://raw.githubusercontent.com/img/infisical_github_repo4.png",
+          "alt": "Infisical secrets management dashboard",
+          "source": "项目 README 配图"
+        }
+      ]
+    },
+    {
+      "name": "unslothai/unsloth",
+      "description": "Local UI to run and train LLMs and diffusion models. Supports GGUF, MLX, Qwen4, DeepSeek-V4.1, MiniMax-H3, Gemma 4, FLUX and more.",
+      "language": "Python",
+      "stars": 83431,
+      "starsApprox": false,
+      "weeklyStars": 2539,
+      "tags": [
+        "agent",
+        "ai",
+        "chatgpt",
+        "deepseek",
+        "fine-tuning",
+        "gemma",
+        "image-generation",
+        "llama",
+        "llm",
+        "llms",
+        "openai",
+        "python",
+        "qwen",
+        "reinforcement-learning",
+        "self-hosted",
+        "stable-diffusion",
+        "text-to-speech",
+        "tts",
+        "ui",
+        "unsloth"
+      ],
+      "category": "AI / Agent",
+      "homepage": "https://unsloth.ai",
+      "readmeIntro": "Unsloth is the first desktop app to run and train models. Download the native Unsloth Desktop app for your operating system: Download from [Unsloth](https://unsloth.ai/download) or [GitHub Releases](https://github.com/unslothai/unsloth/releases). The [Unsloth Docker image](https://hub.docker.com/r/unsloth/unsloth) unsloth/unsloth is available on Docker. [Rea",
+      "visuals": [
+        {
+          "url": "https://raw.githubusercontent.com/unslothai/unsloth/main/images/unsloth%20logo%20black%20text.png",
+          "alt": "Unsloth logo",
+          "source": "项目 README 配图",
+          "cachedUrl": "./assets/media/10122f7b186c580991dc.webp"
+        },
+        {
+          "url": "https://raw.githubusercontent.com/unslothai/unsloth/main/images/unsloth%20logo%20white%20text.png",
+          "alt": "Unsloth logo",
+          "source": "项目 README 配图",
+          "cachedUrl": "./assets/media/f1ea004bb2febf8c157a.webp"
+        },
+        {
+          "url": "https://raw.githubusercontent.com/unslothai/unsloth/main/images/unsloth-desktop-qwen4.png",
+          "alt": "unsloth desktop",
+          "source": "项目 README 配图",
+          "cachedUrl": "./assets/media/93b10b3080e298f621bd.webp"
+        }
+      ]
+    },
+    {
+      "name": "ethanplusai/sellbird",
+      "description": "Sellbird (formerly Harvey): the open-source outreach platform that runs on your Claude or ChatGPT plan. Finds companies and decision makers, verifies emails, writes personal cold email, sends it and handles the replies.",
+      "language": "Python",
+      "stars": 10619,
+      "starsApprox": false,
+      "weeklyStars": 2247,
+      "tags": [
+        "ai-agent",
+        "autonomous-agent",
+        "claude",
+        "claude-code",
+        "codex",
+        "cold-email",
+        "email-verification",
+        "grok",
+        "grok-bot",
+        "harvey",
+        "lead-generation",
+        "outreach",
+        "prospecting",
+        "python",
+        "sales-agent",
+        "sales-automation",
+        "sellbird"
+      ],
+      "category": "AI / Agent",
+      "homepage": "https://sellbird.ai",
+      "readmeIntro": "Sellbird finds companies that need what you sell, finds the person who decides, checks their email address, writes each one a personal cold email, sends it and handles the replies. It runs on your own machine, and by default nothing goes out until you approve it. > [Harvey is now Sellbird.](https://sellbird.ai/harvey/) Same project, same history, new name. A",
+      "visuals": [
+        {
+          "url": "https://raw.githubusercontent.com/ethanplusai/sellbird/main/docs/brand/sellbird-wordmark.svg",
+          "alt": "Sellbird",
+          "source": "项目 README 配图",
+          "cachedUrl": "./assets/media/3bfad26c919dfc804be6.webp"
+        },
+        {
+          "url": "https://raw.githubusercontent.com/ethanplusai/sellbird/main/docs/screenshots/in-claude-light.png",
+          "alt": "Claude desktop: you ask \"What needs me today?\", Claude answers with Sellbird's Today card (people found, emails sent, conversation",
+          "source": "项目 README 配图",
+          "cachedUrl": "./assets/media/ba25adc47f5aceaa2f63.webp"
+        },
+        {
+          "url": "https://raw.githubusercontent.com/ethanplusai/sellbird/main/docs/screenshots/in-codex-light.png",
+          "alt": "Codex: you ask how the Lakewood campaign is doing, Codex answers with Sellbird's campaign card (sent, replied, meetings, one email",
+          "source": "项目 README 配图",
+          "cachedUrl": "./assets/media/90ac88262b9e60cc5426.webp"
+        }
+      ]
+    },
+    {
+      "name": "dmtrKovalenko/fframes",
+      "description": "programmatic video rendering framework that is actually fast",
+      "language": "Rust",
+      "stars": 6789,
+      "starsApprox": false,
+      "weeklyStars": 1748,
+      "tags": [
+        "agentic-ai",
+        "motion-graphics",
+        "remotion",
+        "video"
+      ],
+      "category": "其他",
+      "homepage": "https://fframes.studio/",
+      "readmeIntro": "https://github.com/user-attachments/assets/9fdfd7b6-121b-4b49-bbf4-6f34d240f3a5 fframes is a framework for rendering videos from code. Assuming you are not going to write the thousands lines of code fora video yourself our goal is quick and efficient iteration speed for your AI agent, great and useful real time preview for you, and fastest in industry render",
+      "visuals": [
+        {
+          "url": "https://raw.githubusercontent.com/dmtrKovalenko/fframes/main/landing/brand/fframes-wordmark.svg",
+          "alt": "fframes",
+          "source": "项目 README 配图",
+          "cachedUrl": "./assets/media/d93f2c2f1507c1da700c.webp"
+        },
+        {
+          "url": "https://raw.githubusercontent.com/dmtrKovalenko/fframes/main/examples/_previews/fframes-intro.jpg",
+          "alt": "Watch fframes-intro",
+          "source": "项目 README 配图",
+          "cachedUrl": "./assets/media/281ca677834e401e3dae.webp"
+        },
+        {
+          "url": "https://raw.githubusercontent.com/dmtrKovalenko/fframes/main/examples/_previews/made-of-motion.jpg",
+          "alt": "Watch made-of-motion",
+          "source": "项目 README 配图",
+          "cachedUrl": "./assets/media/4ac1a784734f7a065e69.webp"
+        }
+      ]
+    },
+    {
+      "name": "jackwener/OpenCLI",
+      "description": "Make Any Website your CLI & automate your logged-in Chrome for AI agents (Claude Code, Cursor, MCP). 170+ built-in site adapters + general browser primitives.",
+      "language": "JavaScript",
+      "stars": 33172,
+      "starsApprox": false,
+      "weeklyStars": 1558,
+      "tags": [
+        "agent-browser",
+        "ai-agent",
+        "ai-agents",
+        "ai-tools",
+        "automation",
+        "browser-automation",
+        "browser-use",
+        "chrome-extension",
+        "claude-code",
+        "cli",
+        "cursor",
+        "developer-tools",
+        "mcp",
+        "opencli",
+        "playwright",
+        "web-automation"
+      ],
+      "category": "AI / Agent",
+      "homepage": "https://opencli.info/",
+      "readmeIntro": "> Convert any website into a CLI & run Browser Use on your logged-in Chrome. > Turn websites and browser sessions into deterministic interfaces for humans and AI agents. > Or run Browser Use against any page — navigate, fill forms, click, extract, automate. OpenCLI is a general-purpose browser automation CLI for AI agents and an agent-browser alternative (Ap",
+      "visuals": [
+        {
+          "url": "https://raw.githubusercontent.com/jackwener/OpenCLI/main/assets/niuproxy-logo-light.png",
+          "alt": "NiuProxy",
+          "source": "项目 README 配图",
+          "cachedUrl": "./assets/media/cf50ff78c9a0f25e1f24.webp"
+        }
+      ]
     },
     {
       "name": "bitcoin/bitcoin",
       "description": "Bitcoin Core integration/staging tree",
       "language": "C++",
-      "stars": 92324,
+      "stars": 92364,
       "starsApprox": false,
-      "weeklyStars": 1566,
+      "weeklyStars": 1547,
       "tags": [
         "bitcoin",
         "c-plus-plus",
@@ -525,9 +583,9 @@
       "name": "ArnasDon/wacrm",
       "description": "Self-hostable CRM template for WhatsApp — shared inbox, contacts, sales pipelines, broadcasts, and no-code automations. Fork it, brand it, host it.",
       "language": "TypeScript",
-      "stars": 4323,
+      "stars": 4404,
       "starsApprox": false,
-      "weeklyStars": 1372,
+      "weeklyStars": 1497,
       "tags": [
         "crm",
         "crm-template",
@@ -562,9 +620,9 @@
       "name": "jundot/omlx",
       "description": "LLM inference server with continuous batching & SSD caching for Apple Silicon — managed from the macOS menu bar",
       "language": "Python",
-      "stars": 25386,
+      "stars": 25489,
       "starsApprox": false,
-      "weeklyStars": 1179,
+      "weeklyStars": 1236,
       "tags": [
         "apple-silicon",
         "inference-server",
@@ -598,52 +656,12 @@
       ]
     },
     {
-      "name": "laravel/rust",
-      "description": "Laravel Rust is a full-stack web framework for ambitious applications.",
-      "language": "TypeScript",
-      "stars": 3128,
-      "starsApprox": false,
-      "weeklyStars": 945,
-      "tags": [],
-      "category": "网页开发",
-      "homepage": "",
-      "readmeIntro": "Laravel for Rust is a full-stack web framework built for ambitious applications. We believe building software should be a productive, rewarding experience from day one. Laravel gives you everything you need out of the box by handling the foundational pieces of modern web development, such as: Laravel is accessible, powerful, and provides tools required for l",
-      "visuals": [
-        {
-          "url": "https://raw.githubusercontent.com/laravel/art/master/logo-lockup/5%20SVG/2%20CMYK/1%20Full%20Color/laravel-logolockup-cmyk-red.svg",
-          "alt": "Laravel Logo",
-          "source": "项目 README 配图",
-          "cachedUrl": "./assets/media/100463dc061cd52d9674.webp"
-        }
-      ]
-    },
-    {
-      "name": "laravel/rust-framework",
-      "description": "Laravel is a web application framework for building ambitious applications. This is the framework implementation in Rust.",
-      "language": "Rust",
-      "stars": 1237,
-      "starsApprox": false,
-      "weeklyStars": 349,
-      "tags": [],
-      "category": "网页开发",
-      "homepage": "",
-      "readmeIntro": "> Note: This repository contains the core code of the Laravel for Rust framework. If you want to build an application using Laravel for Rust, visit the main [Laravel for Rust repository](https://github.com/laravel/rust). Laravel for Rust is a full-stack web framework built for ambitious applications. We believe building software should be a productive, rewar",
-      "visuals": [
-        {
-          "url": "https://raw.githubusercontent.com/laravel/art/master/logo-lockup/5%20SVG/2%20CMYK/1%20Full%20Color/laravel-logolockup-cmyk-red.svg",
-          "alt": "Laravel Logo",
-          "source": "项目 README 配图",
-          "cachedUrl": "./assets/media/100463dc061cd52d9674.webp"
-        }
-      ]
-    },
-    {
       "name": "figma/mcp-server-guide",
       "description": "A guide on how to use the Figma MCP server",
       "language": "Python",
-      "stars": 2574,
+      "stars": 2602,
       "starsApprox": false,
-      "weeklyStars": 304,
+      "weeklyStars": 336,
       "tags": [],
       "category": "AI / Agent",
       "homepage": "https://help.figma.com/hc/en-us/articles/32132100833559-Guide-to-the-Dev-Mode-MCP-Server",

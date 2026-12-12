@@ -1593,5 +1593,101 @@
         "weeklyStars": 304
       }
     ]
+  },
+  {
+    "date": "2026-12-12",
+    "collectedAt": "2026-12-12T01:55:35Z",
+    "repos": [
+      {
+        "name": "stablyai/orca",
+        "stars": 175872,
+        "weeklyStars": 19578
+      },
+      {
+        "name": "Niko1221/Strata",
+        "stars": 60730,
+        "weeklyStars": 9831
+      },
+      {
+        "name": "magnitudedev/magnitude",
+        "stars": 17624,
+        "weeklyStars": 7587
+      },
+      {
+        "name": "VoltAgent/awesome-design-md",
+        "stars": 139209,
+        "weeklyStars": 6685
+      },
+      {
+        "name": "thesysdev/openui",
+        "stars": 22795,
+        "weeklyStars": 5928
+      },
+      {
+        "name": "BitterSecurity/Decepticon",
+        "stars": 11056,
+        "weeklyStars": 3748
+      },
+      {
+        "name": "langbot-app/LangBot",
+        "stars": 23085,
+        "weeklyStars": 3346
+      },
+      {
+        "name": "jesdga95/basalt",
+        "stars": 6135,
+        "weeklyStars": 3232
+      },
+      {
+        "name": "andrewyng/openworker",
+        "stars": 23207,
+        "weeklyStars": 2919
+      },
+      {
+        "name": "Infisical/infisical",
+        "stars": 33781,
+        "weeklyStars": 2684
+      },
+      {
+        "name": "unslothai/unsloth",
+        "stars": 83431,
+        "weeklyStars": 2539
+      },
+      {
+        "name": "ethanplusai/sellbird",
+        "stars": 10619,
+        "weeklyStars": 2247
+      },
+      {
+        "name": "dmtrKovalenko/fframes",
+        "stars": 6789,
+        "weeklyStars": 1748
+      },
+      {
+        "name": "jackwener/OpenCLI",
+        "stars": 33172,
+        "weeklyStars": 1558
+      },
+      {
+        "name": "bitcoin/bitcoin",
+        "stars": 92364,
+        "weeklyStars": 1547
+      },
+      {
+        "name": "ArnasDon/wacrm",
+        "stars": 4404,
+        "weeklyStars": 1497
+      },
+      {
+        "name": "jundot/omlx",
+        "stars": 25489,
+        "weeklyStars": 1236
+      },
+      {
+        "name": "figma/mcp-server-guide",
+        "stars": 2602,
+        "weeklyStars": 336
+      }
+    ]
   }
 ]

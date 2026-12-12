@@ -1,5 +1,5 @@
 {
-  "collectedAt": "2026-12-11T01:58:41Z",
+  "collectedAt": "2026-12-12T01:55:45Z",
   "source": "https://github.com/trending?since=monthly",
   "sourceOriginal": "https://github.com/trending?since=monthly",
   "mode": "live",
@@ -9,9 +9,9 @@
       "name": "pingdotgg/t3code",
       "description": "The best way to control Claude Code, Codex and more from any computer or phone",
       "language": "TypeScript",
-      "stars": 95924,
+      "stars": 97133,
       "starsApprox": false,
-      "monthlyStars": 41066,
+      "monthlyStars": 40904,
       "tags": [
         "agent-orchestration",
         "agents",
@@ -44,9 +44,9 @@
       "name": "BaaRai/ARTEX",
       "description": "ARTEX: AI autonomous penetration testing system. Self-hosted, model-agnostic, evidence-backed findings. Community continuation of Autumn-27/ARTEX, AGPL-3.0.",
       "language": "Go",
-      "stars": 36652,
+      "stars": 38129,
       "starsApprox": false,
-      "monthlyStars": 34521,
+      "monthlyStars": 35721,
       "tags": [
         "ai",
         "ai-agents",
@@ -97,9 +97,9 @@
       "name": "elementalsouls/Claude-BugHunter",
       "description": "A Claude Code skill bundle for bug hunting and external red-team work - 85 skills, 16 slash commands, 681 disclosed-report patterns curated across 24 core vulnerability classes, plus enterprise identity + infrastructure attack matrices.",
       "language": "Python",
-      "stars": 37375,
+      "stars": 37629,
       "starsApprox": false,
-      "monthlyStars": 32111,
+      "monthlyStars": 32361,
       "tags": [
         "ai-security",
         "anthropic",
@@ -146,9 +146,9 @@
       "name": "obra/superpowers",
       "description": "An agentic skills framework & software development methodology that works.",
       "language": "Shell",
-      "stars": 336017,
+      "stars": 336462,
       "starsApprox": false,
-      "monthlyStars": 24535,
+      "monthlyStars": 24376,
       "tags": [
         "ai",
         "brainstorming",
@@ -168,9 +168,9 @@
       "name": "mvanhorn/last30days-skill",
       "description": "The #1 agentic social search engine. AI agent skill that researches any topic across Reddit, X, YouTube, TikTok, HN, Polymarket & 15+ sources.",
       "language": "Python",
-      "stars": 83260,
+      "stars": 83571,
       "starsApprox": false,
-      "monthlyStars": 16266,
+      "monthlyStars": 16529,
       "tags": [
         "agent-skills",
         "artificial-intelligence",
@@ -222,9 +222,9 @@
       "name": "anthropics/skills",
       "description": "Public repository for Agent Skills",
       "language": "Python",
-      "stars": 206787,
+      "stars": 207118,
       "starsApprox": false,
-      "monthlyStars": 15417,
+      "monthlyStars": 14784,
       "tags": [
         "agent-skills"
       ],
@@ -237,9 +237,9 @@
       "name": "HKUDS/CLI-Anything",
       "description": "\"CLI-Anything: Making ALL Software Agent-Native\" -- CLI-Hub: https://clianything.cc/",
       "language": "Python",
-      "stars": 72541,
+      "stars": 72767,
       "starsApprox": false,
-      "monthlyStars": 14158,
+      "monthlyStars": 14377,
       "tags": [],
       "category": "AI / Agent",
       "homepage": "https://clianything.cc/",
@@ -269,9 +269,9 @@
       "name": "lemomo-ai/lemo-opuscar",
       "description": "A toolbox of film styles made in code for Claude Code: 99 ready to use, and your own. Each style is a style prompt plus a demo film made entirely in code by Claude Opus 5.5, with no video model. By Lemomo. · 一套用代码做片的风格工具箱：99 种现成风格，也能做出你自己的",
       "language": "JavaScript",
-      "stars": 27969,
+      "stars": 28490,
       "starsApprox": false,
-      "monthlyStars": 13554,
+      "monthlyStars": 13685,
       "tags": [
         "agent-skills",
         "ai-agents",
@@ -310,9 +310,9 @@
       "name": "jingyaogong/minimind",
       "description": "🧠 两小时从 0 训出你的 64M 大模型。Train your own 64M LLM from scratch in 2 hours.",
       "language": "Python",
-      "stars": 76458,
+      "stars": 76607,
       "starsApprox": false,
-      "monthlyStars": 11593,
+      "monthlyStars": 11710,
       "tags": [
         "artificial-intelligence",
         "large-language-model"
@@ -345,9 +345,9 @@
       "name": "kajisho5/ffmpeg-skill",
       "description": "Local video editor for coding agents: 41 FFmpeg tools with a machine-readable contract and an MCP server, for Claude Code, Cursor and Codex. Cut, captions, reframe, loudness, platform exports. No cloud, no API keys.",
       "language": "Python",
-      "stars": 15775,
+      "stars": 16007,
       "starsApprox": false,
-      "monthlyStars": 10809,
+      "monthlyStars": 10912,
       "tags": [
         "agent-skills",
         "ai-agents",
@@ -411,9 +411,9 @@
       "name": "google-labs-code/stitch-skills",
       "description": "A library of Agent Skills designed to work with the Stitch MCP server. Each skill follows the Agent Skills open standard, for compatibility with coding agents such as Antigravity, Gemini CLI, Claude Code, Cursor.",
       "language": "TypeScript",
-      "stars": 17735,
+      "stars": 17851,
       "starsApprox": false,
-      "monthlyStars": 9074,
+      "monthlyStars": 9195,
       "tags": [
         "Skill",
         "MCP",
@@ -438,12 +438,25 @@
       "visuals": []
     },
     {
+      "name": "cursor/plugins",
+      "description": "Cursor plugin specification and official plugins",
+      "language": "TypeScript",
+      "stars": 23344,
+      "starsApprox": false,
+      "monthlyStars": 7384,
+      "tags": [],
+      "category": "其他",
+      "homepage": "",
+      "readmeIntro": "Official Cursor plugins for popular developer tools, frameworks, and SaaS products. Each plugin is a standalone directory at the repository root with its own .cursor-plugin/plugin.json manifest. Author values match each plugin’s plugin.json author.name (Cursor lists plugins@cursor.com in the manifest). This is a multi-plugin marketplace repository. The root ",
+      "visuals": []
+    },
+    {
       "name": "backnotprop/plannotator",
       "description": "The workspace to stay in the loop and on top of agents - shape, decide, plan, annotate, review code, share with team, and send all feedback to agents with one click. ",
       "language": "TypeScript",
-      "stars": 17159,
+      "stars": 17210,
       "starsApprox": false,
-      "monthlyStars": 7241,
+      "monthlyStars": 7258,
       "tags": [
         "agents",
         "claude-code",
@@ -496,9 +509,9 @@
       "name": "tradermonty/claude-trading-skills",
       "description": "Claude Code skills for equity investors and traders — market analysis, technical charting, economic calendars, screeners, and trading strategy development.",
       "language": "Python",
-      "stars": 10546,
+      "stars": 10666,
       "starsApprox": false,
-      "monthlyStars": 6808,
+      "monthlyStars": 6873,
       "tags": [],
       "category": "AI / Agent",
       "homepage": "https://tradermonty.github.io/claude-trading-skills/",
@@ -528,9 +541,9 @@
       "name": "p-e-w/heretic",
       "description": "Training-free language model modification: Remove censorship, suppress slop, reduce sycophancy, and more",
       "language": "Python",
-      "stars": 46694,
+      "stars": 46810,
       "starsApprox": false,
-      "monthlyStars": 6655,
+      "monthlyStars": 6681,
       "tags": [
         "abliteration",
         "anti-censorship",
@@ -549,9 +562,9 @@
       "name": "obsidianmd/obsidian-skills",
       "description": "Teach your agent to use Obsidian and open formats including Markdown, Bases, JSON Canvas.",
       "language": "Shell",
-      "stars": 57945,
+      "stars": 58192,
       "starsApprox": false,
-      "monthlyStars": 6508,
+      "monthlyStars": 6611,
       "tags": [
         "agents",
         "agentskills",
@@ -580,34 +593,12 @@
       "visuals": []
     },
     {
-      "name": "ggml-org/llama.cpp",
-      "description": "LLM inference in C/C++",
-      "language": "C++",
-      "stars": 138654,
-      "starsApprox": false,
-      "monthlyStars": 6088,
-      "tags": [
-        "ggml"
-      ],
-      "category": "AI / Agent",
-      "homepage": "https://llama.app",
-      "readmeIntro": "The main goal of llama.cpp is to enable LLM (and MLLM) inference with minimal setup and state-of-the-art performance on a wide range of hardware - locally and in the cloud. The llama.cpp project is built on top of the [ggml](https://github.com/ggml-org/ggml) library. A few options to get llama.cpp installed on your machine:",
-      "visuals": [
-        {
-          "url": "https://raw.githubusercontent.com/ggml-org/llama-brand/refs/heads/master/logo/svg/cover/llama-cpp/cover-llama-cpp-dark.svg",
-          "alt": "llama.cpp",
-          "source": "项目 README 配图",
-          "cachedUrl": "./assets/media/1ba6bd169758177e9533.webp"
-        }
-      ]
-    },
-    {
       "name": "LadybirdBrowser/ladybird",
       "description": "Truly independent web browser",
       "language": "Rust",
-      "stars": 71312,
+      "stars": 71413,
       "starsApprox": false,
-      "monthlyStars": 4548,
+      "monthlyStars": 4614,
       "tags": [
         "browser",
         "browser-engine"
@@ -621,9 +612,9 @@
       "name": "arjun988/blender-skills",
       "description": "94 specialist Blender skills for Cursor, Claude Code, Kiro & Codex -> MCP-powered production pipeline from blockout to engine export.",
       "language": "TypeScript",
-      "stars": 6687,
+      "stars": 6895,
       "starsApprox": false,
-      "monthlyStars": 4221,
+      "monthlyStars": 4330,
       "tags": [
         "3d-models",
         "agent",
