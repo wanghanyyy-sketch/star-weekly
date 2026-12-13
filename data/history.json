@@ -1689,5 +1689,96 @@
         "weeklyStars": 336
       }
     ]
+  },
+  {
+    "date": "2026-12-13",
+    "collectedAt": "2026-12-13T01:58:34Z",
+    "repos": [
+      {
+        "name": "stablyai/orca",
+        "stars": 177828,
+        "weeklyStars": 19818
+      },
+      {
+        "name": "Niko1221/Strata",
+        "stars": 61642,
+        "weeklyStars": 9798
+      },
+      {
+        "name": "magnitudedev/magnitude",
+        "stars": 18424,
+        "weeklyStars": 8325
+      },
+      {
+        "name": "VoltAgent/awesome-design-md",
+        "stars": 139698,
+        "weeklyStars": 5515
+      },
+      {
+        "name": "thesysdev/openui",
+        "stars": 23143,
+        "weeklyStars": 5302
+      },
+      {
+        "name": "langbot-app/LangBot",
+        "stars": 23942,
+        "weeklyStars": 4248
+      },
+      {
+        "name": "BitterSecurity/Decepticon",
+        "stars": 11292,
+        "weeklyStars": 3784
+      },
+      {
+        "name": "jesdga95/basalt",
+        "stars": 6469,
+        "weeklyStars": 3362
+      },
+      {
+        "name": "PurpleDoubleD/locally-uncensored",
+        "stars": 8208,
+        "weeklyStars": 3177
+      },
+      {
+        "name": "unslothai/unsloth",
+        "stars": 83678,
+        "weeklyStars": 2659
+      },
+      {
+        "name": "andrewyng/openworker",
+        "stars": 23342,
+        "weeklyStars": 2656
+      },
+      {
+        "name": "mksglu/context-mode",
+        "stars": 37942,
+        "weeklyStars": 2655
+      },
+      {
+        "name": "Infisical/infisical",
+        "stars": 33895,
+        "weeklyStars": 2254
+      },
+      {
+        "name": "koala73/worldmonitor",
+        "stars": 93554,
+        "weeklyStars": 1817
+      },
+      {
+        "name": "ArnasDon/wacrm",
+        "stars": 4581,
+        "weeklyStars": 1389
+      },
+      {
+        "name": "bitcoin/bitcoin",
+        "stars": 92395,
+        "weeklyStars": 1291
+      },
+      {
+        "name": "jundot/omlx",
+        "stars": 25587,
+        "weeklyStars": 1245
+      }
+    ]
   }
 ]

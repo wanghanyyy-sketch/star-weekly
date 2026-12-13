@@ -1,5 +1,5 @@
 {
-  "collectedAt": "2026-12-12T01:55:35Z",
+  "collectedAt": "2026-12-13T01:58:34Z",
   "source": "https://github.com/trending?since=weekly",
   "sourceOriginal": "https://github.com/trending?since=weekly",
   "mode": "live",
@@ -9,9 +9,9 @@
       "name": "stablyai/orca",
       "description": "Orca lets you run a fleet of bots with your own subscription (e.g. Claude Code, Grok, Agy, Codex). Available on desktop, mobile and remote runtime.",
       "language": "TypeScript",
-      "stars": 175872,
+      "stars": 177828,
       "starsApprox": false,
-      "weeklyStars": 19578,
+      "weeklyStars": 19818,
       "tags": [
         "agent-ide",
         "ai-agents",
@@ -62,9 +62,9 @@
       "name": "Niko1221/Strata",
       "description": "Big AI models on any consumer hardware: one-click install for Windows / Linux / Mac. Strata inference engine supports all Intel, AMD, Nvidia and Apple hardware.",
       "language": "C++",
-      "stars": 60730,
+      "stars": 61642,
       "starsApprox": false,
-      "weeklyStars": 9831,
+      "weeklyStars": 9798,
       "tags": [],
       "category": "开发工具",
       "homepage": "",
@@ -94,9 +94,9 @@
       "name": "magnitudedev/magnitude",
       "description": "Open source inference engine that spreads models across your GPU, RAM, and SSD so they run on everyday Macs and PCs. Works on Apple Silicon, NVIDIA, AMD, Intel, or just a CPU.",
       "language": "Rust",
-      "stars": 17624,
+      "stars": 18424,
       "starsApprox": false,
-      "weeklyStars": 7587,
+      "weeklyStars": 8325,
       "tags": [],
       "category": "其他",
       "homepage": "https://magnitude.dev",
@@ -120,9 +120,9 @@
       "name": "VoltAgent/awesome-design-md",
       "description": "A collection of DESIGN.md files analysis by popular brand design systems. Drop one into your project and let coding agents generate a matching UI.",
       "language": "未知",
-      "stars": 139209,
+      "stars": 139698,
       "starsApprox": false,
-      "weeklyStars": 6685,
+      "weeklyStars": 5515,
       "tags": [
         "awesome-list",
         "design-md",
@@ -143,9 +143,9 @@
       "name": "thesysdev/openui",
       "description": "The Open Standard for Generative UI",
       "language": "TypeScript",
-      "stars": 22795,
+      "stars": 23143,
       "starsApprox": false,
-      "weeklyStars": 5928,
+      "weeklyStars": 5302,
       "tags": [
         "ag-ui",
         "agent",
@@ -183,12 +183,65 @@
       ]
     },
     {
+      "name": "langbot-app/LangBot",
+      "description": "AI agents that work in your chats - 让 AI 在对话里干活 / Workflow、Agent、知识库编排、插件系统 / Bots for Discord / Slack / LINE / Telegram / WeChat(企业微信, 企微智能机器人, 公众号) / 飞书 / 钉钉 / QQ / WhatsApp / Matrix e.g. Integrated with ChatGPT(GPT), DeepSeek, Dify, n8n, Langflow, Coze, Claude, Gemini, GLM, Ollama, SiliconFlow, Kimi, openclaw / hermes agent, Multica",
+      "language": "Python",
+      "stars": 23942,
+      "starsApprox": false,
+      "weeklyStars": 4248,
+      "tags": [
+        "agent",
+        "coze",
+        "deepseek",
+        "dify",
+        "dingtalk",
+        "discord",
+        "feishu",
+        "kook",
+        "langbot",
+        "lark",
+        "line",
+        "llm",
+        "n8n",
+        "ollama",
+        "openai",
+        "plugins",
+        "qq",
+        "rag",
+        "telegram",
+        "wechat"
+      ],
+      "category": "AI / Agent",
+      "homepage": "https://space.langbot.app/cloud",
+      "readmeIntro": "English / [简体中文](READMECN.md) / [繁體中文](READMETW.md) / [日本語](READMEJP.md) / [Español](READMEES.md) / [Français](READMEFR.md) / [한국어](READMEKO.md) / [Русский](READMERU.md) / [Tiếng Việt](READMEVI.md) / [Türkçe](READMETR.md) Getting started takes three steps: pick a chat app, choose an AI, and send a test message. No code to write and no server to rent. The fre",
+      "visuals": [
+        {
+          "url": "https://raw.githubusercontent.com/langbot-app/LangBot/master/res/logo-blue.png",
+          "alt": "LangBot",
+          "source": "项目 README 配图",
+          "cachedUrl": "./assets/media/c28eaca72d5de8274940.webp"
+        },
+        {
+          "url": "https://raw.githubusercontent.com/langbot-app/LangBot/master/res/langbot-overview.png",
+          "alt": "LangBot web dashboard showing the workflow editor, live debug chat, monitoring, and model settings",
+          "source": "项目 README 配图",
+          "cachedUrl": "./assets/media/ef846b0b47a9a8fa6890.webp"
+        },
+        {
+          "url": "https://raw.githubusercontent.com/langbot-app/LangBot/master/res/langbot-cloud.svg",
+          "alt": "Deploy on LangBot Cloud",
+          "source": "项目 README 配图",
+          "cachedUrl": "./assets/media/74e5b288d1ed47a6adf4.webp"
+        }
+      ]
+    },
+    {
       "name": "BitterSecurity/Decepticon",
       "description": "Autonomous Hacking Agent for Red Team",
       "language": "Python",
-      "stars": 11056,
+      "stars": 11292,
       "starsApprox": false,
-      "weeklyStars": 3748,
+      "weeklyStars": 3784,
       "tags": [
         "agent",
         "ai",
@@ -228,68 +281,15 @@
       ]
     },
     {
-      "name": "langbot-app/LangBot",
-      "description": "AI agents that work in your chats - 让 AI 在对话里干活 / Workflow、Agent、知识库编排、插件系统 / Bots for Discord / Slack / LINE / Telegram / WeChat(企业微信, 企微智能机器人, 公众号) / 飞书 / 钉钉 / QQ / Matrix e.g. Integrated with ChatGPT(GPT), DeepSeek, Dify, n8n, Langflow, Coze, Claude, Gemini, GLM, Ollama, SiliconFlow, Kimi, openclaw / hermes agent, Multica",
-      "language": "Python",
-      "stars": 23085,
-      "starsApprox": false,
-      "weeklyStars": 3346,
-      "tags": [
-        "agent",
-        "coze",
-        "deepseek",
-        "dify",
-        "dingtalk",
-        "discord",
-        "feishu",
-        "kook",
-        "langbot",
-        "lark",
-        "line",
-        "llm",
-        "n8n",
-        "ollama",
-        "openai",
-        "plugins",
-        "qq",
-        "rag",
-        "telegram",
-        "wechat"
-      ],
-      "category": "AI / Agent",
-      "homepage": "https://space.langbot.app/cloud",
-      "readmeIntro": "English / [简体中文](READMECN.md) / [繁體中文](READMETW.md) / [日本語](READMEJP.md) / [Español](READMEES.md) / [Français](READMEFR.md) / [한국어](READMEKO.md) / [Русский](READMERU.md) / [Tiếng Việt](READMEVI.md) Getting started takes three steps: pick a chat app, choose an AI, and send a test message. No code to write and no server to rent. The free tier includes LangBot ",
-      "visuals": [
-        {
-          "url": "https://raw.githubusercontent.com/langbot-app/LangBot/master/res/logo-blue.png",
-          "alt": "LangBot",
-          "source": "项目 README 配图",
-          "cachedUrl": "./assets/media/c28eaca72d5de8274940.webp"
-        },
-        {
-          "url": "https://raw.githubusercontent.com/langbot-app/LangBot/master/res/langbot-overview.png",
-          "alt": "LangBot web dashboard showing the workflow editor, live debug chat, monitoring, and model settings",
-          "source": "项目 README 配图",
-          "cachedUrl": "./assets/media/ef846b0b47a9a8fa6890.webp"
-        },
-        {
-          "url": "https://raw.githubusercontent.com/langbot-app/LangBot/master/res/langbot-cloud.svg",
-          "alt": "Deploy on LangBot Cloud",
-          "source": "项目 README 配图",
-          "cachedUrl": "./assets/media/74e5b288d1ed47a6adf4.webp"
-        }
-      ]
-    },
-    {
       "name": "jesdga95/basalt",
       "description": "Local inference engine optimized for NVIDIA Blackwell",
       "language": "C++",
-      "stars": 6135,
+      "stars": 6469,
       "starsApprox": false,
-      "weeklyStars": 3232,
+      "weeklyStars": 3362,
       "tags": [],
       "category": "其他",
-      "homepage": "https://basalt.jgulfo.com",
+      "homepage": "https://basaltllm.com",
       "readmeIntro": "Basalt is a local inference engine for large language models: Qwen3.8-Flash-Next, DeepSeek-V4.1-Flash, Qwen3.8-27B, Qwen4-35B-A3B, Qwen3.6-35B-A3B, Hy4-flash, Inkling 2 Mini, ERNIE-5.5-Flash, Gemma 4 and GLM-5.3-Flash. It runs on an NVIDIA Blackwell GPU (sm120) on Linux and Windows x64, and on the integrated Blackwell of the DGX Spark and the RTX Spark (Arm6",
       "visuals": [
         {
@@ -313,73 +313,55 @@
       ]
     },
     {
-      "name": "andrewyng/openworker",
-      "description": "",
-      "language": "Python",
-      "stars": 23207,
-      "starsApprox": false,
-      "weeklyStars": 2919,
-      "tags": [],
-      "category": "其他",
-      "homepage": "http://openworker.com",
-      "readmeIntro": "Use the OpenWorker Desktop App to research, write, review code, and carry out tasks across the tools you already use. Or build your own agentic desktop and web apps with the OpenWorker harness SDK. Bring your choice of cloud or local models. Set permissions for your agents and decide which actions need your approval. > This README mainly covers the OpenWorke",
-      "visuals": [
-        {
-          "url": "https://raw.githubusercontent.com/andrewyng/openworker/main/docs/assets/how-it-works.png",
-          "alt": "How the OpenWorker Desktop App works",
-          "source": "项目 README 配图",
-          "cachedUrl": "./assets/media/3a2e9880ec49cb9252e5.webp"
-        },
-        {
-          "url": "https://raw.githubusercontent.com/andrewyng/openworker/main/docs/assets/first-task.svg",
-          "alt": "Example workflow: meeting notes become a brief after you review the proposed write",
-          "source": "项目 README 配图",
-          "cachedUrl": "./assets/media/7dec9a5c347749443874.webp"
-        }
-      ]
-    },
-    {
-      "name": "Infisical/infisical",
-      "description": "Infisical is the open-source platform for securing secrets, certificates, access, and AI Agents.",
+      "name": "PurpleDoubleD/locally-uncensored",
+      "description": "The all-in-one local AI studio for your desktop: chat, image and video generation and a coding agent in one free, open source app. Windows and Linux. No Docker, no terminal, no cloud required.",
       "language": "TypeScript",
-      "stars": 33781,
+      "stars": 8208,
       "starsApprox": false,
-      "weeklyStars": 2684,
+      "weeklyStars": 3177,
       "tags": [
-        "acme",
-        "agents",
-        "ai-agents",
-        "certificate-management",
-        "devsecops",
-        "environment-variables",
-        "kubernetes",
+        "agent",
+        "ai-chat",
+        "ai-studio",
+        "all-in-one",
+        "coding-agent",
+        "desktop-app",
+        "flux",
+        "image-generation",
+        "linux",
+        "llm",
+        "local-ai",
+        "local-llm",
         "open-source",
-        "pam",
-        "pki",
-        "postgres",
-        "private-ca",
-        "privileged-access-management",
-        "secret-management",
-        "secret-manager",
-        "secrets",
-        "secrets-management",
-        "security",
-        "security-tools",
-        "vault"
+        "privacy",
+        "self-hosted",
+        "stable-diffusion",
+        "uncensored",
+        "uncensored-ai",
+        "video-generation",
+        "windows"
       ],
       "category": "AI / Agent",
-      "homepage": "https://infisical.com",
-      "readmeIntro": "We're on a mission to make security tooling more accessible to everyone, not just security teams, and that means redesigning the entire developer experience from ground up. Centralize your application secrets and configuration across every environment, with versioning, rotation, and leak prevention built in. Find secrets that were committed to your code, and",
+      "homepage": "https://locallyuncensored.com",
+      "readmeIntro": "Free and open source. In local mode everything runs on your own machine. No Docker, no terminal, no config files. The platforms are listed under [Download](#download). Take the latest build from [Releases](https://github.com/PurpleDoubleD/locally-uncensored/releases/latest). Some antivirus engines flag unsigned NSIS installers that download other binaries, w",
       "visuals": [
         {
-          "url": "https://raw.githubusercontent.com/img/logoname-black.svg",
-          "alt": "infisical",
-          "source": "项目 README 配图"
+          "url": "https://raw.githubusercontent.com/PurpleDoubleD/locally-uncensored/master/logos/LU-monogram-bw.png",
+          "alt": "Locally Uncensored",
+          "source": "项目 README 配图",
+          "cachedUrl": "./assets/media/526d628cb1b991d3da73.webp"
         },
         {
-          "url": "https://raw.githubusercontent.com/img/infisical_github_repo4.png",
-          "alt": "Infisical secrets management dashboard",
-          "source": "项目 README 配图"
+          "url": "https://raw.githubusercontent.com/PurpleDoubleD/locally-uncensored/master/docs/demo.gif",
+          "alt": "Locally Uncensored in use",
+          "source": "项目 README 配图",
+          "cachedUrl": "./assets/media/edd21a93ba24f865839d.webp"
+        },
+        {
+          "url": "https://raw.githubusercontent.com/PurpleDoubleD/locally-uncensored/master/docs/screenshots/chat_generate_dark.webp",
+          "alt": "Chat",
+          "source": "项目 README 配图",
+          "cachedUrl": "./assets/media/22338bcebf9d93cf0148.webp"
         }
       ]
     },
@@ -387,9 +369,9 @@
       "name": "unslothai/unsloth",
       "description": "Local UI to run and train LLMs and diffusion models. Supports GGUF, MLX, Qwen4, DeepSeek-V4.1, MiniMax-H3, Gemma 4, FLUX and more.",
       "language": "Python",
-      "stars": 83431,
+      "stars": 83678,
       "starsApprox": false,
-      "weeklyStars": 2539,
+      "weeklyStars": 2659,
       "tags": [
         "agent",
         "ai",
@@ -437,155 +419,176 @@
       ]
     },
     {
-      "name": "ethanplusai/sellbird",
-      "description": "Sellbird (formerly Harvey): the open-source outreach platform that runs on your Claude or ChatGPT plan. Finds companies and decision makers, verifies emails, writes personal cold email, sends it and handles the replies.",
+      "name": "andrewyng/openworker",
+      "description": "",
       "language": "Python",
-      "stars": 10619,
+      "stars": 23342,
       "starsApprox": false,
-      "weeklyStars": 2247,
+      "weeklyStars": 2656,
+      "tags": [],
+      "category": "其他",
+      "homepage": "http://openworker.com",
+      "readmeIntro": "Use the OpenWorker Desktop App to research, write, review code, and carry out tasks across the tools you already use. Or build your own agentic desktop and web apps with the OpenWorker harness SDK. Bring your choice of cloud or local models. Set permissions for your agents and decide which actions need your approval. > This README mainly covers the OpenWorke",
+      "visuals": [
+        {
+          "url": "https://raw.githubusercontent.com/andrewyng/openworker/main/docs/assets/how-it-works.png",
+          "alt": "How the OpenWorker Desktop App works",
+          "source": "项目 README 配图",
+          "cachedUrl": "./assets/media/3a2e9880ec49cb9252e5.webp"
+        },
+        {
+          "url": "https://raw.githubusercontent.com/andrewyng/openworker/main/docs/assets/first-task.svg",
+          "alt": "Example workflow: meeting notes become a brief after you review the proposed write",
+          "source": "项目 README 配图",
+          "cachedUrl": "./assets/media/7dec9a5c347749443874.webp"
+        }
+      ]
+    },
+    {
+      "name": "mksglu/context-mode",
+      "description": "Free, local plugin that keeps tool output out of your coding agent's context window. Sandbox and SQLite FTS5 search, 99% fewer bytes in context. Works with Claude Code, Codex, Pi, OMP, OpenCode, Gemini CLI, Copilot CLI and 4 more agents. Zero telemetry.",
+      "language": "JavaScript",
+      "stars": 37942,
+      "starsApprox": false,
+      "weeklyStars": 2655,
       "tags": [
-        "ai-agent",
-        "autonomous-agent",
+        "antigravity",
         "claude",
         "claude-code",
+        "claude-code-hooks",
+        "claude-code-plugins",
+        "claude-code-skill",
         "codex",
-        "cold-email",
-        "email-verification",
-        "grok",
-        "grok-bot",
-        "harvey",
-        "lead-generation",
-        "outreach",
-        "prospecting",
-        "python",
-        "sales-agent",
-        "sales-automation",
-        "sellbird"
-      ],
-      "category": "AI / Agent",
-      "homepage": "https://sellbird.ai",
-      "readmeIntro": "Sellbird finds companies that need what you sell, finds the person who decides, checks their email address, writes each one a personal cold email, sends it and handles the replies. It runs on your own machine, and by default nothing goes out until you approve it. > [Harvey is now Sellbird.](https://sellbird.ai/harvey/) Same project, same history, new name. A",
-      "visuals": [
-        {
-          "url": "https://raw.githubusercontent.com/ethanplusai/sellbird/main/docs/brand/sellbird-wordmark.svg",
-          "alt": "Sellbird",
-          "source": "项目 README 配图",
-          "cachedUrl": "./assets/media/3bfad26c919dfc804be6.webp"
-        },
-        {
-          "url": "https://raw.githubusercontent.com/ethanplusai/sellbird/main/docs/screenshots/in-claude-light.png",
-          "alt": "Claude desktop: you ask \"What needs me today?\", Claude answers with Sellbird's Today card (people found, emails sent, conversation",
-          "source": "项目 README 配图",
-          "cachedUrl": "./assets/media/ba25adc47f5aceaa2f63.webp"
-        },
-        {
-          "url": "https://raw.githubusercontent.com/ethanplusai/sellbird/main/docs/screenshots/in-codex-light.png",
-          "alt": "Codex: you ask how the Lakewood campaign is doing, Codex answers with Sellbird's campaign card (sent, replied, meetings, one email",
-          "source": "项目 README 配图",
-          "cachedUrl": "./assets/media/90ac88262b9e60cc5426.webp"
-        }
-      ]
-    },
-    {
-      "name": "dmtrKovalenko/fframes",
-      "description": "programmatic video rendering framework that is actually fast",
-      "language": "Rust",
-      "stars": 6789,
-      "starsApprox": false,
-      "weeklyStars": 1748,
-      "tags": [
-        "agentic-ai",
-        "motion-graphics",
-        "remotion",
-        "video"
-      ],
-      "category": "其他",
-      "homepage": "https://fframes.studio/",
-      "readmeIntro": "https://github.com/user-attachments/assets/9fdfd7b6-121b-4b49-bbf4-6f34d240f3a5 fframes is a framework for rendering videos from code. Assuming you are not going to write the thousands lines of code fora video yourself our goal is quick and efficient iteration speed for your AI agent, great and useful real time preview for you, and fastest in industry render",
-      "visuals": [
-        {
-          "url": "https://raw.githubusercontent.com/dmtrKovalenko/fframes/main/landing/brand/fframes-wordmark.svg",
-          "alt": "fframes",
-          "source": "项目 README 配图",
-          "cachedUrl": "./assets/media/d93f2c2f1507c1da700c.webp"
-        },
-        {
-          "url": "https://raw.githubusercontent.com/dmtrKovalenko/fframes/main/examples/_previews/fframes-intro.jpg",
-          "alt": "Watch fframes-intro",
-          "source": "项目 README 配图",
-          "cachedUrl": "./assets/media/281ca677834e401e3dae.webp"
-        },
-        {
-          "url": "https://raw.githubusercontent.com/dmtrKovalenko/fframes/main/examples/_previews/made-of-motion.jpg",
-          "alt": "Watch made-of-motion",
-          "source": "项目 README 配图",
-          "cachedUrl": "./assets/media/4ac1a784734f7a065e69.webp"
-        }
-      ]
-    },
-    {
-      "name": "jackwener/OpenCLI",
-      "description": "Make Any Website your CLI & automate your logged-in Chrome for AI agents (Claude Code, Cursor, MCP). 170+ built-in site adapters + general browser primitives.",
-      "language": "JavaScript",
-      "stars": 33172,
-      "starsApprox": false,
-      "weeklyStars": 1558,
-      "tags": [
-        "agent-browser",
-        "ai-agent",
-        "ai-agents",
-        "ai-tools",
-        "automation",
-        "browser-automation",
-        "browser-use",
-        "chrome-extension",
-        "claude-code",
-        "cli",
-        "cursor",
-        "developer-tools",
+        "codex-cli",
+        "context-mode",
+        "copilot",
+        "cursor-plugin",
+        "kiro",
         "mcp",
-        "opencli",
-        "playwright",
-        "web-automation"
+        "mcp-server",
+        "mcp-tools",
+        "openclaw",
+        "opencode",
+        "pi-agent",
+        "skills",
+        "zed-extension"
       ],
       "category": "AI / Agent",
-      "homepage": "https://opencli.info/",
-      "readmeIntro": "> Convert any website into a CLI & run Browser Use on your logged-in Chrome. > Turn websites and browser sessions into deterministic interfaces for humans and AI agents. > Or run Browser Use against any page — navigate, fill forms, click, extract, automate. OpenCLI is a general-purpose browser automation CLI for AI agents and an agent-browser alternative (Ap",
+      "homepage": "https://contextmode.ai",
+      "readmeIntro": "> The Context Mode plugin is free and local, with its source open on GitHub. Context Mode Gateway is a separate hosted service with its own account and subscription. It takes the same idea from tool output to the whole conversation: Gateway Recall keeps long sessions searchable, and Gateway Memory shares what your agents learn across sessions and tools. [See",
       "visuals": [
         {
-          "url": "https://raw.githubusercontent.com/jackwener/OpenCLI/main/assets/niuproxy-logo-light.png",
-          "alt": "NiuProxy",
+          "url": "https://raw.githubusercontent.com/mksglu/context-mode/main/docs/assets/readme/hero-light.png",
+          "alt": "Context Mode plugin: free and local, zero telemetry, the plugin keeps your data on your machine. Bench of 2026-11-01: 99.4% of out",
           "source": "项目 README 配图",
-          "cachedUrl": "./assets/media/cf50ff78c9a0f25e1f24.webp"
+          "cachedUrl": "./assets/media/3ab71aeb135ba55c8aa2.webp"
+        },
+        {
+          "url": "https://raw.githubusercontent.com/mksglu/context-mode/main/docs/assets/readme/npm-downloads-light.png",
+          "alt": "Area chart of npm downloads per day for context-mode, the last 90 days. A daily job redraws it.",
+          "source": "项目 README 配图",
+          "cachedUrl": "./assets/media/f7cf6aa67c17adc6cafe.webp"
+        },
+        {
+          "url": "https://raw.githubusercontent.com/mksglu/context-mode/main/docs/assets/readme/stargazers-light.png",
+          "alt": "Companies that stargazers of mksglu/context-mode name in their GitHub profile, Microsoft, Tencent, Alibaba, ByteDance, Google and ",
+          "source": "项目 README 配图",
+          "cachedUrl": "./assets/media/e657d3ea8689bcc36471.webp"
         }
       ]
     },
     {
-      "name": "bitcoin/bitcoin",
-      "description": "Bitcoin Core integration/staging tree",
-      "language": "C++",
-      "stars": 92364,
+      "name": "Infisical/infisical",
+      "description": "Infisical is the open-source platform for securing secrets, certificates, access, and AI Agents.",
+      "language": "TypeScript",
+      "stars": 33895,
       "starsApprox": false,
-      "weeklyStars": 1547,
+      "weeklyStars": 2254,
       "tags": [
-        "bitcoin",
-        "c-plus-plus",
-        "cryptocurrency",
-        "cryptography",
-        "p2p"
+        "acme",
+        "agents",
+        "ai-agents",
+        "certificate-management",
+        "devsecops",
+        "environment-variables",
+        "kubernetes",
+        "open-source",
+        "pam",
+        "pki",
+        "postgres",
+        "private-ca",
+        "privileged-access-management",
+        "secret-management",
+        "secret-manager",
+        "secrets",
+        "secrets-management",
+        "security",
+        "security-tools",
+        "vault"
       ],
-      "category": "其他",
-      "homepage": "https://bitcoincore.org/en/download",
-      "readmeIntro": "For an immediately usable, binary version of the Bitcoin Core software, see Bitcoin Core connects to the Bitcoin peer-to-peer network to download and fully validate blocks and transactions. It also includes a wallet and graphical user Further information about Bitcoin Core is available in the [doc folder](/doc). Bitcoin Core is released under the terms of th",
-      "visuals": []
+      "category": "AI / Agent",
+      "homepage": "https://infisical.com",
+      "readmeIntro": "We're on a mission to make security tooling more accessible to everyone, not just security teams, and that means redesigning the entire developer experience from ground up. Centralize your application secrets and configuration across every environment, with versioning, rotation, and leak prevention built in. Find secrets that were committed to your code, and",
+      "visuals": [
+        {
+          "url": "https://raw.githubusercontent.com/img/logoname-black.svg",
+          "alt": "infisical",
+          "source": "项目 README 配图"
+        },
+        {
+          "url": "https://raw.githubusercontent.com/img/infisical_github_repo4.png",
+          "alt": "Infisical secrets management dashboard",
+          "source": "项目 README 配图"
+        }
+      ]
+    },
+    {
+      "name": "koala73/worldmonitor",
+      "description": "Open-source real-time global intelligence dashboard, REST API, and MCP server — live geopolitics, conflicts, shipping chokepoints, markets, and country risk.",
+      "language": "TypeScript",
+      "stars": 93554,
+      "starsApprox": false,
+      "weeklyStars": 1817,
+      "tags": [
+        "agent",
+        "ai",
+        "dashboard",
+        "gemini-cli-extension",
+        "geopolitics",
+        "mcp",
+        "mcp-server",
+        "monitoring",
+        "news",
+        "opensource",
+        "osint",
+        "palantir",
+        "situation"
+      ],
+      "category": "AI / Agent",
+      "homepage": "https://www.worldmonitor.app",
+      "readmeIntro": "The World Monitor name and wordmark identify the official site at [www.worldmonitor.app](https://www.worldmonitor.app), so please don't present a fork as the official site. The terminal dashboard runs the same live data in your shell: world map, news, markets, conflict, military flights, cyber, climate, prediction markets and live TV, with mouse support and ",
+      "visuals": [
+        {
+          "url": "https://raw.githubusercontent.com/koala73/worldmonitor/main/docs/images/worldmonitor-7-mar-2026.jpg",
+          "alt": "World Monitor Dashboard",
+          "source": "项目 README 配图",
+          "cachedUrl": "./assets/media/9106b9a8a7dd15a9a584.webp"
+        },
+        {
+          "url": "https://raw.githubusercontent.com/koala73/worldmonitor/main/docs/images/tui/overview.webp",
+          "alt": "World Monitor terminal dashboard",
+          "source": "项目 README 配图",
+          "cachedUrl": "./assets/media/121c2ffcdabdd76987a1.webp"
+        }
+      ]
     },
     {
       "name": "ArnasDon/wacrm",
       "description": "Self-hostable CRM template for WhatsApp — shared inbox, contacts, sales pipelines, broadcasts, and no-code automations. Fork it, brand it, host it.",
       "language": "TypeScript",
-      "stars": 4404,
+      "stars": 4581,
       "starsApprox": false,
-      "weeklyStars": 1497,
+      "weeklyStars": 1389,
       "tags": [
         "crm",
         "crm-template",
@@ -617,12 +620,31 @@
       ]
     },
     {
+      "name": "bitcoin/bitcoin",
+      "description": "Bitcoin Core integration/staging tree",
+      "language": "C++",
+      "stars": 92395,
+      "starsApprox": false,
+      "weeklyStars": 1291,
+      "tags": [
+        "bitcoin",
+        "c-plus-plus",
+        "cryptocurrency",
+        "cryptography",
+        "p2p"
+      ],
+      "category": "其他",
+      "homepage": "https://bitcoincore.org/en/download",
+      "readmeIntro": "For an immediately usable, binary version of the Bitcoin Core software, see Bitcoin Core connects to the Bitcoin peer-to-peer network to download and fully validate blocks and transactions. It also includes a wallet and graphical user Further information about Bitcoin Core is available in the [doc folder](/doc). Bitcoin Core is released under the terms of th",
+      "visuals": []
+    },
+    {
       "name": "jundot/omlx",
       "description": "LLM inference server with continuous batching & SSD caching for Apple Silicon — managed from the macOS menu bar",
       "language": "Python",
-      "stars": 25489,
+      "stars": 25587,
       "starsApprox": false,
-      "weeklyStars": 1236,
+      "weeklyStars": 1245,
       "tags": [
         "apple-silicon",
         "inference-server",
@@ -654,19 +676,6 @@
           "cachedUrl": "./assets/media/5ca564c56a7acabba5c5.webp"
         }
       ]
-    },
-    {
-      "name": "figma/mcp-server-guide",
-      "description": "A guide on how to use the Figma MCP server",
-      "language": "Python",
-      "stars": 2602,
-      "starsApprox": false,
-      "weeklyStars": 336,
-      "tags": [],
-      "category": "AI / Agent",
-      "homepage": "https://help.figma.com/hc/en-us/articles/32132100833559-Guide-to-the-Dev-Mode-MCP-Server",
-      "readmeIntro": "The Figma MCP server brings Figma directly into your workflow by providing important design information and context to AI agents generating code from Figma design files. > Rate limits apply to Figma MCP server tools that read data from Figma. Some tools, such as those that write to Figma files, are exempt from the rate limits. > Users on the Starter plan or ",
-      "visuals": []
     }
   ]
 }
