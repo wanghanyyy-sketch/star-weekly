@@ -1,5 +1,5 @@
 {
-  "collectedAt": "2026-12-13T01:58:34Z",
+  "collectedAt": "2026-12-14T01:58:44Z",
   "source": "https://github.com/trending?since=weekly",
   "sourceOriginal": "https://github.com/trending?since=weekly",
   "mode": "live",
@@ -9,9 +9,9 @@
       "name": "stablyai/orca",
       "description": "Orca lets you run a fleet of bots with your own subscription (e.g. Claude Code, Grok, Agy, Codex). Available on desktop, mobile and remote runtime.",
       "language": "TypeScript",
-      "stars": 177828,
+      "stars": 179947,
       "starsApprox": false,
-      "weeklyStars": 19818,
+      "weeklyStars": 19830,
       "tags": [
         "agent-ide",
         "ai-agents",
@@ -62,9 +62,9 @@
       "name": "Niko1221/Strata",
       "description": "Big AI models on any consumer hardware: one-click install for Windows / Linux / Mac. Strata inference engine supports all Intel, AMD, Nvidia and Apple hardware.",
       "language": "C++",
-      "stars": 61642,
+      "stars": 62646,
       "starsApprox": false,
-      "weeklyStars": 9798,
+      "weeklyStars": 9653,
       "tags": [],
       "category": "开发工具",
       "homepage": "",
@@ -94,9 +94,9 @@
       "name": "magnitudedev/magnitude",
       "description": "Open source inference engine that spreads models across your GPU, RAM, and SSD so they run on everyday Macs and PCs. Works on Apple Silicon, NVIDIA, AMD, Intel, or just a CPU.",
       "language": "Rust",
-      "stars": 18424,
+      "stars": 19053,
       "starsApprox": false,
-      "weeklyStars": 8325,
+      "weeklyStars": 8800,
       "tags": [],
       "category": "其他",
       "homepage": "https://magnitude.dev",
@@ -117,78 +117,115 @@
       ]
     },
     {
-      "name": "VoltAgent/awesome-design-md",
-      "description": "A collection of DESIGN.md files analysis by popular brand design systems. Drop one into your project and let coding agents generate a matching UI.",
-      "language": "未知",
-      "stars": 139698,
+      "name": "hindsightai/hindsight",
+      "description": "Hindsight: Agent Memory That Learns",
+      "language": "Python",
+      "stars": 72590,
       "starsApprox": false,
-      "weeklyStars": 5515,
+      "weeklyStars": 7709,
       "tags": [
-        "awesome-list",
-        "design-md",
-        "design-system",
-        "design-tokens",
-        "figma",
-        "landing-page",
-        "vibe-coding",
-        "vibe-design",
-        "vibecoding"
+        "agentic-ai",
+        "agents",
+        "ai-memory",
+        "memory"
       ],
       "category": "AI / Agent",
-      "homepage": "https://getdesign.md/design-md-pro",
-      "readmeIntro": "Copy a DESIGN.md into your project, tell your AI agent “build me a page that looks like this,” and generate high-quality UI that stays visually consistent with the design language. Built with real design depth — including analyzed patterns, tokens, and rules — for high-quality UI generation, not surface-level outputs. DESIGN.md is a plain-text design system ",
-      "visuals": []
-    },
-    {
-      "name": "thesysdev/openui",
-      "description": "The Open Standard for Generative UI",
-      "language": "TypeScript",
-      "stars": 23143,
-      "starsApprox": false,
-      "weeklyStars": 5302,
-      "tags": [
-        "ag-ui",
-        "agent",
-        "agents",
-        "ai",
-        "generative-ui",
-        "javascript",
-        "langchain",
-        "llm",
-        "mastra",
-        "react"
-      ],
-      "category": "网页开发",
-      "homepage": "https://www.openui.com",
-      "readmeIntro": "alt=\"Burn The Chat. Join the OpenUI Buildathon.\" alt=\"OpenUI - The Open Standard for Generative UI\" OpenUI is a full-stack, framework-agnostic Generative UI framework built around a compact, streaming-first language. A framework-agnostic core powers first-party runtimes for React, Vue, Svelte, Angular, SwiftUI, and Jetpack Compose, and @openuidev/channels re",
+      "homepage": "https://hindsight.ai/oss",
+      "readmeIntro": "Hindsight™ is an agent memory system built to create smarter agents that learn over time. Most agent memory systems focus on recalling conversation history. Hindsight is focused on making agents that learn, not just remember. It eliminates the shortcomings of alternative techniques such as RAG and knowledge graph and delivers state-of-the-art performance on ",
       "visuals": [
         {
-          "url": "https://raw.githubusercontent.com/thesysdev/openui/main/assets/burn-the-chat-strip.png",
-          "alt": "Burn The Chat. Join the OpenUI Buildathon.",
+          "url": "https://raw.githubusercontent.com/hindsightai/hindsight/main/hindsight-docs/static/img/hindsight-github-banner.png",
+          "alt": "Hindsight Banner",
           "source": "项目 README 配图",
-          "cachedUrl": "./assets/media/c473f998d37b50df4a33.webp"
+          "cachedUrl": "./assets/media/466892d20654de2d0a6f.webp"
         },
         {
-          "url": "https://raw.githubusercontent.com/thesysdev/openui/main/assets/banner.png",
-          "alt": "OpenUI - The Open Standard for Generative UI",
+          "url": "https://raw.githubusercontent.com/hindsightai/hindsight/main/hindsight-docs/static/img/hindsight-benchmarks.png",
+          "alt": "Overview",
           "source": "项目 README 配图",
-          "cachedUrl": "./assets/media/2a9ac4d9afba71e8e943.webp"
+          "cachedUrl": "./assets/media/f0c2c77bf4e56b7fe4d4.webp"
         },
         {
-          "url": "https://raw.githubusercontent.com/thesysdev/openui/main/assets/demo.gif",
-          "alt": "OpenUI Demo",
+          "url": "https://raw.githubusercontent.com/hindsightai/hindsight/main/hindsight-docs/static/img/hindsight-overview.webp",
+          "alt": "Overview",
           "source": "项目 README 配图",
-          "cachedUrl": "./assets/media/1cda11de6d5d4fa3b413.webp"
+          "cachedUrl": "./assets/media/d687605f75e1276954ef.webp"
         }
       ]
     },
     {
-      "name": "langbot-app/LangBot",
-      "description": "AI agents that work in your chats - 让 AI 在对话里干活 / Workflow、Agent、知识库编排、插件系统 / Bots for Discord / Slack / LINE / Telegram / WeChat(企业微信, 企微智能机器人, 公众号) / 飞书 / 钉钉 / QQ / WhatsApp / Matrix e.g. Integrated with ChatGPT(GPT), DeepSeek, Dify, n8n, Langflow, Coze, Claude, Gemini, GLM, Ollama, SiliconFlow, Kimi, openclaw / hermes agent, Multica",
-      "language": "Python",
-      "stars": 23942,
+      "name": "tt-a1i/archify",
+      "description": "Turn any idea, plan, or codebase into an interactive diagram or one-page answer: 10 diagram types, Architecture Diagnosis, Story video and PR walkthroughs. An Agent Skill for Claude Code, Codex, Cursor and more.",
+      "language": "JavaScript",
+      "stars": 109699,
       "starsApprox": false,
-      "weeklyStars": 4248,
+      "weeklyStars": 5253,
+      "tags": [
+        "agent-skills",
+        "ai-agents",
+        "architecture-diagram",
+        "claude-code",
+        "claude-skills",
+        "code-analysis",
+        "codex",
+        "coding-agents",
+        "deepseek-harness",
+        "developer-tools",
+        "diagrams",
+        "diagrams-as-code",
+        "dsh-plugin",
+        "flowchart",
+        "llm",
+        "mermaid",
+        "opencode",
+        "software-architecture",
+        "system-design",
+        "visualization"
+      ],
+      "category": "AI / Agent",
+      "homepage": "https://archify.si",
+      "readmeIntro": "https://github.com/user-attachments/assets/6a0d6637-e3af-43af-a733-4b4b53da0542 Works with Cursor, Claude Code, Codex CLI, and OpenCode. See installation options below for additional integrations. Install Archify for me by reading https://raw.githubusercontent.com/tt-a1i/archify/main/llms.txt Use Archify to diagram a web request: Browser calls the API, the A",
+      "visuals": [
+        {
+          "url": "https://raw.githubusercontent.com/tt-a1i/archify/main/docs/assets/archify-lockup-light.svg",
+          "alt": "Archify",
+          "source": "项目 README 配图",
+          "cachedUrl": "./assets/media/99e9f2fe4e1dba3f229f.webp"
+        },
+        {
+          "url": "https://raw.githubusercontent.com/tt-a1i/archify/main/docs/assets/archify-readme-hero.png",
+          "alt": "Archify — interactive diagrams",
+          "source": "项目 README 配图",
+          "cachedUrl": "./assets/media/539ba175c23980d83748.webp"
+        },
+        {
+          "url": "https://raw.githubusercontent.com/tt-a1i/archify/main/docs/assets/sponsors/Devin_Primary_Logo.svg",
+          "alt": "Devin",
+          "source": "项目 README 配图",
+          "cachedUrl": "./assets/media/d6b918caa58c0f07b33a.webp"
+        }
+      ]
+    },
+    {
+      "name": "RinDig/icm-architect",
+      "description": "Agent skill: design any process, idea, or problem into an ICM workspace (folder structure as agent architecture), or restructure an existing folder into one",
+      "language": "Python",
+      "stars": 12024,
+      "starsApprox": false,
+      "weeklyStars": 5251,
+      "tags": [],
+      "category": "AI / Agent",
+      "homepage": "",
+      "readmeIntro": "An agent skill that designs any process, idea, or problem into an ICM workspace (folder structure as agent architecture), or restructures an existing folder, repo, or vault into one. It follows the open [Agent Skills](https://agentskills.io) format, so it works in any agent that reads SKILL.md (Codex, Gemini CLI, Hermes Agent, Claude Code, Cursor, GitHub Cop",
+      "visuals": []
+    },
+    {
+      "name": "langbot-app/LangBot",
+      "description": "AI agents that work in your chats - 让 AI 在对话里干活 / Workflow、Agent、Knowledge、Plugins / Bots for Discord / Slack / LINE / Telegram / WeChat(企业微信, 企微智能机器人, 公众号) / 飞书 / 钉钉 / QQ / WhatsApp / Matrix e.g. Integrated with ChatGPT(GPT), DeepSeek, Dify, n8n, Langflow, Coze, Claude, Gemini, GLM, Ollama, SiliconFlow, Kimi, openclaw / hermes agent, Multica",
+      "language": "Python",
+      "stars": 24439,
+      "starsApprox": false,
+      "weeklyStars": 4981,
       "tags": [
         "agent",
         "coze",
@@ -236,12 +273,78 @@
       ]
     },
     {
+      "name": "VoltAgent/awesome-design-md",
+      "description": "A collection of DESIGN.md files analysis by popular brand design systems. Drop one into your project and let coding agents generate a matching UI.",
+      "language": "未知",
+      "stars": 140167,
+      "starsApprox": false,
+      "weeklyStars": 4664,
+      "tags": [
+        "awesome-list",
+        "design-md",
+        "design-system",
+        "design-tokens",
+        "figma",
+        "landing-page",
+        "vibe-coding",
+        "vibe-design",
+        "vibecoding"
+      ],
+      "category": "AI / Agent",
+      "homepage": "https://getdesign.md/design-md-pro",
+      "readmeIntro": "Copy a DESIGN.md into your project, tell your AI agent “build me a page that looks like this,” and generate high-quality UI that stays visually consistent with the design language. Built with real design depth — including analyzed patterns, tokens, and rules — for high-quality UI generation, not surface-level outputs. DESIGN.md is a plain-text design system ",
+      "visuals": []
+    },
+    {
+      "name": "thesysdev/openui",
+      "description": "The Open Standard for Generative UI",
+      "language": "TypeScript",
+      "stars": 23422,
+      "starsApprox": false,
+      "weeklyStars": 4643,
+      "tags": [
+        "ag-ui",
+        "agent",
+        "agents",
+        "ai",
+        "generative-ui",
+        "javascript",
+        "langchain",
+        "llm",
+        "mastra",
+        "react"
+      ],
+      "category": "网页开发",
+      "homepage": "https://www.openui.com",
+      "readmeIntro": "alt=\"Burn The Chat. Join the OpenUI Buildathon.\" alt=\"OpenUI - The Open Standard for Generative UI\" OpenUI is a full-stack, framework-agnostic Generative UI framework built around a compact, streaming-first language. A framework-agnostic core powers first-party runtimes for React, Vue, Svelte, Angular, SwiftUI, and Jetpack Compose, and @openuidev/channels re",
+      "visuals": [
+        {
+          "url": "https://raw.githubusercontent.com/thesysdev/openui/main/assets/burn-the-chat-strip.png",
+          "alt": "Burn The Chat. Join the OpenUI Buildathon.",
+          "source": "项目 README 配图",
+          "cachedUrl": "./assets/media/c473f998d37b50df4a33.webp"
+        },
+        {
+          "url": "https://raw.githubusercontent.com/thesysdev/openui/main/assets/banner.png",
+          "alt": "OpenUI - The Open Standard for Generative UI",
+          "source": "项目 README 配图",
+          "cachedUrl": "./assets/media/2a9ac4d9afba71e8e943.webp"
+        },
+        {
+          "url": "https://raw.githubusercontent.com/thesysdev/openui/main/assets/demo.gif",
+          "alt": "OpenUI Demo",
+          "source": "项目 README 配图",
+          "cachedUrl": "./assets/media/1cda11de6d5d4fa3b413.webp"
+        }
+      ]
+    },
+    {
       "name": "BitterSecurity/Decepticon",
       "description": "Autonomous Hacking Agent for Red Team",
       "language": "Python",
-      "stars": 11292,
+      "stars": 11993,
       "starsApprox": false,
-      "weeklyStars": 3784,
+      "weeklyStars": 3924,
       "tags": [
         "agent",
         "ai",
@@ -281,12 +384,65 @@
       ]
     },
     {
+      "name": "mksglu/context-mode",
+      "description": "Free, local plugin that keeps tool output out of your coding agent's context window. Sandbox and SQLite FTS5 search, 99% fewer bytes in context. Works with Claude Code, Codex, Pi, OMP, OpenCode, Gemini CLI, Copilot CLI and 4 more agents. Zero telemetry.",
+      "language": "JavaScript",
+      "stars": 39149,
+      "starsApprox": false,
+      "weeklyStars": 3596,
+      "tags": [
+        "antigravity",
+        "claude",
+        "claude-code",
+        "claude-code-hooks",
+        "claude-code-plugins",
+        "claude-code-skill",
+        "codex",
+        "codex-cli",
+        "context-mode",
+        "copilot",
+        "cursor-plugin",
+        "kiro",
+        "mcp",
+        "mcp-server",
+        "mcp-tools",
+        "openclaw",
+        "opencode",
+        "pi-agent",
+        "skills",
+        "zed-extension"
+      ],
+      "category": "AI / Agent",
+      "homepage": "https://contextmode.ai",
+      "readmeIntro": "> The Context Mode plugin is free and local, with its source open on GitHub. Context Mode Gateway is a separate hosted service with its own account and subscription. It takes the same idea from tool output to the whole conversation: Gateway Recall keeps long sessions searchable, and Gateway Memory shares what your agents learn across sessions and tools. [See",
+      "visuals": [
+        {
+          "url": "https://raw.githubusercontent.com/mksglu/context-mode/main/docs/assets/readme/hero-light.png",
+          "alt": "Context Mode plugin: free and local, zero telemetry, the plugin keeps your data on your machine. Bench of 2026-11-01: 99.4% of out",
+          "source": "项目 README 配图",
+          "cachedUrl": "./assets/media/3ab71aeb135ba55c8aa2.webp"
+        },
+        {
+          "url": "https://raw.githubusercontent.com/mksglu/context-mode/main/docs/assets/readme/npm-downloads-light.png",
+          "alt": "Area chart of npm downloads per day for context-mode, the last 90 days. A daily job redraws it.",
+          "source": "项目 README 配图",
+          "cachedUrl": "./assets/media/f7cf6aa67c17adc6cafe.webp"
+        },
+        {
+          "url": "https://raw.githubusercontent.com/mksglu/context-mode/main/docs/assets/readme/stargazers-light.png",
+          "alt": "Companies that stargazers of mksglu/context-mode name in their GitHub profile, Microsoft, Tencent, Alibaba, ByteDance, Google and ",
+          "source": "项目 README 配图",
+          "cachedUrl": "./assets/media/e657d3ea8689bcc36471.webp"
+        }
+      ]
+    },
+    {
       "name": "jesdga95/basalt",
       "description": "Local inference engine optimized for NVIDIA Blackwell",
       "language": "C++",
-      "stars": 6469,
+      "stars": 6810,
       "starsApprox": false,
-      "weeklyStars": 3362,
+      "weeklyStars": 3397,
       "tags": [],
       "category": "其他",
       "homepage": "https://basaltllm.com",
@@ -299,10 +455,10 @@
           "cachedUrl": "./assets/media/0f9603f903d18a3f5a76.webp"
         },
         {
-          "url": "https://raw.githubusercontent.com/jesdga95/basalt/main/docs/img/frontend.gif",
+          "url": "https://raw.githubusercontent.com/jesdga95/basalt/main/docs/img/frontend.webp",
           "alt": "The Basalt web UI while a reply streams",
           "source": "项目 README 配图",
-          "cachedUrl": "./assets/media/c906b93e13ddb41ce649.webp"
+          "cachedUrl": "./assets/media/c65057e63e8bcea5a6a7.webp"
         },
         {
           "url": "https://raw.githubusercontent.com/jesdga95/basalt/main/assets/donate/github.svg",
@@ -316,9 +472,9 @@
       "name": "PurpleDoubleD/locally-uncensored",
       "description": "The all-in-one local AI studio for your desktop: chat, image and video generation and a coding agent in one free, open source app. Windows and Linux. No Docker, no terminal, no cloud required.",
       "language": "TypeScript",
-      "stars": 8208,
+      "stars": 8609,
       "starsApprox": false,
-      "weeklyStars": 3177,
+      "weeklyStars": 3362,
       "tags": [
         "agent",
         "ai-chat",
@@ -369,9 +525,9 @@
       "name": "unslothai/unsloth",
       "description": "Local UI to run and train LLMs and diffusion models. Supports GGUF, MLX, Qwen4, DeepSeek-V4.1, MiniMax-H3, Gemma 4, FLUX and more.",
       "language": "Python",
-      "stars": 83678,
+      "stars": 83861,
       "starsApprox": false,
-      "weeklyStars": 2659,
+      "weeklyStars": 2418,
       "tags": [
         "agent",
         "ai",
@@ -422,9 +578,9 @@
       "name": "andrewyng/openworker",
       "description": "",
       "language": "Python",
-      "stars": 23342,
+      "stars": 23475,
       "starsApprox": false,
-      "weeklyStars": 2656,
+      "weeklyStars": 2385,
       "tags": [],
       "category": "其他",
       "homepage": "http://openworker.com",
@@ -445,55 +601,42 @@
       ]
     },
     {
-      "name": "mksglu/context-mode",
-      "description": "Free, local plugin that keeps tool output out of your coding agent's context window. Sandbox and SQLite FTS5 search, 99% fewer bytes in context. Works with Claude Code, Codex, Pi, OMP, OpenCode, Gemini CLI, Copilot CLI and 4 more agents. Zero telemetry.",
-      "language": "JavaScript",
-      "stars": 37942,
+      "name": "koala73/worldmonitor",
+      "description": "Open-source real-time global intelligence dashboard, REST API, and MCP server — live geopolitics, conflicts, shipping chokepoints, markets, and country risk.",
+      "language": "TypeScript",
+      "stars": 94218,
       "starsApprox": false,
-      "weeklyStars": 2655,
+      "weeklyStars": 2340,
       "tags": [
-        "antigravity",
-        "claude",
-        "claude-code",
-        "claude-code-hooks",
-        "claude-code-plugins",
-        "claude-code-skill",
-        "codex",
-        "codex-cli",
-        "context-mode",
-        "copilot",
-        "cursor-plugin",
-        "kiro",
+        "agent",
+        "ai",
+        "dashboard",
+        "gemini-cli-extension",
+        "geopolitics",
         "mcp",
         "mcp-server",
-        "mcp-tools",
-        "openclaw",
-        "opencode",
-        "pi-agent",
-        "skills",
-        "zed-extension"
+        "monitoring",
+        "news",
+        "opensource",
+        "osint",
+        "palantir",
+        "situation"
       ],
       "category": "AI / Agent",
-      "homepage": "https://contextmode.ai",
-      "readmeIntro": "> The Context Mode plugin is free and local, with its source open on GitHub. Context Mode Gateway is a separate hosted service with its own account and subscription. It takes the same idea from tool output to the whole conversation: Gateway Recall keeps long sessions searchable, and Gateway Memory shares what your agents learn across sessions and tools. [See",
+      "homepage": "https://www.worldmonitor.app",
+      "readmeIntro": "The World Monitor name and wordmark identify the official site at [www.worldmonitor.app](https://www.worldmonitor.app), so please don't present a fork as the official site. The terminal dashboard runs the same live data in your shell: world map, news, markets, conflict, military flights, cyber, climate, prediction markets and live TV, with mouse support and ",
       "visuals": [
         {
-          "url": "https://raw.githubusercontent.com/mksglu/context-mode/main/docs/assets/readme/hero-light.png",
-          "alt": "Context Mode plugin: free and local, zero telemetry, the plugin keeps your data on your machine. Bench of 2026-11-01: 99.4% of out",
+          "url": "https://raw.githubusercontent.com/koala73/worldmonitor/main/docs/images/worldmonitor-7-mar-2026.jpg",
+          "alt": "World Monitor Dashboard",
           "source": "项目 README 配图",
-          "cachedUrl": "./assets/media/3ab71aeb135ba55c8aa2.webp"
+          "cachedUrl": "./assets/media/9106b9a8a7dd15a9a584.webp"
         },
         {
-          "url": "https://raw.githubusercontent.com/mksglu/context-mode/main/docs/assets/readme/npm-downloads-light.png",
-          "alt": "Area chart of npm downloads per day for context-mode, the last 90 days. A daily job redraws it.",
+          "url": "https://raw.githubusercontent.com/koala73/worldmonitor/main/docs/images/tui/overview.webp",
+          "alt": "World Monitor terminal dashboard",
           "source": "项目 README 配图",
-          "cachedUrl": "./assets/media/f7cf6aa67c17adc6cafe.webp"
-        },
-        {
-          "url": "https://raw.githubusercontent.com/mksglu/context-mode/main/docs/assets/readme/stargazers-light.png",
-          "alt": "Companies that stargazers of mksglu/context-mode name in their GitHub profile, Microsoft, Tencent, Alibaba, ByteDance, Google and ",
-          "source": "项目 README 配图",
-          "cachedUrl": "./assets/media/e657d3ea8689bcc36471.webp"
+          "cachedUrl": "./assets/media/121c2ffcdabdd76987a1.webp"
         }
       ]
     },
@@ -501,9 +644,9 @@
       "name": "Infisical/infisical",
       "description": "Infisical is the open-source platform for securing secrets, certificates, access, and AI Agents.",
       "language": "TypeScript",
-      "stars": 33895,
+      "stars": 34022,
       "starsApprox": false,
-      "weeklyStars": 2254,
+      "weeklyStars": 1735,
       "tags": [
         "acme",
         "agents",
@@ -543,108 +686,49 @@
       ]
     },
     {
-      "name": "koala73/worldmonitor",
-      "description": "Open-source real-time global intelligence dashboard, REST API, and MCP server — live geopolitics, conflicts, shipping chokepoints, markets, and country risk.",
-      "language": "TypeScript",
-      "stars": 93554,
+      "name": "jackwener/OpenCLI",
+      "description": "Make Any Website your CLI & automate your logged-in Chrome for AI agents (Claude Code, Cursor, MCP). 170+ built-in site adapters + general browser primitives.",
+      "language": "JavaScript",
+      "stars": 33338,
       "starsApprox": false,
-      "weeklyStars": 1817,
+      "weeklyStars": 1483,
       "tags": [
-        "agent",
-        "ai",
-        "dashboard",
-        "gemini-cli-extension",
-        "geopolitics",
+        "agent-browser",
+        "ai-agent",
+        "ai-agents",
+        "ai-tools",
+        "automation",
+        "browser-automation",
+        "browser-use",
+        "chrome-extension",
+        "claude-code",
+        "cli",
+        "cursor",
+        "developer-tools",
         "mcp",
-        "mcp-server",
-        "monitoring",
-        "news",
-        "opensource",
-        "osint",
-        "palantir",
-        "situation"
+        "opencli",
+        "playwright",
+        "web-automation"
       ],
       "category": "AI / Agent",
-      "homepage": "https://www.worldmonitor.app",
-      "readmeIntro": "The World Monitor name and wordmark identify the official site at [www.worldmonitor.app](https://www.worldmonitor.app), so please don't present a fork as the official site. The terminal dashboard runs the same live data in your shell: world map, news, markets, conflict, military flights, cyber, climate, prediction markets and live TV, with mouse support and ",
+      "homepage": "https://opencli.info/",
+      "readmeIntro": "> Convert any website into a CLI & run Browser Use on your logged-in Chrome. > Turn websites and browser sessions into deterministic interfaces for humans and AI agents. > Or run Browser Use against any page — navigate, fill forms, click, extract, automate. OpenCLI is a general-purpose browser automation CLI for AI agents and an agent-browser alternative (Ap",
       "visuals": [
         {
-          "url": "https://raw.githubusercontent.com/koala73/worldmonitor/main/docs/images/worldmonitor-7-mar-2026.jpg",
-          "alt": "World Monitor Dashboard",
+          "url": "https://raw.githubusercontent.com/jackwener/OpenCLI/main/assets/niuproxy-logo-light.png",
+          "alt": "NiuProxy",
           "source": "项目 README 配图",
-          "cachedUrl": "./assets/media/9106b9a8a7dd15a9a584.webp"
-        },
-        {
-          "url": "https://raw.githubusercontent.com/koala73/worldmonitor/main/docs/images/tui/overview.webp",
-          "alt": "World Monitor terminal dashboard",
-          "source": "项目 README 配图",
-          "cachedUrl": "./assets/media/121c2ffcdabdd76987a1.webp"
+          "cachedUrl": "./assets/media/cf50ff78c9a0f25e1f24.webp"
         }
       ]
-    },
-    {
-      "name": "ArnasDon/wacrm",
-      "description": "Self-hostable CRM template for WhatsApp — shared inbox, contacts, sales pipelines, broadcasts, and no-code automations. Fork it, brand it, host it.",
-      "language": "TypeScript",
-      "stars": 4581,
-      "starsApprox": false,
-      "weeklyStars": 1389,
-      "tags": [
-        "crm",
-        "crm-template",
-        "mcp-server",
-        "nextjs",
-        "no-code",
-        "open-source-crm",
-        "sales-pipeline",
-        "self-hosted",
-        "shared-inbox",
-        "supabase",
-        "team-inbox",
-        "typescript",
-        "whatsapp",
-        "whatsapp-business-api",
-        "whatsapp-cloud-api",
-        "whatsapp-crm"
-      ],
-      "category": "开发工具",
-      "homepage": "https://wacrm.tech",
-      "readmeIntro": "> Free, MIT-licensed, self-hosted CRM for WhatsApp® — shared inbox, > contacts, sales pipelines, broadcasts, and no-code automations on the > official WhatsApp Business API. Fork it, brand it, host it. This repo is the product — clone or fork it to run your own CRM. The website, self-host docs and comparison guides are at > Not to be confused with the WACRM ",
-      "visuals": [
-        {
-          "url": "https://raw.githubusercontent.com/ArnasDon/wacrm/main/.github/assets/hostinger-deploy.png",
-          "alt": "Ship your Node.js app in one click — Deploy to Hostinger",
-          "source": "项目 README 配图",
-          "cachedUrl": "./assets/media/fdf128c8e17066a7d98e.webp"
-        }
-      ]
-    },
-    {
-      "name": "bitcoin/bitcoin",
-      "description": "Bitcoin Core integration/staging tree",
-      "language": "C++",
-      "stars": 92395,
-      "starsApprox": false,
-      "weeklyStars": 1291,
-      "tags": [
-        "bitcoin",
-        "c-plus-plus",
-        "cryptocurrency",
-        "cryptography",
-        "p2p"
-      ],
-      "category": "其他",
-      "homepage": "https://bitcoincore.org/en/download",
-      "readmeIntro": "For an immediately usable, binary version of the Bitcoin Core software, see Bitcoin Core connects to the Bitcoin peer-to-peer network to download and fully validate blocks and transactions. It also includes a wallet and graphical user Further information about Bitcoin Core is available in the [doc folder](/doc). Bitcoin Core is released under the terms of th",
-      "visuals": []
     },
     {
       "name": "jundot/omlx",
       "description": "LLM inference server with continuous batching & SSD caching for Apple Silicon — managed from the macOS menu bar",
       "language": "Python",
-      "stars": 25587,
+      "stars": 25675,
       "starsApprox": false,
-      "weeklyStars": 1245,
+      "weeklyStars": 1041,
       "tags": [
         "apple-silicon",
         "inference-server",

@@ -1780,5 +1780,106 @@
         "weeklyStars": 1245
       }
     ]
+  },
+  {
+    "date": "2026-12-14",
+    "collectedAt": "2026-12-14T01:58:44Z",
+    "repos": [
+      {
+        "name": "stablyai/orca",
+        "stars": 179947,
+        "weeklyStars": 19830
+      },
+      {
+        "name": "Niko1221/Strata",
+        "stars": 62646,
+        "weeklyStars": 9653
+      },
+      {
+        "name": "magnitudedev/magnitude",
+        "stars": 19053,
+        "weeklyStars": 8800
+      },
+      {
+        "name": "hindsightai/hindsight",
+        "stars": 72590,
+        "weeklyStars": 7709
+      },
+      {
+        "name": "tt-a1i/archify",
+        "stars": 109699,
+        "weeklyStars": 5253
+      },
+      {
+        "name": "RinDig/icm-architect",
+        "stars": 12024,
+        "weeklyStars": 5251
+      },
+      {
+        "name": "langbot-app/LangBot",
+        "stars": 24439,
+        "weeklyStars": 4981
+      },
+      {
+        "name": "VoltAgent/awesome-design-md",
+        "stars": 140167,
+        "weeklyStars": 4664
+      },
+      {
+        "name": "thesysdev/openui",
+        "stars": 23422,
+        "weeklyStars": 4643
+      },
+      {
+        "name": "BitterSecurity/Decepticon",
+        "stars": 11993,
+        "weeklyStars": 3924
+      },
+      {
+        "name": "mksglu/context-mode",
+        "stars": 39149,
+        "weeklyStars": 3596
+      },
+      {
+        "name": "jesdga95/basalt",
+        "stars": 6810,
+        "weeklyStars": 3397
+      },
+      {
+        "name": "PurpleDoubleD/locally-uncensored",
+        "stars": 8609,
+        "weeklyStars": 3362
+      },
+      {
+        "name": "unslothai/unsloth",
+        "stars": 83861,
+        "weeklyStars": 2418
+      },
+      {
+        "name": "andrewyng/openworker",
+        "stars": 23475,
+        "weeklyStars": 2385
+      },
+      {
+        "name": "koala73/worldmonitor",
+        "stars": 94218,
+        "weeklyStars": 2340
+      },
+      {
+        "name": "Infisical/infisical",
+        "stars": 34022,
+        "weeklyStars": 1735
+      },
+      {
+        "name": "jackwener/OpenCLI",
+        "stars": 33338,
+        "weeklyStars": 1483
+      },
+      {
+        "name": "jundot/omlx",
+        "stars": 25675,
+        "weeklyStars": 1041
+      }
+    ]
   }
 ]
