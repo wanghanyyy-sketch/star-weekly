@@ -1,5 +1,5 @@
 {
-  "collectedAt": "2026-12-14T01:58:44Z",
+  "collectedAt": "2026-12-15T01:57:52Z",
   "source": "https://github.com/trending?since=weekly",
   "sourceOriginal": "https://github.com/trending?since=weekly",
   "mode": "live",
@@ -9,9 +9,9 @@
       "name": "stablyai/orca",
       "description": "Orca lets you run a fleet of bots with your own subscription (e.g. Claude Code, Grok, Agy, Codex). Available on desktop, mobile and remote runtime.",
       "language": "TypeScript",
-      "stars": 179947,
+      "stars": 183125,
       "starsApprox": false,
-      "weeklyStars": 19830,
+      "weeklyStars": 20076,
       "tags": [
         "agent-ide",
         "ai-agents",
@@ -59,44 +59,12 @@
       ]
     },
     {
-      "name": "Niko1221/Strata",
-      "description": "Big AI models on any consumer hardware: one-click install for Windows / Linux / Mac. Strata inference engine supports all Intel, AMD, Nvidia and Apple hardware.",
-      "language": "C++",
-      "stars": 62646,
-      "starsApprox": false,
-      "weeklyStars": 9653,
-      "tags": [],
-      "category": "开发工具",
-      "homepage": "",
-      "readmeIntro": "We recommend ISTA-DASLab first, then Unsloth and other providers, where a compatible model fits. Every pack starts on a 6 GiB graphics card or a Mac with 16 GiB, and runs faster with more memory. The number in the name is the RAM the pack is made for. SQ-20 is made for a 24 GiB graphics card, SQ-15 for 16 GiB and SQ-10 for 12 GiB. A 4 GiB card is enough to s",
-      "visuals": [
-        {
-          "url": "https://raw.githubusercontent.com/Niko1221/Strata/main/app/host/public/brand/strata-lockup-light.svg",
-          "alt": "Strata",
-          "source": "项目 README 配图",
-          "cachedUrl": "./assets/media/959347c9270b8e9d9353.webp"
-        },
-        {
-          "url": "https://raw.githubusercontent.com/Niko1221/Strata/main/docs/media/models/qwen.svg",
-          "alt": "项目 README 官方配图",
-          "source": "项目 README 配图",
-          "cachedUrl": "./assets/media/9faed3e6f12cc6ff30c6.webp"
-        },
-        {
-          "url": "https://raw.githubusercontent.com/Niko1221/Strata/main/docs/media/models/hunyuan.svg",
-          "alt": "项目 README 官方配图",
-          "source": "项目 README 配图",
-          "cachedUrl": "./assets/media/5b36839133aaa2806f12.webp"
-        }
-      ]
-    },
-    {
       "name": "magnitudedev/magnitude",
       "description": "Open source inference engine that spreads models across your GPU, RAM, and SSD so they run on everyday Macs and PCs. Works on Apple Silicon, NVIDIA, AMD, Intel, or just a CPU.",
       "language": "Rust",
-      "stars": 19053,
+      "stars": 19680,
       "starsApprox": false,
-      "weeklyStars": 8800,
+      "weeklyStars": 8440,
       "tags": [],
       "category": "其他",
       "homepage": "https://magnitude.dev",
@@ -120,9 +88,9 @@
       "name": "hindsightai/hindsight",
       "description": "Hindsight: Agent Memory That Learns",
       "language": "Python",
-      "stars": 72590,
+      "stars": 73287,
       "starsApprox": false,
-      "weeklyStars": 7709,
+      "weeklyStars": 8313,
       "tags": [
         "agentic-ai",
         "agents",
@@ -154,12 +122,44 @@
       ]
     },
     {
+      "name": "Niko1221/Strata",
+      "description": "Big AI models on any consumer hardware: one-click install for Windows / Linux / Mac. Strata inference engine supports all Intel, AMD, Nvidia and Apple hardware.",
+      "language": "C++",
+      "stars": 63562,
+      "starsApprox": false,
+      "weeklyStars": 7858,
+      "tags": [],
+      "category": "开发工具",
+      "homepage": "",
+      "readmeIntro": "We recommend ISTA-DASLab first, then Unsloth and other providers, where a compatible model fits. Every pack starts on a 6 GiB graphics card or a Mac with 16 GiB, and runs faster with more memory. The number in the name is the RAM the pack is made for. SQ-20 is made for a 24 GiB graphics card, SQ-15 for 16 GiB and SQ-10 for 12 GiB. A 4 GiB card is enough to s",
+      "visuals": [
+        {
+          "url": "https://raw.githubusercontent.com/Niko1221/Strata/main/app/host/public/brand/strata-lockup-light.svg",
+          "alt": "Strata",
+          "source": "项目 README 配图",
+          "cachedUrl": "./assets/media/959347c9270b8e9d9353.webp"
+        },
+        {
+          "url": "https://raw.githubusercontent.com/Niko1221/Strata/main/docs/media/models/qwen.svg",
+          "alt": "项目 README 官方配图",
+          "source": "项目 README 配图",
+          "cachedUrl": "./assets/media/9faed3e6f12cc6ff30c6.webp"
+        },
+        {
+          "url": "https://raw.githubusercontent.com/Niko1221/Strata/main/docs/media/models/hunyuan.svg",
+          "alt": "项目 README 官方配图",
+          "source": "项目 README 配图",
+          "cachedUrl": "./assets/media/5b36839133aaa2806f12.webp"
+        }
+      ]
+    },
+    {
       "name": "tt-a1i/archify",
       "description": "Turn any idea, plan, or codebase into an interactive diagram or one-page answer: 10 diagram types, Architecture Diagnosis, Story video and PR walkthroughs. An Agent Skill for Claude Code, Codex, Cursor and more.",
       "language": "JavaScript",
-      "stars": 109699,
+      "stars": 110373,
       "starsApprox": false,
-      "weeklyStars": 5253,
+      "weeklyStars": 5274,
       "tags": [
         "agent-skills",
         "ai-agents",
@@ -207,25 +207,12 @@
       ]
     },
     {
-      "name": "RinDig/icm-architect",
-      "description": "Agent skill: design any process, idea, or problem into an ICM workspace (folder structure as agent architecture), or restructure an existing folder into one",
-      "language": "Python",
-      "stars": 12024,
-      "starsApprox": false,
-      "weeklyStars": 5251,
-      "tags": [],
-      "category": "AI / Agent",
-      "homepage": "",
-      "readmeIntro": "An agent skill that designs any process, idea, or problem into an ICM workspace (folder structure as agent architecture), or restructures an existing folder, repo, or vault into one. It follows the open [Agent Skills](https://agentskills.io) format, so it works in any agent that reads SKILL.md (Codex, Gemini CLI, Hermes Agent, Claude Code, Cursor, GitHub Cop",
-      "visuals": []
-    },
-    {
       "name": "langbot-app/LangBot",
       "description": "AI agents that work in your chats - 让 AI 在对话里干活 / Workflow、Agent、Knowledge、Plugins / Bots for Discord / Slack / LINE / Telegram / WeChat(企业微信, 企微智能机器人, 公众号) / 飞书 / 钉钉 / QQ / WhatsApp / Matrix e.g. Integrated with ChatGPT(GPT), DeepSeek, Dify, n8n, Langflow, Coze, Claude, Gemini, GLM, Ollama, SiliconFlow, Kimi, openclaw / hermes agent, Multica",
       "language": "Python",
-      "stars": 24439,
+      "stars": 24779,
       "starsApprox": false,
-      "weeklyStars": 4981,
+      "weeklyStars": 5089,
       "tags": [
         "agent",
         "coze",
@@ -250,7 +237,7 @@
       ],
       "category": "AI / Agent",
       "homepage": "https://space.langbot.app/cloud",
-      "readmeIntro": "English / [简体中文](READMECN.md) / [繁體中文](READMETW.md) / [日本語](READMEJP.md) / [Español](READMEES.md) / [Français](READMEFR.md) / [한국어](READMEKO.md) / [Русский](READMERU.md) / [Tiếng Việt](READMEVI.md) / [Türkçe](READMETR.md) Getting started takes three steps: pick a chat app, choose an AI, and send a test message. No code to write and no server to rent. The fre",
+      "readmeIntro": "English / [简体中文](READMECN.md) / [繁體中文](READMETW.md) / [日本語](READMEJP.md) / [Español](READMEES.md) / [Français](READMEFR.md) / [한국어](READMEKO.md) / [Русский](READMERU.md) / [Tiếng Việt](READMEVI.md) / [Türkçe](READMETR.md) / [Português](READMEPT.md) Getting started takes three steps: pick a chat app, choose an AI, and send a test message. No code to write and",
       "visuals": [
         {
           "url": "https://raw.githubusercontent.com/langbot-app/LangBot/master/res/logo-blue.png",
@@ -265,121 +252,10 @@
           "cachedUrl": "./assets/media/ef846b0b47a9a8fa6890.webp"
         },
         {
-          "url": "https://raw.githubusercontent.com/langbot-app/LangBot/master/res/langbot-cloud.svg",
-          "alt": "Deploy on LangBot Cloud",
+          "url": "https://raw.githubusercontent.com/langbot-app/LangBot/master/res/langbot-desktop.png",
+          "alt": "LangBot Desktop launcher next to the LangBot quick start window",
           "source": "项目 README 配图",
-          "cachedUrl": "./assets/media/74e5b288d1ed47a6adf4.webp"
-        }
-      ]
-    },
-    {
-      "name": "VoltAgent/awesome-design-md",
-      "description": "A collection of DESIGN.md files analysis by popular brand design systems. Drop one into your project and let coding agents generate a matching UI.",
-      "language": "未知",
-      "stars": 140167,
-      "starsApprox": false,
-      "weeklyStars": 4664,
-      "tags": [
-        "awesome-list",
-        "design-md",
-        "design-system",
-        "design-tokens",
-        "figma",
-        "landing-page",
-        "vibe-coding",
-        "vibe-design",
-        "vibecoding"
-      ],
-      "category": "AI / Agent",
-      "homepage": "https://getdesign.md/design-md-pro",
-      "readmeIntro": "Copy a DESIGN.md into your project, tell your AI agent “build me a page that looks like this,” and generate high-quality UI that stays visually consistent with the design language. Built with real design depth — including analyzed patterns, tokens, and rules — for high-quality UI generation, not surface-level outputs. DESIGN.md is a plain-text design system ",
-      "visuals": []
-    },
-    {
-      "name": "thesysdev/openui",
-      "description": "The Open Standard for Generative UI",
-      "language": "TypeScript",
-      "stars": 23422,
-      "starsApprox": false,
-      "weeklyStars": 4643,
-      "tags": [
-        "ag-ui",
-        "agent",
-        "agents",
-        "ai",
-        "generative-ui",
-        "javascript",
-        "langchain",
-        "llm",
-        "mastra",
-        "react"
-      ],
-      "category": "网页开发",
-      "homepage": "https://www.openui.com",
-      "readmeIntro": "alt=\"Burn The Chat. Join the OpenUI Buildathon.\" alt=\"OpenUI - The Open Standard for Generative UI\" OpenUI is a full-stack, framework-agnostic Generative UI framework built around a compact, streaming-first language. A framework-agnostic core powers first-party runtimes for React, Vue, Svelte, Angular, SwiftUI, and Jetpack Compose, and @openuidev/channels re",
-      "visuals": [
-        {
-          "url": "https://raw.githubusercontent.com/thesysdev/openui/main/assets/burn-the-chat-strip.png",
-          "alt": "Burn The Chat. Join the OpenUI Buildathon.",
-          "source": "项目 README 配图",
-          "cachedUrl": "./assets/media/c473f998d37b50df4a33.webp"
-        },
-        {
-          "url": "https://raw.githubusercontent.com/thesysdev/openui/main/assets/banner.png",
-          "alt": "OpenUI - The Open Standard for Generative UI",
-          "source": "项目 README 配图",
-          "cachedUrl": "./assets/media/2a9ac4d9afba71e8e943.webp"
-        },
-        {
-          "url": "https://raw.githubusercontent.com/thesysdev/openui/main/assets/demo.gif",
-          "alt": "OpenUI Demo",
-          "source": "项目 README 配图",
-          "cachedUrl": "./assets/media/1cda11de6d5d4fa3b413.webp"
-        }
-      ]
-    },
-    {
-      "name": "BitterSecurity/Decepticon",
-      "description": "Autonomous Hacking Agent for Red Team",
-      "language": "Python",
-      "stars": 11993,
-      "starsApprox": false,
-      "weeklyStars": 3924,
-      "tags": [
-        "agent",
-        "ai",
-        "ai-penetration-testing",
-        "autonomous-exploit-testing",
-        "cybersecurity",
-        "generative-ai",
-        "hacking",
-        "langchain",
-        "langgraph",
-        "llm",
-        "pentest",
-        "pentesting"
-      ],
-      "category": "AI / Agent",
-      "homepage": "https://decepticon.red",
-      "readmeIntro": "> Project status: We’re porting all of Decepticon to Rust. We’re also building a desktop app for Windows, Linux, and macOS. The desktop app is taking longer than I thought. In the meantime, I figured I’d release the web app we used to charge for as a free, self-hosted Docker image. The web workspace brings the terminal, browser, Ghidra, and BloodHound togeth",
-      "visuals": [
-        {
-          "url": "https://raw.githubusercontent.com/BitterSecurity/Decepticon/main/assets/logo_banner.png",
-          "alt": "Decepticon Logo",
-          "source": "项目 README 配图",
-          "cachedUrl": "./assets/media/405a546e1d83a762ce46.webp"
-        },
-        {
-          "url": "https://raw.githubusercontent.com/BitterSecurity/Decepticon/main/assets/benchmark/decepticon_donut.png",
-          "alt": "Decepticon — XBOW pass rate 102/104 (98.08%)",
-          "source": "项目 README 配图",
-          "cachedUrl": "./assets/media/05b8045c8236924f191d.webp"
-        },
-        {
-          "url": "https://raw.githubusercontent.com/BitterSecurity/Decepticon/main/assets/decepticon_infra.svg",
-          "alt": "Decepticon Infrastructure",
-          "source": "项目 README 配图",
-          "cachedUrl": "./assets/media/2e2d2764a5d5bb863f16.webp"
+          "cachedUrl": "./assets/media/37a1d8311b5e97bc6471.webp"
         }
       ]
     },
@@ -387,9 +263,9 @@
       "name": "mksglu/context-mode",
       "description": "Free, local plugin that keeps tool output out of your coding agent's context window. Sandbox and SQLite FTS5 search, 99% fewer bytes in context. Works with Claude Code, Codex, Pi, OMP, OpenCode, Gemini CLI, Copilot CLI and 4 more agents. Zero telemetry.",
       "language": "JavaScript",
-      "stars": 39149,
+      "stars": 40363,
       "starsApprox": false,
-      "weeklyStars": 3596,
+      "weeklyStars": 4998,
       "tags": [
         "antigravity",
         "claude",
@@ -437,44 +313,70 @@
       ]
     },
     {
-      "name": "jesdga95/basalt",
-      "description": "Local inference engine optimized for NVIDIA Blackwell",
-      "language": "C++",
-      "stars": 6810,
+      "name": "BitterSecurity/Decepticon",
+      "description": "Autonomous Hacking Agent for Red Team",
+      "language": "Python",
+      "stars": 14014,
       "starsApprox": false,
-      "weeklyStars": 3397,
-      "tags": [],
-      "category": "其他",
-      "homepage": "https://basaltllm.com",
-      "readmeIntro": "Basalt is a local inference engine for large language models: Qwen3.8-Flash-Next, DeepSeek-V4.1-Flash, Qwen3.8-27B, Qwen4-35B-A3B, Qwen3.6-35B-A3B, Hy4-flash, Inkling 2 Mini, ERNIE-5.5-Flash, Gemma 4 and GLM-5.3-Flash. It runs on an NVIDIA Blackwell GPU (sm120) on Linux and Windows x64, and on the integrated Blackwell of the DGX Spark and the RTX Spark (Arm6",
+      "weeklyStars": 4770,
+      "tags": [
+        "agent",
+        "ai",
+        "ai-penetration-testing",
+        "autonomous-exploit-testing",
+        "cybersecurity",
+        "generative-ai",
+        "hacking",
+        "langchain",
+        "langgraph",
+        "llm",
+        "pentest",
+        "pentesting"
+      ],
+      "category": "AI / Agent",
+      "homepage": "https://decepticon.red",
+      "readmeIntro": "> Project status: We’re porting all of Decepticon to Rust. We’re also building a desktop app for Windows, Linux, and macOS. The desktop app is taking longer than I thought. In the meantime, I figured I’d release the web app we used to charge for as a free, self-hosted Docker image. The web workspace brings the terminal, browser, Ghidra, and BloodHound togeth",
       "visuals": [
         {
-          "url": "https://raw.githubusercontent.com/jesdga95/basalt/main/assets/basalt-lockup-light.png",
-          "alt": "Basalt",
+          "url": "https://raw.githubusercontent.com/BitterSecurity/Decepticon/main/assets/logo_banner.png",
+          "alt": "Decepticon Logo",
           "source": "项目 README 配图",
-          "cachedUrl": "./assets/media/0f9603f903d18a3f5a76.webp"
+          "cachedUrl": "./assets/media/405a546e1d83a762ce46.webp"
         },
         {
-          "url": "https://raw.githubusercontent.com/jesdga95/basalt/main/docs/img/frontend.webp",
-          "alt": "The Basalt web UI while a reply streams",
+          "url": "https://raw.githubusercontent.com/BitterSecurity/Decepticon/main/assets/benchmark/decepticon_donut.png",
+          "alt": "Decepticon — XBOW pass rate 102/104 (98.08%)",
           "source": "项目 README 配图",
-          "cachedUrl": "./assets/media/c65057e63e8bcea5a6a7.webp"
+          "cachedUrl": "./assets/media/05b8045c8236924f191d.webp"
         },
         {
-          "url": "https://raw.githubusercontent.com/jesdga95/basalt/main/assets/donate/github.svg",
-          "alt": "Sponsor on GitHub",
+          "url": "https://raw.githubusercontent.com/BitterSecurity/Decepticon/main/assets/decepticon_infra.svg",
+          "alt": "Decepticon Infrastructure",
           "source": "项目 README 配图",
-          "cachedUrl": "./assets/media/70a05db84ba56e819be8.webp"
+          "cachedUrl": "./assets/media/2e2d2764a5d5bb863f16.webp"
         }
       ]
+    },
+    {
+      "name": "RinDig/icm-architect",
+      "description": "Agent skill: design any process, idea, or problem into an ICM workspace (folder structure as agent architecture), or restructure an existing folder into one",
+      "language": "Python",
+      "stars": 12420,
+      "starsApprox": false,
+      "weeklyStars": 4326,
+      "tags": [],
+      "category": "AI / Agent",
+      "homepage": "",
+      "readmeIntro": "An agent skill that designs any process, idea, or problem into an ICM workspace (folder structure as agent architecture), or restructures an existing folder, repo, or vault into one. It follows the open [Agent Skills](https://agentskills.io) format, so it works in any agent that reads SKILL.md (Codex, Gemini CLI, Hermes Agent, Claude Code, Cursor, GitHub Cop",
+      "visuals": []
     },
     {
       "name": "PurpleDoubleD/locally-uncensored",
       "description": "The all-in-one local AI studio for your desktop: chat, image and video generation and a coding agent in one free, open source app. Windows and Linux. No Docker, no terminal, no cloud required.",
       "language": "TypeScript",
-      "stars": 8609,
+      "stars": 9079,
       "starsApprox": false,
-      "weeklyStars": 3362,
+      "weeklyStars": 3737,
       "tags": [
         "agent",
         "ai-chat",
@@ -522,12 +424,177 @@
       ]
     },
     {
+      "name": "thesysdev/openui",
+      "description": "The Open Standard for Generative UI",
+      "language": "TypeScript",
+      "stars": 23727,
+      "starsApprox": false,
+      "weeklyStars": 3628,
+      "tags": [
+        "ag-ui",
+        "agent",
+        "agents",
+        "ai",
+        "generative-ui",
+        "javascript",
+        "langchain",
+        "llm",
+        "mastra",
+        "react"
+      ],
+      "category": "网页开发",
+      "homepage": "https://www.openui.com",
+      "readmeIntro": "alt=\"Burn The Chat. Join the OpenUI Buildathon.\" alt=\"OpenUI - The Open Standard for Generative UI\" OpenUI is a full-stack, framework-agnostic Generative UI framework built around a compact, streaming-first language. A framework-agnostic core powers first-party runtimes for React, Vue, Svelte, Angular, SwiftUI, and Jetpack Compose, and @openuidev/channels re",
+      "visuals": [
+        {
+          "url": "https://raw.githubusercontent.com/thesysdev/openui/main/assets/burn-the-chat-strip.png",
+          "alt": "Burn The Chat. Join the OpenUI Buildathon.",
+          "source": "项目 README 配图",
+          "cachedUrl": "./assets/media/c473f998d37b50df4a33.webp"
+        },
+        {
+          "url": "https://raw.githubusercontent.com/thesysdev/openui/main/assets/banner.png",
+          "alt": "OpenUI - The Open Standard for Generative UI",
+          "source": "项目 README 配图",
+          "cachedUrl": "./assets/media/2a9ac4d9afba71e8e943.webp"
+        },
+        {
+          "url": "https://raw.githubusercontent.com/thesysdev/openui/main/assets/demo.gif",
+          "alt": "OpenUI Demo",
+          "source": "项目 README 配图",
+          "cachedUrl": "./assets/media/1cda11de6d5d4fa3b413.webp"
+        }
+      ]
+    },
+    {
+      "name": "jesdga95/basalt",
+      "description": "Local inference engine optimized for NVIDIA Blackwell",
+      "language": "C++",
+      "stars": 7128,
+      "starsApprox": false,
+      "weeklyStars": 3262,
+      "tags": [],
+      "category": "其他",
+      "homepage": "https://basaltllm.com",
+      "readmeIntro": "Basalt is a local inference engine for large language models: Qwen3.8-Flash-Next, DeepSeek-V4.1-Flash, Qwen3.8-27B, Qwen4-35B-A3B, Qwen3.6-35B-A3B, Hy4-flash, Inkling 2 Mini, ERNIE-5.5-Flash, Gemma 4 and GLM-5.3-Flash. It runs on an NVIDIA Blackwell GPU (sm120) on Linux and Windows x64, and on the integrated Blackwell of the DGX Spark and the RTX Spark (Arm6",
+      "visuals": [
+        {
+          "url": "https://raw.githubusercontent.com/jesdga95/basalt/main/assets/basalt-lockup-light.png",
+          "alt": "Basalt",
+          "source": "项目 README 配图",
+          "cachedUrl": "./assets/media/0f9603f903d18a3f5a76.webp"
+        },
+        {
+          "url": "https://raw.githubusercontent.com/jesdga95/basalt/main/docs/img/frontend.webp",
+          "alt": "The Basalt web UI while a reply streams",
+          "source": "项目 README 配图",
+          "cachedUrl": "./assets/media/c65057e63e8bcea5a6a7.webp"
+        },
+        {
+          "url": "https://raw.githubusercontent.com/jesdga95/basalt/main/assets/donate/github.svg",
+          "alt": "Sponsor on GitHub",
+          "source": "项目 README 配图",
+          "cachedUrl": "./assets/media/70a05db84ba56e819be8.webp"
+        }
+      ]
+    },
+    {
+      "name": "koala73/worldmonitor",
+      "description": "Open-source real-time global intelligence dashboard, REST API, and MCP server — live geopolitics, conflicts, shipping chokepoints, markets, and country risk.",
+      "language": "TypeScript",
+      "stars": 94783,
+      "starsApprox": false,
+      "weeklyStars": 3140,
+      "tags": [
+        "agent",
+        "ai",
+        "dashboard",
+        "gemini-cli-extension",
+        "geopolitics",
+        "mcp",
+        "mcp-server",
+        "monitoring",
+        "news",
+        "opensource",
+        "osint",
+        "palantir",
+        "situation"
+      ],
+      "category": "AI / Agent",
+      "homepage": "https://www.worldmonitor.app",
+      "readmeIntro": "The World Monitor name and wordmark identify the official site at [www.worldmonitor.app](https://www.worldmonitor.app), so please don't present a fork as the official site. The terminal dashboard runs the same live data in your shell: world map, news, markets, conflict, military flights, cyber, climate, prediction markets and live TV, with mouse support and ",
+      "visuals": [
+        {
+          "url": "https://raw.githubusercontent.com/koala73/worldmonitor/main/docs/images/worldmonitor-7-mar-2026.jpg",
+          "alt": "World Monitor Dashboard",
+          "source": "项目 README 配图",
+          "cachedUrl": "./assets/media/9106b9a8a7dd15a9a584.webp"
+        },
+        {
+          "url": "https://raw.githubusercontent.com/koala73/worldmonitor/main/docs/images/tui/overview.webp",
+          "alt": "World Monitor terminal dashboard",
+          "source": "项目 README 配图",
+          "cachedUrl": "./assets/media/121c2ffcdabdd76987a1.webp"
+        }
+      ]
+    },
+    {
+      "name": "ethanplusai/sellbird",
+      "description": "Sellbird (formerly Harvey): the open-source outreach platform that runs on your Claude or ChatGPT plan. Finds companies and decision makers, verifies emails, writes personal cold email, sends it and handles the replies.",
+      "language": "Python",
+      "stars": 11298,
+      "starsApprox": false,
+      "weeklyStars": 2250,
+      "tags": [
+        "ai-agent",
+        "autonomous-agent",
+        "claude",
+        "claude-code",
+        "codex",
+        "cold-email",
+        "email-verification",
+        "grok",
+        "grok-bot",
+        "harvey",
+        "lead-generation",
+        "outreach",
+        "prospecting",
+        "python",
+        "sales-agent",
+        "sales-automation",
+        "sellbird"
+      ],
+      "category": "AI / Agent",
+      "homepage": "https://sellbird.ai",
+      "readmeIntro": "Sellbird finds companies that need what you sell, finds the person who decides, checks their email address, writes each one a personal cold email, sends it and handles the replies. It runs on your own machine, and by default nothing goes out until you approve it. > [Harvey is now Sellbird.](https://sellbird.ai/harvey/) Same project, same history, new name. A",
+      "visuals": [
+        {
+          "url": "https://raw.githubusercontent.com/ethanplusai/sellbird/main/docs/brand/sellbird-wordmark.svg",
+          "alt": "Sellbird",
+          "source": "项目 README 配图",
+          "cachedUrl": "./assets/media/3bfad26c919dfc804be6.webp"
+        },
+        {
+          "url": "https://raw.githubusercontent.com/ethanplusai/sellbird/main/docs/screenshots/in-claude-light.png",
+          "alt": "Claude desktop: you ask \"What needs me today?\", Claude answers with Sellbird's Today card (people found, emails sent, conversation",
+          "source": "项目 README 配图",
+          "cachedUrl": "./assets/media/ba25adc47f5aceaa2f63.webp"
+        },
+        {
+          "url": "https://raw.githubusercontent.com/ethanplusai/sellbird/main/docs/screenshots/in-codex-light.png",
+          "alt": "Codex: you ask how the Lakewood campaign is doing, Codex answers with Sellbird's campaign card (sent, replied, meetings, one email",
+          "source": "项目 README 配图",
+          "cachedUrl": "./assets/media/90ac88262b9e60cc5426.webp"
+        }
+      ]
+    },
+    {
       "name": "unslothai/unsloth",
       "description": "Local UI to run and train LLMs and diffusion models. Supports GGUF, MLX, Qwen4, DeepSeek-V4.1, MiniMax-H3, Gemma 4, FLUX and more.",
       "language": "Python",
-      "stars": 83861,
+      "stars": 84041,
       "starsApprox": false,
-      "weeklyStars": 2418,
+      "weeklyStars": 2133,
       "tags": [
         "agent",
         "ai",
@@ -578,9 +645,9 @@
       "name": "andrewyng/openworker",
       "description": "",
       "language": "Python",
-      "stars": 23475,
+      "stars": 23582,
       "starsApprox": false,
-      "weeklyStars": 2385,
+      "weeklyStars": 1799,
       "tags": [],
       "category": "其他",
       "homepage": "http://openworker.com",
@@ -601,163 +668,61 @@
       ]
     },
     {
-      "name": "koala73/worldmonitor",
-      "description": "Open-source real-time global intelligence dashboard, REST API, and MCP server — live geopolitics, conflicts, shipping chokepoints, markets, and country risk.",
-      "language": "TypeScript",
-      "stars": 94218,
+      "name": "xtool-org/xtool",
+      "description": "Cross-platform Xcode replacement. Build and deploy iOS apps with SwiftPM on Linux, Windows, macOS.",
+      "language": "Swift",
+      "stars": 18276,
       "starsApprox": false,
-      "weeklyStars": 2340,
+      "weeklyStars": 1687,
       "tags": [
-        "agent",
-        "ai",
-        "dashboard",
-        "gemini-cli-extension",
-        "geopolitics",
-        "mcp",
-        "mcp-server",
-        "monitoring",
-        "news",
-        "opensource",
-        "osint",
-        "palantir",
-        "situation"
+        "ios",
+        "linux",
+        "swift",
+        "swift-package-manager",
+        "windows",
+        "xcode"
       ],
-      "category": "AI / Agent",
-      "homepage": "https://www.worldmonitor.app",
-      "readmeIntro": "The World Monitor name and wordmark identify the official site at [www.worldmonitor.app](https://www.worldmonitor.app), so please don't present a fork as the official site. The terminal dashboard runs the same live data in your shell: world map, news, markets, conflict, military flights, cyber, climate, prediction markets and live TV, with mouse support and ",
+      "category": "开发工具",
+      "homepage": "https://xtool.sh",
+      "readmeIntro": "Cross-platform Xcode replacement. Build and deploy iOS apps with SwiftPM on Linux, Windows, and macOS. > xtool 2.0 is now in beta, with support for hot reloading, building Xcode projects, and compiling macOS apps! Feedback welcome. See [#449](https://github.com/xtool-org/xtool/pull/449) for details. xtool is a cross-platform (Linux/WSL/macOS) tool that repli",
       "visuals": [
         {
-          "url": "https://raw.githubusercontent.com/koala73/worldmonitor/main/docs/images/worldmonitor-7-mar-2026.jpg",
-          "alt": "World Monitor Dashboard",
+          "url": "https://raw.githubusercontent.com/xtool-org/xtool/main/Documentation/xtool.docc/Resources/Cover.png",
+          "alt": "A screenshot of xtool being invoked from VSCode",
           "source": "项目 README 配图",
-          "cachedUrl": "./assets/media/9106b9a8a7dd15a9a584.webp"
-        },
-        {
-          "url": "https://raw.githubusercontent.com/koala73/worldmonitor/main/docs/images/tui/overview.webp",
-          "alt": "World Monitor terminal dashboard",
-          "source": "项目 README 配图",
-          "cachedUrl": "./assets/media/121c2ffcdabdd76987a1.webp"
+          "cachedUrl": "./assets/media/12acf97deb6accc983ca.webp"
         }
       ]
     },
     {
-      "name": "Infisical/infisical",
-      "description": "Infisical is the open-source platform for securing secrets, certificates, access, and AI Agents.",
-      "language": "TypeScript",
-      "stars": 34022,
-      "starsApprox": false,
-      "weeklyStars": 1735,
-      "tags": [
-        "acme",
-        "agents",
-        "ai-agents",
-        "certificate-management",
-        "devsecops",
-        "environment-variables",
-        "kubernetes",
-        "open-source",
-        "pam",
-        "pki",
-        "postgres",
-        "private-ca",
-        "privileged-access-management",
-        "secret-management",
-        "secret-manager",
-        "secrets",
-        "secrets-management",
-        "security",
-        "security-tools",
-        "vault"
-      ],
-      "category": "AI / Agent",
-      "homepage": "https://infisical.com",
-      "readmeIntro": "We're on a mission to make security tooling more accessible to everyone, not just security teams, and that means redesigning the entire developer experience from ground up. Centralize your application secrets and configuration across every environment, with versioning, rotation, and leak prevention built in. Find secrets that were committed to your code, and",
-      "visuals": [
-        {
-          "url": "https://raw.githubusercontent.com/img/logoname-black.svg",
-          "alt": "infisical",
-          "source": "项目 README 配图"
-        },
-        {
-          "url": "https://raw.githubusercontent.com/img/infisical_github_repo4.png",
-          "alt": "Infisical secrets management dashboard",
-          "source": "项目 README 配图"
-        }
-      ]
-    },
-    {
-      "name": "jackwener/OpenCLI",
-      "description": "Make Any Website your CLI & automate your logged-in Chrome for AI agents (Claude Code, Cursor, MCP). 170+ built-in site adapters + general browser primitives.",
-      "language": "JavaScript",
-      "stars": 33338,
-      "starsApprox": false,
-      "weeklyStars": 1483,
-      "tags": [
-        "agent-browser",
-        "ai-agent",
-        "ai-agents",
-        "ai-tools",
-        "automation",
-        "browser-automation",
-        "browser-use",
-        "chrome-extension",
-        "claude-code",
-        "cli",
-        "cursor",
-        "developer-tools",
-        "mcp",
-        "opencli",
-        "playwright",
-        "web-automation"
-      ],
-      "category": "AI / Agent",
-      "homepage": "https://opencli.info/",
-      "readmeIntro": "> Convert any website into a CLI & run Browser Use on your logged-in Chrome. > Turn websites and browser sessions into deterministic interfaces for humans and AI agents. > Or run Browser Use against any page — navigate, fill forms, click, extract, automate. OpenCLI is a general-purpose browser automation CLI for AI agents and an agent-browser alternative (Ap",
-      "visuals": [
-        {
-          "url": "https://raw.githubusercontent.com/jackwener/OpenCLI/main/assets/niuproxy-logo-light.png",
-          "alt": "NiuProxy",
-          "source": "项目 README 配图",
-          "cachedUrl": "./assets/media/cf50ff78c9a0f25e1f24.webp"
-        }
-      ]
-    },
-    {
-      "name": "jundot/omlx",
-      "description": "LLM inference server with continuous batching & SSD caching for Apple Silicon — managed from the macOS menu bar",
+      "name": "forcedotcom/sf-skills",
+      "description": "Salesforce's curated collection of agent skills for building applications. Optimized for Agentforce Vibes, compatible with all AI tools.",
       "language": "Python",
-      "stars": 25675,
+      "stars": 1640,
       "starsApprox": false,
-      "weeklyStars": 1041,
-      "tags": [
-        "apple-silicon",
-        "inference-server",
-        "llm",
-        "macos",
-        "mlx",
-        "openai-api"
-      ],
+      "weeklyStars": 412,
+      "tags": [],
       "category": "AI / Agent",
-      "homepage": "https://omlx.ai",
-      "readmeIntro": "> Every LLM server I tried made me choose between convenience and control. I wanted to pin everyday models in memory, auto-swap heavier ones on demand, set context limits - and manage it all from a menu bar. > oMLX persists KV cache across a hot in-memory tier and cold SSD tier - even when context changes mid-conversation, all past context stays cached and r",
+      "homepage": "",
+      "readmeIntro": "This repository provides Salesforce agent skills, plugins, and sample apps for building applications. It includes skills for Agentforce agents, Lightning apps, Flow, Apex, SOQL, Lightning Web Components (LWC), UI bundles, objects and fields, permission sets, and related areas. The [builder plugins](plugins/builder/) package skills with additional capabilitie",
       "visuals": [
         {
-          "url": "https://raw.githubusercontent.com/jundot/omlx/main/docs/images/icon-rounded-light.svg",
-          "alt": "oMLX",
+          "url": "https://raw.githubusercontent.com/forcedotcom/sf-skills/main/docs/media/development-demos/claude-salesforce-development-2.5.0.gif",
+          "alt": "Claude Code building and deploying a Salesforce Lightning app",
           "source": "项目 README 配图",
-          "cachedUrl": "./assets/media/feb673cef2c81602c2b9.webp"
+          "cachedUrl": "./assets/media/e8e812ac315c6b92efda.webp"
         },
         {
-          "url": "https://raw.githubusercontent.com/jundot/omlx/main/docs/images/omlx_dashboard.png",
-          "alt": "oMLX Admin Dashboard",
+          "url": "https://raw.githubusercontent.com/forcedotcom/sf-skills/main/docs/media/development-demos/codex-salesforce-development-2.5.0.gif",
+          "alt": "Codex CLI building and deploying a Salesforce Lightning app",
           "source": "项目 README 配图",
-          "cachedUrl": "./assets/media/98954f7aef35360c6376.webp"
+          "cachedUrl": "./assets/media/9c9366c8b095886049ff.webp"
         },
         {
-          "url": "https://raw.githubusercontent.com/jundot/omlx/main/docs/images/Screenshot 2026-02-10 at 00.36.32.png",
-          "alt": "oMLX Welcome Screen",
+          "url": "https://raw.githubusercontent.com/forcedotcom/sf-skills/main/docs/media/development-demos/claude-react-salesforce-development-2.5.0.gif",
+          "alt": "Claude Code building and deploying an internal Salesforce React app",
           "source": "项目 README 配图",
-          "cachedUrl": "./assets/media/5ca564c56a7acabba5c5.webp"
+          "cachedUrl": "./assets/media/974334eb92ce2f86d533.webp"
         }
       ]
     }

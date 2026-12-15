@@ -1,17 +1,70 @@
 {
-  "collectedAt": "2026-12-14T01:58:55Z",
+  "collectedAt": "2026-12-15T01:58:01Z",
   "source": "https://github.com/trending?since=monthly",
   "sourceOriginal": "https://github.com/trending?since=monthly",
   "mode": "live",
   "note": "GitHub Trending 近一个月上榜项目，按页面显示的期间新增 Star 排序。",
   "repos": [
     {
+      "name": "stablyai/orca",
+      "description": "Orca lets you run a fleet of bots with your own subscription (e.g. Claude Code, Grok, Agy, Codex). Available on desktop, mobile and remote runtime.",
+      "language": "TypeScript",
+      "stars": 183125,
+      "starsApprox": false,
+      "monthlyStars": 58260,
+      "tags": [
+        "agent-ide",
+        "ai-agents",
+        "automation",
+        "bot",
+        "claude-code",
+        "codex",
+        "ghostty",
+        "grok-bot",
+        "hermes-agent",
+        "mobile-app",
+        "muse",
+        "openclaw",
+        "opencode",
+        "orchestration",
+        "pi",
+        "runtime",
+        "swarm",
+        "terminal",
+        "worktrees",
+        "yc-backed"
+      ],
+      "category": "AI / Agent",
+      "homepage": "https://orca.dev",
+      "readmeIntro": "Open source. Bring your own everything: your Claude Code or Codex, your local or remote machines, your tools. Ask from Slack or your phone. When it needs you, it's one tab away. Ask a bot in Slack, Linear, or GitHub to fix a bug, and come back to a tested pull request. It runs on your own Claude Code or Codex. Open its work in Orca to review it or step in. R",
+      "visuals": [
+        {
+          "url": "https://raw.githubusercontent.com/stablyai/orca/main/resources/build/icon.png",
+          "alt": "Orca",
+          "source": "项目 README 配图",
+          "cachedUrl": "./assets/media/8ed7aab72648111a2344.webp"
+        },
+        {
+          "url": "https://raw.githubusercontent.com/stablyai/orca/main/docs/assets/readme-downloads.svg",
+          "alt": "Total downloads across all releases",
+          "source": "项目 README 配图",
+          "cachedUrl": "./assets/media/ea462c4c3b2396a59588.webp"
+        },
+        {
+          "url": "https://raw.githubusercontent.com/stablyai/orca/main/docs/assets/readme-hero.jpg",
+          "alt": "Orca desktop app with a coordinator agent running worker agents in parallel workspaces, and the Orca mobile app in the corner",
+          "source": "项目 README 配图",
+          "cachedUrl": "./assets/media/f6fc6d1fd4682cbcd15b.webp"
+        }
+      ]
+    },
+    {
       "name": "pingdotgg/t3code",
       "description": "The best way to control Claude Code, Codex and more from any computer or phone",
       "language": "TypeScript",
-      "stars": 99381,
+      "stars": 100730,
       "starsApprox": false,
-      "monthlyStars": 40460,
+      "monthlyStars": 40791,
       "tags": [
         "agent-orchestration",
         "agents",
@@ -44,9 +97,9 @@
       "name": "BaaRai/ARTEX",
       "description": "ARTEX: AI autonomous penetration testing system. Self-hosted, model-agnostic, evidence-backed findings. Community continuation of Autumn-27/ARTEX, AGPL-3.0.",
       "language": "Go",
-      "stars": 40398,
+      "stars": 41661,
       "starsApprox": false,
-      "monthlyStars": 37476,
+      "monthlyStars": 38397,
       "tags": [
         "ai",
         "ai-agents",
@@ -97,9 +150,9 @@
       "name": "elementalsouls/Claude-BugHunter",
       "description": "A Claude Code skill bundle for bug hunting and external red-team work - 85 skills, 16 slash commands, 681 disclosed-report patterns curated across 24 core vulnerability classes, plus enterprise identity + infrastructure attack matrices.",
       "language": "Python",
-      "stars": 38155,
+      "stars": 38446,
       "starsApprox": false,
-      "monthlyStars": 32751,
+      "monthlyStars": 32907,
       "tags": [
         "ai-security",
         "anthropic",
@@ -146,9 +199,9 @@
       "name": "obra/superpowers",
       "description": "An agentic skills framework & software development methodology that works.",
       "language": "Shell",
-      "stars": 337363,
+      "stars": 337899,
       "starsApprox": false,
-      "monthlyStars": 24211,
+      "monthlyStars": 24353,
       "tags": [
         "ai",
         "brainstorming",
@@ -168,9 +221,9 @@
       "name": "mvanhorn/last30days-skill",
       "description": "The #1 agentic social search engine. AI agent skill that researches any topic across Reddit, X, YouTube, TikTok, HN, Polymarket & 15+ sources.",
       "language": "Python",
-      "stars": 84147,
+      "stars": 84476,
       "starsApprox": false,
-      "monthlyStars": 16915,
+      "monthlyStars": 17116,
       "tags": [
         "agent-skills",
         "artificial-intelligence",
@@ -222,9 +275,9 @@
       "name": "HKUDS/CLI-Anything",
       "description": "\"CLI-Anything: Making ALL Software Agent-Native\" -- CLI-Hub: https://clianything.cc/",
       "language": "Python",
-      "stars": 73268,
+      "stars": 73574,
       "starsApprox": false,
-      "monthlyStars": 14691,
+      "monthlyStars": 15006,
       "tags": [],
       "category": "AI / Agent",
       "homepage": "https://clianything.cc/",
@@ -254,9 +307,9 @@
       "name": "anthropics/skills",
       "description": "Public repository for Agent Skills",
       "language": "Python",
-      "stars": 207786,
+      "stars": 208110,
       "starsApprox": false,
-      "monthlyStars": 14288,
+      "monthlyStars": 14166,
       "tags": [
         "agent-skills"
       ],
@@ -266,53 +319,12 @@
       "visuals": []
     },
     {
-      "name": "lemomo-ai/lemo-opuscar",
-      "description": "A toolbox of film styles made in code for Claude Code: 99 ready to use, and your own. Each style is a style prompt plus a demo film made entirely in code by Claude Opus 5.5, with no video model. By Lemomo. · 一套用代码做片的风格工具箱：99 种现成风格，也能做出你自己的",
-      "language": "JavaScript",
-      "stars": 29425,
-      "starsApprox": false,
-      "monthlyStars": 13772,
-      "tags": [
-        "agent-skills",
-        "ai-agents",
-        "ai-short-film",
-        "ai-video",
-        "animation",
-        "canvas",
-        "claude",
-        "claude-code",
-        "claude-code-plugin",
-        "claude-code-skill",
-        "creative-coding",
-        "ffmpeg",
-        "filmmaking",
-        "motion-graphics",
-        "opus-5-5",
-        "prompt-library",
-        "text-to-speech",
-        "threejs",
-        "video-production",
-        "webgl"
-      ],
-      "category": "AI / Agent",
-      "homepage": "https://lemomo-ai.github.io/lemo-opuscar/",
-      "readmeIntro": "> This release was audited and improved with Claude Fable 5.2. > Built for Claude. Claude Fable, Opus and Sonnet all work; set effort to high (in Claude Code, type /effort high). Other models may not reproduce the styles well, so use them with care. 1. Pick a style. Browse the [gallery](https://lemomo-ai.github.io/lemo-opuscar/) by what the picture looks lik",
-      "visuals": [
-        {
-          "url": "https://raw.githubusercontent.com/lemomo-ai/lemo-opuscar/main/docs/readme/cover-en.webp",
-          "alt": "Lemo-Opuscar: the long workbench at night, OPUSCAR set in wood type",
-          "source": "项目 README 配图",
-          "cachedUrl": "./assets/media/9bda124cc81215fc4862.webp"
-        }
-      ]
-    },
-    {
       "name": "jingyaogong/minimind",
       "description": "🧠 两小时从 0 训出你的 64M 大模型。Train your own 64M LLM from scratch in 2 hours.",
       "language": "Python",
-      "stars": 76821,
+      "stars": 76966,
       "starsApprox": false,
-      "monthlyStars": 11869,
+      "monthlyStars": 11989,
       "tags": [
         "artificial-intelligence",
         "large-language-model"
@@ -345,9 +357,9 @@
       "name": "kajisho5/ffmpeg-skill",
       "description": "Local video editor for coding agents: 41 FFmpeg tools with a machine-readable contract and an MCP server, for Claude Code, Cursor and Codex. Cut, captions, reframe, loudness, platform exports. No cloud, no API keys.",
       "language": "Python",
-      "stars": 16476,
+      "stars": 16752,
       "starsApprox": false,
-      "monthlyStars": 11037,
+      "monthlyStars": 11181,
       "tags": [
         "agent-skills",
         "ai-agents",
@@ -411,9 +423,9 @@
       "name": "google-labs-code/stitch-skills",
       "description": "A library of Agent Skills designed to work with the Stitch MCP server. Each skill follows the Agent Skills open standard, for compatibility with coding agents such as Antigravity, Gemini CLI, Claude Code, Cursor.",
       "language": "TypeScript",
-      "stars": 17999,
+      "stars": 18108,
       "starsApprox": false,
-      "monthlyStars": 9345,
+      "monthlyStars": 9400,
       "tags": [
         "Skill",
         "MCP",
@@ -441,9 +453,9 @@
       "name": "cursor/plugins",
       "description": "Cursor plugin specification and official plugins",
       "language": "TypeScript",
-      "stars": 24076,
+      "stars": 24838,
       "starsApprox": false,
-      "monthlyStars": 7838,
+      "monthlyStars": 8361,
       "tags": [],
       "category": "其他",
       "homepage": "",
@@ -451,99 +463,12 @@
       "visuals": []
     },
     {
-      "name": "backnotprop/plannotator",
-      "description": "The workspace to stay in the loop and on top of agents - shape, decide, plan, annotate, review code, share with team, and send all feedback to agents with one click. ",
-      "language": "TypeScript",
-      "stars": 17343,
-      "starsApprox": false,
-      "monthlyStars": 7153,
-      "tags": [
-        "agents",
-        "claude-code",
-        "code-review",
-        "codex",
-        "obsidian",
-        "opencode",
-        "pi-mono",
-        "plan-mode",
-        "skills"
-      ],
-      "zhSummary": "一个用于与 AI 编程智能体协同的工作空间，支持审阅开发计划、标注、代码反馈和团队共享。",
-      "features": [
-        "开发计划审阅",
-        "批注与代码反馈",
-        "团队协作"
-      ],
-      "audience": "用 AI Agent 做项目、希望随时审核开发过程的人",
-      "useCase": "在 AI 编程过程中打开可视化审阅界面，对计划或代码提出明确修改意见。",
-      "featureDetails": [
-        "查看和审阅智能体提出的实施计划，提前指出不符合预期的地方。",
-        "对文档、页面和代码更改作批注，把模糊意见变成可执行反馈。",
-        "把审核后的意见发送给编程智能体，方便继续迭代。"
-      ],
-      "category": "AI / Agent",
-      "homepage": "https://plannotator.ai",
-      "readmeIntro": "English | <a href=\"README.zh-CN.md\">简体中文</a> | <a href=\"README.vi.md\">Tiếng Việt</a> Plannotator is a local, browser-based review surface for AI coding agents: Claude Code, Codex, Copilot CLI, Gemini CLI, OpenCode, Kiro, Droid, Amp, DeepSeek Harness, ZCode, and Pi. Plannotator Inbox also works with personal assistants (Grok Bot, Muse, Hermes, OpenClaw). Anno",
-      "visuals": [
-        {
-          "url": "https://raw.githubusercontent.com/backnotprop/plannotator/main/.github/assets/banner.webp",
-          "alt": "Plannotator",
-          "source": "项目 README 配图",
-          "cachedUrl": "./assets/media/3296c7719c0cde0e5115.webp"
-        },
-        {
-          "url": "https://raw.githubusercontent.com/backnotprop/plannotator/main/.github/assets/icons/amp.svg",
-          "alt": "Amp",
-          "source": "项目 README 配图",
-          "cachedUrl": "./assets/media/a7ebabc82e3a1054d054.webp"
-        },
-        {
-          "url": "https://raw.githubusercontent.com/backnotprop/plannotator/main/.github/assets/icons/claude.svg",
-          "alt": "Claude Code",
-          "source": "项目 README 配图",
-          "cachedUrl": "./assets/media/7449946facd8823f2936.webp"
-        }
-      ]
-    },
-    {
-      "name": "tradermonty/claude-trading-skills",
-      "description": "Claude Code skills for equity investors and traders — market analysis, technical charting, economic calendars, screeners, and trading strategy development.",
-      "language": "Python",
-      "stars": 10890,
-      "starsApprox": false,
-      "monthlyStars": 7007,
-      "tags": [],
-      "category": "AI / Agent",
-      "homepage": "https://tradermonty.github.io/claude-trading-skills/",
-      "readmeIntro": "Claude Trading Skills started as a personal project to use AI to improve my own trading process. Claude Trading Skills is a Claude Skills-based trading workflow toolkit for time-constrained individual investors. It is designed for investors who use long-term investing, ETFs, and dividend stocks as their core, while using disciplined swing trading as a satell",
-      "visuals": [
-        {
-          "url": "https://raw.githubusercontent.com/tradermonty/claude-trading-skills/main/docs/assets/previews/navigator-recommendation.svg",
-          "alt": "Illustrative Navigator recommendation for a 15-minute daily market check, listing three required skills and a no-paid-API path",
-          "source": "项目 README 配图",
-          "cachedUrl": "./assets/media/aa915d69559ea7c12c6b.webp"
-        },
-        {
-          "url": "https://raw.githubusercontent.com/tradermonty/claude-trading-skills/main/docs/assets/previews/market-posture.svg",
-          "alt": "Illustrative Market Posture Summary with a 36% exposure ceiling, REDUCE_ONLY posture, and LOW confidence because critical inputs a",
-          "source": "项目 README 配图",
-          "cachedUrl": "./assets/media/98b908036472bf319cdc.webp"
-        },
-        {
-          "url": "https://raw.githubusercontent.com/tradermonty/claude-trading-skills/main/docs/assets/previews/weekly-digest.svg",
-          "alt": "Illustrative Weekly Performance Digest for four fictional closed trades with a 50% win rate and 75 dollars realized profit",
-          "source": "项目 README 配图",
-          "cachedUrl": "./assets/media/9686af3e598ec82334ad.webp"
-        }
-      ]
-    },
-    {
       "name": "p-e-w/heretic",
       "description": "Training-free language model modification: Remove censorship, suppress slop, reduce sycophancy, and more",
       "language": "Python",
-      "stars": 47031,
+      "stars": 47157,
       "starsApprox": false,
-      "monthlyStars": 6723,
+      "monthlyStars": 6743,
       "tags": [
         "abliteration",
         "anti-censorship",
@@ -559,62 +484,12 @@
       "visuals": []
     },
     {
-      "name": "obsidianmd/obsidian-skills",
-      "description": "Teach your agent to use Obsidian and open formats including Markdown, Bases, JSON Canvas.",
-      "language": "Shell",
-      "stars": 58611,
-      "starsApprox": false,
-      "monthlyStars": 6484,
-      "tags": [
-        "agents",
-        "agentskills",
-        "bases",
-        "chatgpt",
-        "claude",
-        "claude-code",
-        "claude-skills",
-        "cli",
-        "codex",
-        "defuddle",
-        "grok-bot",
-        "hermes",
-        "jsoncanvas",
-        "knap",
-        "markdown",
-        "md",
-        "obsidian",
-        "openclaw",
-        "opencode",
-        "skills"
-      ],
-      "category": "AI / Agent",
-      "homepage": "",
-      "readmeIntro": "These skills follow the [Agent Skills specification](https://agentskills.io/specification), so they work with any agent that supports skills, including Claude Code, Claude, ChatGPT, Antigravity, Cursor, GitHub Copilot, Grok Bot, Hermes Agent, Kiro, Muse, OpenCode, and [many more](https://agentskills.io/clients). Obsidian is an official plugin for Claude, Cha",
-      "visuals": []
-    },
-    {
-      "name": "LadybirdBrowser/ladybird",
-      "description": "Truly independent web browser",
-      "language": "Rust",
-      "stars": 71624,
-      "starsApprox": false,
-      "monthlyStars": 4770,
-      "tags": [
-        "browser",
-        "browser-engine"
-      ],
-      "category": "网页开发",
-      "homepage": "https://ladybird.org",
-      "readmeIntro": "> Ladybird is alpha software, so some websites won’t work, and it will crash sometimes. > When that happens, tell us! You can report a broken site from inside the browser. > After a crash, you can read the crash report and decide whether to send it. > Our [privacy policy](https://ladybird.org/privacy/) has the details. We aim to build a complete, usable brow",
-      "visuals": []
-    },
-    {
       "name": "arjun988/blender-skills",
       "description": "94 specialist Blender skills for Cursor, Claude Code, Kiro & Codex -> MCP-powered production pipeline from blockout to engine export.",
       "language": "TypeScript",
-      "stars": 7470,
+      "stars": 7819,
       "starsApprox": false,
-      "monthlyStars": 4691,
+      "monthlyStars": 4896,
       "tags": [
         "3d-models",
         "agent",
@@ -639,6 +514,67 @@
           "cachedUrl": "./assets/media/51796c0a6010c6b926e9.webp"
         }
       ]
+    },
+    {
+      "name": "EL4CTEO/blender-skills",
+      "description": "Professional Blender 5.3 workflows as Agent Skills for Claude Code, Codex, Gemini CLI, Copilot and Cursor: modeling, UVs, PBR, baking, rigging, animation, export and QA.",
+      "language": "Python",
+      "stars": 5996,
+      "starsApprox": false,
+      "monthlyStars": 4891,
+      "tags": [
+        "3d",
+        "agent-skills",
+        "ai-agents",
+        "blender",
+        "blender-python",
+        "bpy",
+        "claude-code",
+        "claude-skills",
+        "codex",
+        "game-assets",
+        "gemini-cli",
+        "godot",
+        "mcp",
+        "pbr",
+        "rigging",
+        "roblox",
+        "unity",
+        "unreal-engine"
+      ],
+      "category": "AI / Agent",
+      "homepage": "",
+      "readmeIntro": "Give an agent a Blender scene and a measurable goal. It can inspect the scene, change a working copy, render evidence and check what survived export. Start with [blender-core](skills/blender-core/SKILL.md) and load the specialist for the next step. Work on a saved file in the background with Python 3.9+ and Blender. An optional Blender MCP bridge can work in",
+      "visuals": [
+        {
+          "url": "https://raw.githubusercontent.com/EL4CTEO/blender-skills/main/assets/banner.png",
+          "alt": "Blender Agent Skills",
+          "source": "项目 README 配图",
+          "cachedUrl": "./assets/media/6211038846627a276585.webp"
+        },
+        {
+          "url": "https://raw.githubusercontent.com/EL4CTEO/blender-skills/main/docs/comparison/media/preview.jpg",
+          "alt": "Concrete wall: without skills (left) vs with skills (right)",
+          "source": "项目 README 配图",
+          "cachedUrl": "./assets/media/99e5219936ced6b4778c.webp"
+        }
+      ]
+    },
+    {
+      "name": "LadybirdBrowser/ladybird",
+      "description": "Truly independent web browser",
+      "language": "Rust",
+      "stars": 71735,
+      "starsApprox": false,
+      "monthlyStars": 4881,
+      "tags": [
+        "browser",
+        "browser-engine"
+      ],
+      "category": "网页开发",
+      "homepage": "https://ladybird.org",
+      "readmeIntro": "> Ladybird is alpha software, so some websites won’t work, and it will crash sometimes. > When that happens, tell us! You can report a broken site from inside the browser. > After a crash, you can read the crash report and decide whether to send it. > Our [privacy policy](https://ladybird.org/privacy/) has the details. We aim to build a complete, usable brow",
+      "visuals": []
     }
   ]
 }
