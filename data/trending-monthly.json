@@ -1,5 +1,5 @@
 {
-  "collectedAt": "2026-12-15T01:58:01Z",
+  "collectedAt": "2026-12-16T01:27:05Z",
   "source": "https://github.com/trending?since=monthly",
   "sourceOriginal": "https://github.com/trending?since=monthly",
   "mode": "live",
@@ -9,9 +9,9 @@
       "name": "stablyai/orca",
       "description": "Orca lets you run a fleet of bots with your own subscription (e.g. Claude Code, Grok, Agy, Codex). Available on desktop, mobile and remote runtime.",
       "language": "TypeScript",
-      "stars": 183125,
+      "stars": 186110,
       "starsApprox": false,
-      "monthlyStars": 58260,
+      "monthlyStars": 60391,
       "tags": [
         "agent-ide",
         "ai-agents",
@@ -62,9 +62,9 @@
       "name": "pingdotgg/t3code",
       "description": "The best way to control Claude Code, Codex and more from any computer or phone",
       "language": "TypeScript",
-      "stars": 100730,
+      "stars": 101894,
       "starsApprox": false,
-      "monthlyStars": 40791,
+      "monthlyStars": 41116,
       "tags": [
         "agent-orchestration",
         "agents",
@@ -97,9 +97,9 @@
       "name": "BaaRai/ARTEX",
       "description": "ARTEX: AI autonomous penetration testing system. Self-hosted, model-agnostic, evidence-backed findings. Community continuation of Autumn-27/ARTEX, AGPL-3.0.",
       "language": "Go",
-      "stars": 41661,
+      "stars": 42906,
       "starsApprox": false,
-      "monthlyStars": 38397,
+      "monthlyStars": 39085,
       "tags": [
         "ai",
         "ai-agents",
@@ -148,11 +148,11 @@
     },
     {
       "name": "elementalsouls/Claude-BugHunter",
-      "description": "A Claude Code skill bundle for bug hunting and external red-team work - 85 skills, 16 slash commands, 681 disclosed-report patterns curated across 24 core vulnerability classes, plus enterprise identity + infrastructure attack matrices.",
+      "description": "A Claude Code skill bundle for bug hunting and external red-team work - 87 skills, 17 slash commands, 681 disclosed-report patterns curated across 24 core vulnerability classes, plus enterprise identity + infrastructure attack matrices.",
       "language": "Python",
-      "stars": 38446,
+      "stars": 38719,
       "starsApprox": false,
-      "monthlyStars": 32907,
+      "monthlyStars": 33071,
       "tags": [
         "ai-security",
         "anthropic",
@@ -173,7 +173,7 @@
       ],
       "category": "AI / Agent",
       "homepage": "https://elementalsouls.github.io/Claude-BugHunter/",
-      "readmeIntro": "> A self-contained Claude skill bundle for bug hunting and external red-team work · 85 skills · 16 slash commands · 681 disclosed-report patterns (633 now individually cited & auditable) across 24 core vulnerability classes · enterprise identity + infrastructure attack matrices · engagement-folder scaffolding · Burp MCP integration · battle-tested across aut",
+      "readmeIntro": "> A self-contained Claude skill bundle for bug hunting and external red-team work · 87 skills · 17 slash commands · 681 disclosed-report patterns (633 now individually cited & auditable) across 24 core vulnerability classes · enterprise identity + infrastructure attack matrices · engagement-folder scaffolding · Burp MCP integration · battle-tested across aut",
       "visuals": [
         {
           "url": "https://raw.githubusercontent.com/elementalsouls/Claude-BugHunter/main/assets/sponsors/apismart-light.png",
@@ -199,9 +199,9 @@
       "name": "obra/superpowers",
       "description": "An agentic skills framework & software development methodology that works.",
       "language": "Shell",
-      "stars": 337899,
+      "stars": 338541,
       "starsApprox": false,
-      "monthlyStars": 24353,
+      "monthlyStars": 24466,
       "tags": [
         "ai",
         "brainstorming",
@@ -221,9 +221,9 @@
       "name": "mvanhorn/last30days-skill",
       "description": "The #1 agentic social search engine. AI agent skill that researches any topic across Reddit, X, YouTube, TikTok, HN, Polymarket & 15+ sources.",
       "language": "Python",
-      "stars": 84476,
+      "stars": 84784,
       "starsApprox": false,
-      "monthlyStars": 17116,
+      "monthlyStars": 17325,
       "tags": [
         "agent-skills",
         "artificial-intelligence",
@@ -275,9 +275,9 @@
       "name": "HKUDS/CLI-Anything",
       "description": "\"CLI-Anything: Making ALL Software Agent-Native\" -- CLI-Hub: https://clianything.cc/",
       "language": "Python",
-      "stars": 73574,
+      "stars": 73913,
       "starsApprox": false,
-      "monthlyStars": 15006,
+      "monthlyStars": 15288,
       "tags": [],
       "category": "AI / Agent",
       "homepage": "https://clianything.cc/",
@@ -307,9 +307,9 @@
       "name": "anthropics/skills",
       "description": "Public repository for Agent Skills",
       "language": "Python",
-      "stars": 208110,
+      "stars": 208441,
       "starsApprox": false,
-      "monthlyStars": 14166,
+      "monthlyStars": 13920,
       "tags": [
         "agent-skills"
       ],
@@ -319,12 +319,35 @@
       "visuals": []
     },
     {
+      "name": "VoltAgent/awesome-design-md",
+      "description": "A collection of DESIGN.md files analysis by popular brand design systems. Drop one into your project and let coding agents generate a matching UI.",
+      "language": "未知",
+      "stars": 140997,
+      "starsApprox": false,
+      "monthlyStars": 13667,
+      "tags": [
+        "awesome-list",
+        "design-md",
+        "design-system",
+        "design-tokens",
+        "figma",
+        "landing-page",
+        "vibe-coding",
+        "vibe-design",
+        "vibecoding"
+      ],
+      "category": "AI / Agent",
+      "homepage": "https://getdesign.md/design-md-pro",
+      "readmeIntro": "Copy a DESIGN.md into your project, tell your AI agent “build me a page that looks like this,” and generate high-quality UI that stays visually consistent with the design language. Built with real design depth — including analyzed patterns, tokens, and rules — for high-quality UI generation, not surface-level outputs. DESIGN.md is a plain-text design system ",
+      "visuals": []
+    },
+    {
       "name": "jingyaogong/minimind",
       "description": "🧠 两小时从 0 训出你的 64M 大模型。Train your own 64M LLM from scratch in 2 hours.",
       "language": "Python",
-      "stars": 76966,
+      "stars": 77098,
       "starsApprox": false,
-      "monthlyStars": 11989,
+      "monthlyStars": 12099,
       "tags": [
         "artificial-intelligence",
         "large-language-model"
@@ -357,9 +380,9 @@
       "name": "kajisho5/ffmpeg-skill",
       "description": "Local video editor for coding agents: 41 FFmpeg tools with a machine-readable contract and an MCP server, for Claude Code, Cursor and Codex. Cut, captions, reframe, loudness, platform exports. No cloud, no API keys.",
       "language": "Python",
-      "stars": 16752,
+      "stars": 17008,
       "starsApprox": false,
-      "monthlyStars": 11181,
+      "monthlyStars": 11193,
       "tags": [
         "agent-skills",
         "ai-agents",
@@ -423,9 +446,9 @@
       "name": "google-labs-code/stitch-skills",
       "description": "A library of Agent Skills designed to work with the Stitch MCP server. Each skill follows the Agent Skills open standard, for compatibility with coding agents such as Antigravity, Gemini CLI, Claude Code, Cursor.",
       "language": "TypeScript",
-      "stars": 18108,
+      "stars": 18204,
       "starsApprox": false,
-      "monthlyStars": 9400,
+      "monthlyStars": 9279,
       "tags": [
         "Skill",
         "MCP",
@@ -453,9 +476,9 @@
       "name": "cursor/plugins",
       "description": "Cursor plugin specification and official plugins",
       "language": "TypeScript",
-      "stars": 24838,
+      "stars": 25319,
       "starsApprox": false,
-      "monthlyStars": 8361,
+      "monthlyStars": 8931,
       "tags": [],
       "category": "其他",
       "homepage": "",
@@ -466,9 +489,9 @@
       "name": "p-e-w/heretic",
       "description": "Training-free language model modification: Remove censorship, suppress slop, reduce sycophancy, and more",
       "language": "Python",
-      "stars": 47157,
+      "stars": 47293,
       "starsApprox": false,
-      "monthlyStars": 6743,
+      "monthlyStars": 6804,
       "tags": [
         "abliteration",
         "anti-censorship",
@@ -484,12 +507,28 @@
       "visuals": []
     },
     {
+      "name": "LadybirdBrowser/ladybird",
+      "description": "Truly independent web browser",
+      "language": "Rust",
+      "stars": 71866,
+      "starsApprox": false,
+      "monthlyStars": 4997,
+      "tags": [
+        "browser",
+        "browser-engine"
+      ],
+      "category": "网页开发",
+      "homepage": "https://ladybird.org",
+      "readmeIntro": "> Ladybird is alpha software, so some websites won’t work, and it will crash sometimes. > When that happens, tell us! You can report a broken site from inside the browser. > After a crash, you can read the crash report and decide whether to send it. > Our [privacy policy](https://ladybird.org/privacy/) has the details. We aim to build a complete, usable brow",
+      "visuals": []
+    },
+    {
       "name": "arjun988/blender-skills",
       "description": "94 specialist Blender skills for Cursor, Claude Code, Kiro & Codex -> MCP-powered production pipeline from blockout to engine export.",
       "language": "TypeScript",
-      "stars": 7819,
+      "stars": 8138,
       "starsApprox": false,
-      "monthlyStars": 4896,
+      "monthlyStars": 4544,
       "tags": [
         "3d-models",
         "agent",
@@ -514,67 +553,6 @@
           "cachedUrl": "./assets/media/51796c0a6010c6b926e9.webp"
         }
       ]
-    },
-    {
-      "name": "EL4CTEO/blender-skills",
-      "description": "Professional Blender 5.3 workflows as Agent Skills for Claude Code, Codex, Gemini CLI, Copilot and Cursor: modeling, UVs, PBR, baking, rigging, animation, export and QA.",
-      "language": "Python",
-      "stars": 5996,
-      "starsApprox": false,
-      "monthlyStars": 4891,
-      "tags": [
-        "3d",
-        "agent-skills",
-        "ai-agents",
-        "blender",
-        "blender-python",
-        "bpy",
-        "claude-code",
-        "claude-skills",
-        "codex",
-        "game-assets",
-        "gemini-cli",
-        "godot",
-        "mcp",
-        "pbr",
-        "rigging",
-        "roblox",
-        "unity",
-        "unreal-engine"
-      ],
-      "category": "AI / Agent",
-      "homepage": "",
-      "readmeIntro": "Give an agent a Blender scene and a measurable goal. It can inspect the scene, change a working copy, render evidence and check what survived export. Start with [blender-core](skills/blender-core/SKILL.md) and load the specialist for the next step. Work on a saved file in the background with Python 3.9+ and Blender. An optional Blender MCP bridge can work in",
-      "visuals": [
-        {
-          "url": "https://raw.githubusercontent.com/EL4CTEO/blender-skills/main/assets/banner.png",
-          "alt": "Blender Agent Skills",
-          "source": "项目 README 配图",
-          "cachedUrl": "./assets/media/6211038846627a276585.webp"
-        },
-        {
-          "url": "https://raw.githubusercontent.com/EL4CTEO/blender-skills/main/docs/comparison/media/preview.jpg",
-          "alt": "Concrete wall: without skills (left) vs with skills (right)",
-          "source": "项目 README 配图",
-          "cachedUrl": "./assets/media/99e5219936ced6b4778c.webp"
-        }
-      ]
-    },
-    {
-      "name": "LadybirdBrowser/ladybird",
-      "description": "Truly independent web browser",
-      "language": "Rust",
-      "stars": 71735,
-      "starsApprox": false,
-      "monthlyStars": 4881,
-      "tags": [
-        "browser",
-        "browser-engine"
-      ],
-      "category": "网页开发",
-      "homepage": "https://ladybird.org",
-      "readmeIntro": "> Ladybird is alpha software, so some websites won’t work, and it will crash sometimes. > When that happens, tell us! You can report a broken site from inside the browser. > After a crash, you can read the crash report and decide whether to send it. > Our [privacy policy](https://ladybird.org/privacy/) has the details. We aim to build a complete, usable brow",
-      "visuals": []
     }
   ]
 }

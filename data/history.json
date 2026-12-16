@@ -1977,5 +1977,96 @@
         "weeklyStars": 412
       }
     ]
+  },
+  {
+    "date": "2026-12-16",
+    "collectedAt": "2026-12-16T01:26:54Z",
+    "repos": [
+      {
+        "name": "stablyai/orca",
+        "stars": 186110,
+        "weeklyStars": 19879
+      },
+      {
+        "name": "hindsightai/hindsight",
+        "stars": 73702,
+        "weeklyStars": 8856
+      },
+      {
+        "name": "magnitudedev/magnitude",
+        "stars": 20547,
+        "weeklyStars": 7804
+      },
+      {
+        "name": "Niko1221/Strata",
+        "stars": 64264,
+        "weeklyStars": 6857
+      },
+      {
+        "name": "DietrichGebert/ponytail",
+        "stars": 213954,
+        "weeklyStars": 6805
+      },
+      {
+        "name": "mksglu/context-mode",
+        "stars": 41203,
+        "weeklyStars": 5826
+      },
+      {
+        "name": "BitterSecurity/Decepticon",
+        "stars": 16107,
+        "weeklyStars": 5745
+      },
+      {
+        "name": "langbot-app/LangBot",
+        "stars": 25057,
+        "weeklyStars": 5036
+      },
+      {
+        "name": "tt-a1i/archify",
+        "stars": 110980,
+        "weeklyStars": 4680
+      },
+      {
+        "name": "PurpleDoubleD/locally-uncensored",
+        "stars": 9383,
+        "weeklyStars": 3996
+      },
+      {
+        "name": "NousResearch/hermes-agent",
+        "stars": 273037,
+        "weeklyStars": 3788
+      },
+      {
+        "name": "koala73/worldmonitor",
+        "stars": 95015,
+        "weeklyStars": 3337
+      },
+      {
+        "name": "RinDig/icm-architect",
+        "stars": 12763,
+        "weeklyStars": 3050
+      },
+      {
+        "name": "jesdga95/basalt",
+        "stars": 7427,
+        "weeklyStars": 2937
+      },
+      {
+        "name": "unslothai/unsloth",
+        "stars": 84224,
+        "weeklyStars": 1846
+      },
+      {
+        "name": "flectar/mail",
+        "stars": 4815,
+        "weeklyStars": 1251
+      },
+      {
+        "name": "forcedotcom/sf-skills",
+        "stars": 1675,
+        "weeklyStars": 446
+      }
+    ]
   }
 ]

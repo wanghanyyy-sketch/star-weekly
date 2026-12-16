@@ -2317,5 +2317,91 @@
         "monthlyStars": 4881
       }
     ]
+  },
+  {
+    "date": "2026-12-16",
+    "collectedAt": "2026-12-16T01:27:05Z",
+    "repos": [
+      {
+        "name": "stablyai/orca",
+        "stars": 186110,
+        "monthlyStars": 60391
+      },
+      {
+        "name": "pingdotgg/t3code",
+        "stars": 101894,
+        "monthlyStars": 41116
+      },
+      {
+        "name": "BaaRai/ARTEX",
+        "stars": 42906,
+        "monthlyStars": 39085
+      },
+      {
+        "name": "elementalsouls/Claude-BugHunter",
+        "stars": 38719,
+        "monthlyStars": 33071
+      },
+      {
+        "name": "obra/superpowers",
+        "stars": 338541,
+        "monthlyStars": 24466
+      },
+      {
+        "name": "mvanhorn/last30days-skill",
+        "stars": 84784,
+        "monthlyStars": 17325
+      },
+      {
+        "name": "HKUDS/CLI-Anything",
+        "stars": 73913,
+        "monthlyStars": 15288
+      },
+      {
+        "name": "anthropics/skills",
+        "stars": 208441,
+        "monthlyStars": 13920
+      },
+      {
+        "name": "VoltAgent/awesome-design-md",
+        "stars": 140997,
+        "monthlyStars": 13667
+      },
+      {
+        "name": "jingyaogong/minimind",
+        "stars": 77098,
+        "monthlyStars": 12099
+      },
+      {
+        "name": "kajisho5/ffmpeg-skill",
+        "stars": 17008,
+        "monthlyStars": 11193
+      },
+      {
+        "name": "google-labs-code/stitch-skills",
+        "stars": 18204,
+        "monthlyStars": 9279
+      },
+      {
+        "name": "cursor/plugins",
+        "stars": 25319,
+        "monthlyStars": 8931
+      },
+      {
+        "name": "p-e-w/heretic",
+        "stars": 47293,
+        "monthlyStars": 6804
+      },
+      {
+        "name": "LadybirdBrowser/ladybird",
+        "stars": 71866,
+        "monthlyStars": 4997
+      },
+      {
+        "name": "arjun988/blender-skills",
+        "stars": 8138,
+        "monthlyStars": 4544
+      }
+    ]
   }
 ]

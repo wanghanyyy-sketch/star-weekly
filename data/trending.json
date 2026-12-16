@@ -1,5 +1,5 @@
 {
-  "collectedAt": "2026-12-15T01:57:52Z",
+  "collectedAt": "2026-12-16T01:26:54Z",
   "source": "https://github.com/trending?since=weekly",
   "sourceOriginal": "https://github.com/trending?since=weekly",
   "mode": "live",
@@ -9,9 +9,9 @@
       "name": "stablyai/orca",
       "description": "Orca lets you run a fleet of bots with your own subscription (e.g. Claude Code, Grok, Agy, Codex). Available on desktop, mobile and remote runtime.",
       "language": "TypeScript",
-      "stars": 183125,
+      "stars": 186110,
       "starsApprox": false,
-      "weeklyStars": 20076,
+      "weeklyStars": 19879,
       "tags": [
         "agent-ide",
         "ai-agents",
@@ -59,38 +59,12 @@
       ]
     },
     {
-      "name": "magnitudedev/magnitude",
-      "description": "Open source inference engine that spreads models across your GPU, RAM, and SSD so they run on everyday Macs and PCs. Works on Apple Silicon, NVIDIA, AMD, Intel, or just a CPU.",
-      "language": "Rust",
-      "stars": 19680,
-      "starsApprox": false,
-      "weeklyStars": 8440,
-      "tags": [],
-      "category": "其他",
-      "homepage": "https://magnitude.dev",
-      "readmeIntro": "Magnitude is an open source inference engine that spreads models across your GPU, RAM, and SSD so they run on everyday Macs and PCs. It works on Apple Silicon, NVIDIA, AMD, Intel, or just a CPU. One click connects it to the agent you already use (Pi, OpenCode, Hermes, Codex, and more). ⭐ Help us reach more developers and grow the Magnitude community. Star th",
-      "visuals": [
-        {
-          "url": "https://raw.githubusercontent.com/magnitudedev/magnitude/main/assets/brand/icon-light.svg",
-          "alt": "Magnitude icon",
-          "source": "项目 README 配图",
-          "cachedUrl": "./assets/media/ddadb25295c748483dd5.webp"
-        },
-        {
-          "url": "https://raw.githubusercontent.com/magnitudedev/magnitude/main/assets/benchmarks/machines-light.svg",
-          "alt": "Decode speed of Qwen 3.8 Flash Next and DeepSeek V4.1 Flash across Mac mini M5 Pro, RTX 3090, DGX Spark, and RTX 5090",
-          "source": "项目 README 配图",
-          "cachedUrl": "./assets/media/735c58804c467c2f35d3.webp"
-        }
-      ]
-    },
-    {
       "name": "hindsightai/hindsight",
       "description": "Hindsight: Agent Memory That Learns",
       "language": "Python",
-      "stars": 73287,
+      "stars": 73702,
       "starsApprox": false,
-      "weeklyStars": 8313,
+      "weeklyStars": 8856,
       "tags": [
         "agentic-ai",
         "agents",
@@ -122,12 +96,38 @@
       ]
     },
     {
+      "name": "magnitudedev/magnitude",
+      "description": "Open source inference engine that spreads models across your GPU, RAM, and SSD so they run on everyday Macs and PCs. Works on Apple Silicon, NVIDIA, AMD, Intel, or just a CPU.",
+      "language": "Rust",
+      "stars": 20547,
+      "starsApprox": false,
+      "weeklyStars": 7804,
+      "tags": [],
+      "category": "其他",
+      "homepage": "https://magnitude.dev",
+      "readmeIntro": "Magnitude is an open source inference engine that spreads models across your GPU, RAM, and SSD so they run on everyday Macs and PCs. It works on Apple Silicon, NVIDIA, AMD, Intel, or just a CPU. One click connects it to the agent you already use (Pi, OpenCode, Hermes, Codex, and more). ⭐ Help us reach more developers and grow the Magnitude community. Star th",
+      "visuals": [
+        {
+          "url": "https://raw.githubusercontent.com/magnitudedev/magnitude/main/assets/brand/icon-light.svg",
+          "alt": "Magnitude icon",
+          "source": "项目 README 配图",
+          "cachedUrl": "./assets/media/ddadb25295c748483dd5.webp"
+        },
+        {
+          "url": "https://raw.githubusercontent.com/magnitudedev/magnitude/main/assets/benchmarks/machines-light.svg",
+          "alt": "Decode speed of Qwen 3.8 Flash Next and DeepSeek V4.1 Flash across Mac mini M5 Pro, RTX 3090, DGX Spark, and RTX 5090",
+          "source": "项目 README 配图",
+          "cachedUrl": "./assets/media/735c58804c467c2f35d3.webp"
+        }
+      ]
+    },
+    {
       "name": "Niko1221/Strata",
       "description": "Big AI models on any consumer hardware: one-click install for Windows / Linux / Mac. Strata inference engine supports all Intel, AMD, Nvidia and Apple hardware.",
       "language": "C++",
-      "stars": 63562,
+      "stars": 64264,
       "starsApprox": false,
-      "weeklyStars": 7858,
+      "weeklyStars": 6857,
       "tags": [],
       "category": "开发工具",
       "homepage": "",
@@ -154,108 +154,44 @@
       ]
     },
     {
-      "name": "tt-a1i/archify",
-      "description": "Turn any idea, plan, or codebase into an interactive diagram or one-page answer: 10 diagram types, Architecture Diagnosis, Story video and PR walkthroughs. An Agent Skill for Claude Code, Codex, Cursor and more.",
+      "name": "DietrichGebert/ponytail",
+      "description": "Makes your AI agent think like the laziest senior dev in the room. The best code is the code you never wrote.",
       "language": "JavaScript",
-      "stars": 110373,
+      "stars": 213954,
       "starsApprox": false,
-      "weeklyStars": 5274,
+      "weeklyStars": 6805,
       "tags": [
         "agent-skills",
         "ai-agents",
-        "architecture-diagram",
+        "claude",
         "claude-code",
-        "claude-skills",
-        "code-analysis",
-        "codex",
-        "coding-agents",
-        "deepseek-harness",
+        "claude-code-plugin",
+        "cursor-rules",
         "developer-tools",
-        "diagrams",
-        "diagrams-as-code",
-        "dsh-plugin",
-        "flowchart",
         "llm",
-        "mermaid",
-        "opencode",
-        "software-architecture",
-        "system-design",
-        "visualization"
+        "prompt-engineering",
+        "yagni"
       ],
       "category": "AI / Agent",
-      "homepage": "https://archify.si",
-      "readmeIntro": "https://github.com/user-attachments/assets/6a0d6637-e3af-43af-a733-4b4b53da0542 Works with Cursor, Claude Code, Codex CLI, and OpenCode. See installation options below for additional integrations. Install Archify for me by reading https://raw.githubusercontent.com/tt-a1i/archify/main/llms.txt Use Archify to diagram a web request: Browser calls the API, the A",
+      "homepage": "https://ponytail.dev",
+      "readmeIntro": "You know him. Long ponytail. Oval glasses. Has been at the company longer than the version control. You show him fifty lines; he looks at them, says nothing, and replaces them with one. Two things the chart does not show: in a blind comparison, Ponytail 5's replies beat the previous Ponytail's 110 to 67. And on the six security tasks (SQL injection, path tra",
       "visuals": [
         {
-          "url": "https://raw.githubusercontent.com/tt-a1i/archify/main/docs/assets/archify-lockup-light.svg",
-          "alt": "Archify",
-          "source": "项目 README 配图",
-          "cachedUrl": "./assets/media/99e9f2fe4e1dba3f229f.webp"
+          "url": "https://raw.githubusercontent.com/DietrichGebert/ponytail/main/assets/logo.png",
+          "alt": "Ponytail, the lazy senior dev",
+          "source": "项目 README 配图"
         },
         {
-          "url": "https://raw.githubusercontent.com/tt-a1i/archify/main/docs/assets/archify-readme-hero.png",
-          "alt": "Archify — interactive diagrams",
+          "url": "https://raw.githubusercontent.com/DietrichGebert/ponytail/main/assets/stories-banner.png",
+          "alt": "Using Ponytail at work? Tell us your story",
           "source": "项目 README 配图",
-          "cachedUrl": "./assets/media/539ba175c23980d83748.webp"
+          "cachedUrl": "./assets/media/41f2c58fff0ff0421e18.webp"
         },
         {
-          "url": "https://raw.githubusercontent.com/tt-a1i/archify/main/docs/assets/sponsors/Devin_Primary_Logo.svg",
-          "alt": "Devin",
+          "url": "https://raw.githubusercontent.com/DietrichGebert/ponytail/main/assets/v5/hero.jpg",
+          "alt": "Ponytail 5, rebuilt from the ground up: -53% code, -41% time, -26% cost, -45% tokens. And yet 98% of risky logic ships with a test",
           "source": "项目 README 配图",
-          "cachedUrl": "./assets/media/d6b918caa58c0f07b33a.webp"
-        }
-      ]
-    },
-    {
-      "name": "langbot-app/LangBot",
-      "description": "AI agents that work in your chats - 让 AI 在对话里干活 / Workflow、Agent、Knowledge、Plugins / Bots for Discord / Slack / LINE / Telegram / WeChat(企业微信, 企微智能机器人, 公众号) / 飞书 / 钉钉 / QQ / WhatsApp / Matrix e.g. Integrated with ChatGPT(GPT), DeepSeek, Dify, n8n, Langflow, Coze, Claude, Gemini, GLM, Ollama, SiliconFlow, Kimi, openclaw / hermes agent, Multica",
-      "language": "Python",
-      "stars": 24779,
-      "starsApprox": false,
-      "weeklyStars": 5089,
-      "tags": [
-        "agent",
-        "coze",
-        "deepseek",
-        "dify",
-        "dingtalk",
-        "discord",
-        "feishu",
-        "kook",
-        "langbot",
-        "lark",
-        "line",
-        "llm",
-        "n8n",
-        "ollama",
-        "openai",
-        "plugins",
-        "qq",
-        "rag",
-        "telegram",
-        "wechat"
-      ],
-      "category": "AI / Agent",
-      "homepage": "https://space.langbot.app/cloud",
-      "readmeIntro": "English / [简体中文](READMECN.md) / [繁體中文](READMETW.md) / [日本語](READMEJP.md) / [Español](READMEES.md) / [Français](READMEFR.md) / [한국어](READMEKO.md) / [Русский](READMERU.md) / [Tiếng Việt](READMEVI.md) / [Türkçe](READMETR.md) / [Português](READMEPT.md) Getting started takes three steps: pick a chat app, choose an AI, and send a test message. No code to write and",
-      "visuals": [
-        {
-          "url": "https://raw.githubusercontent.com/langbot-app/LangBot/master/res/logo-blue.png",
-          "alt": "LangBot",
-          "source": "项目 README 配图",
-          "cachedUrl": "./assets/media/c28eaca72d5de8274940.webp"
-        },
-        {
-          "url": "https://raw.githubusercontent.com/langbot-app/LangBot/master/res/langbot-overview.png",
-          "alt": "LangBot web dashboard showing the workflow editor, live debug chat, monitoring, and model settings",
-          "source": "项目 README 配图",
-          "cachedUrl": "./assets/media/ef846b0b47a9a8fa6890.webp"
-        },
-        {
-          "url": "https://raw.githubusercontent.com/langbot-app/LangBot/master/res/langbot-desktop.png",
-          "alt": "LangBot Desktop launcher next to the LangBot quick start window",
-          "source": "项目 README 配图",
-          "cachedUrl": "./assets/media/37a1d8311b5e97bc6471.webp"
+          "cachedUrl": "./assets/media/f2494c889c71a78aad78.webp"
         }
       ]
     },
@@ -263,9 +199,9 @@
       "name": "mksglu/context-mode",
       "description": "Free, local plugin that keeps tool output out of your coding agent's context window. Sandbox and SQLite FTS5 search, 99% fewer bytes in context. Works with Claude Code, Codex, Pi, OMP, OpenCode, Gemini CLI, Copilot CLI and 4 more agents. Zero telemetry.",
       "language": "JavaScript",
-      "stars": 40363,
+      "stars": 41203,
       "starsApprox": false,
-      "weeklyStars": 4998,
+      "weeklyStars": 5826,
       "tags": [
         "antigravity",
         "claude",
@@ -316,9 +252,9 @@
       "name": "BitterSecurity/Decepticon",
       "description": "Autonomous Hacking Agent for Red Team",
       "language": "Python",
-      "stars": 14014,
+      "stars": 16107,
       "starsApprox": false,
-      "weeklyStars": 4770,
+      "weeklyStars": 5745,
       "tags": [
         "agent",
         "ai",
@@ -358,25 +294,118 @@
       ]
     },
     {
-      "name": "RinDig/icm-architect",
-      "description": "Agent skill: design any process, idea, or problem into an ICM workspace (folder structure as agent architecture), or restructure an existing folder into one",
+      "name": "langbot-app/LangBot",
+      "description": "AI agents that work in your chats - 让 AI 在对话里干活 / Workflow、Agent、Knowledge、Plugins / Bots for Discord / Slack / LINE / Telegram / WeChat(企业微信, 企微智能机器人, 公众号) / 飞书 / 钉钉 / QQ / WhatsApp / Matrix e.g. Integrated with ChatGPT(GPT), DeepSeek, Dify, n8n, Langflow, Coze, Claude, Gemini, GLM, Ollama, SiliconFlow, Kimi, openclaw / hermes agent, Multica",
       "language": "Python",
-      "stars": 12420,
+      "stars": 25057,
       "starsApprox": false,
-      "weeklyStars": 4326,
-      "tags": [],
+      "weeklyStars": 5036,
+      "tags": [
+        "agent",
+        "coze",
+        "deepseek",
+        "dify",
+        "dingtalk",
+        "discord",
+        "feishu",
+        "kook",
+        "langbot",
+        "lark",
+        "line",
+        "llm",
+        "n8n",
+        "ollama",
+        "openai",
+        "plugins",
+        "qq",
+        "rag",
+        "telegram",
+        "wechat"
+      ],
       "category": "AI / Agent",
-      "homepage": "",
-      "readmeIntro": "An agent skill that designs any process, idea, or problem into an ICM workspace (folder structure as agent architecture), or restructures an existing folder, repo, or vault into one. It follows the open [Agent Skills](https://agentskills.io) format, so it works in any agent that reads SKILL.md (Codex, Gemini CLI, Hermes Agent, Claude Code, Cursor, GitHub Cop",
-      "visuals": []
+      "homepage": "https://space.langbot.app/cloud",
+      "readmeIntro": "English / [简体中文](READMECN.md) / [繁體中文](READMETW.md) / [日本語](READMEJP.md) / [Español](READMEES.md) / [Français](READMEFR.md) / [한국어](READMEKO.md) / [Русский](READMERU.md) / [Tiếng Việt](READMEVI.md) / [Türkçe](READMETR.md) / [Português](READMEPT.md) Getting started takes three steps: pick a chat app, choose an AI, and send a test message. No code to write and",
+      "visuals": [
+        {
+          "url": "https://raw.githubusercontent.com/langbot-app/LangBot/master/res/logo-blue.png",
+          "alt": "LangBot",
+          "source": "项目 README 配图",
+          "cachedUrl": "./assets/media/c28eaca72d5de8274940.webp"
+        },
+        {
+          "url": "https://raw.githubusercontent.com/langbot-app/LangBot/master/res/langbot-overview.png",
+          "alt": "LangBot web dashboard showing the workflow editor, live debug chat, monitoring, and model settings",
+          "source": "项目 README 配图",
+          "cachedUrl": "./assets/media/ef846b0b47a9a8fa6890.webp"
+        },
+        {
+          "url": "https://raw.githubusercontent.com/langbot-app/LangBot/master/res/langbot-desktop.png",
+          "alt": "LangBot Desktop launcher next to the LangBot quick start window",
+          "source": "项目 README 配图",
+          "cachedUrl": "./assets/media/37a1d8311b5e97bc6471.webp"
+        }
+      ]
+    },
+    {
+      "name": "tt-a1i/archify",
+      "description": "Turn any idea, plan, or codebase into an interactive diagram or one-page answer: 10 diagram types, Architecture Diagnosis, Story video and PR walkthroughs. An Agent Skill for Claude Code, Codex, Cursor and more.",
+      "language": "JavaScript",
+      "stars": 110980,
+      "starsApprox": false,
+      "weeklyStars": 4680,
+      "tags": [
+        "agent-skills",
+        "ai-agents",
+        "architecture-diagram",
+        "claude-code",
+        "claude-skills",
+        "code-analysis",
+        "codex",
+        "coding-agents",
+        "deepseek-harness",
+        "developer-tools",
+        "diagrams",
+        "diagrams-as-code",
+        "dsh-plugin",
+        "flowchart",
+        "llm",
+        "mermaid",
+        "opencode",
+        "software-architecture",
+        "system-design",
+        "visualization"
+      ],
+      "category": "AI / Agent",
+      "homepage": "https://archify.si",
+      "readmeIntro": "https://github.com/user-attachments/assets/6a0d6637-e3af-43af-a733-4b4b53da0542 Works with Cursor, Claude Code, Codex CLI, and OpenCode. See installation options below for additional integrations. Install Archify for me by reading https://raw.githubusercontent.com/tt-a1i/archify/main/llms.txt Use Archify to diagram a web request: Browser calls the API, the A",
+      "visuals": [
+        {
+          "url": "https://raw.githubusercontent.com/tt-a1i/archify/main/docs/assets/archify-lockup-light.svg",
+          "alt": "Archify",
+          "source": "项目 README 配图",
+          "cachedUrl": "./assets/media/99e9f2fe4e1dba3f229f.webp"
+        },
+        {
+          "url": "https://raw.githubusercontent.com/tt-a1i/archify/main/docs/assets/archify-readme-hero.png",
+          "alt": "Archify — interactive diagrams",
+          "source": "项目 README 配图",
+          "cachedUrl": "./assets/media/539ba175c23980d83748.webp"
+        },
+        {
+          "url": "https://raw.githubusercontent.com/tt-a1i/archify/main/docs/assets/sponsors/Devin_Primary_Logo.svg",
+          "alt": "Devin",
+          "source": "项目 README 配图",
+          "cachedUrl": "./assets/media/d6b918caa58c0f07b33a.webp"
+        }
+      ]
     },
     {
       "name": "PurpleDoubleD/locally-uncensored",
       "description": "The all-in-one local AI studio for your desktop: chat, image and video generation and a coding agent in one free, open source app. Windows and Linux. No Docker, no terminal, no cloud required.",
       "language": "TypeScript",
-      "stars": 9079,
+      "stars": 9383,
       "starsApprox": false,
-      "weeklyStars": 3737,
+      "weeklyStars": 3996,
       "tags": [
         "agent",
         "ai-chat",
@@ -424,55 +453,99 @@
       ]
     },
     {
-      "name": "thesysdev/openui",
-      "description": "The Open Standard for Generative UI",
-      "language": "TypeScript",
-      "stars": 23727,
+      "name": "NousResearch/hermes-agent",
+      "description": "The agent that grows with you",
+      "language": "Python",
+      "stars": 273037,
       "starsApprox": false,
-      "weeklyStars": 3628,
+      "weeklyStars": 3788,
       "tags": [
-        "ag-ui",
-        "agent",
-        "agents",
         "ai",
-        "generative-ui",
-        "javascript",
-        "langchain",
+        "ai-agent",
+        "ai-agents",
+        "anthropic",
+        "chatgpt",
+        "claude",
+        "claude-code",
+        "codex",
+        "hermes",
+        "hermes-agent",
         "llm",
-        "mastra",
-        "react"
+        "nous-research",
+        "openai"
       ],
-      "category": "网页开发",
-      "homepage": "https://www.openui.com",
-      "readmeIntro": "alt=\"Burn The Chat. Join the OpenUI Buildathon.\" alt=\"OpenUI - The Open Standard for Generative UI\" OpenUI is a full-stack, framework-agnostic Generative UI framework built around a compact, streaming-first language. A framework-agnostic core powers first-party runtimes for React, Vue, Svelte, Angular, SwiftUI, and Jetpack Compose, and @openuidev/channels re",
+      "category": "AI / Agent",
+      "homepage": "https://hermesagent.com",
+      "readmeIntro": "Use any model you want — [Nous Portal](https://portal.nousresearch.com), OpenRouter, OpenAI, your own endpoint, and [many others](https://hermes-agent.nousresearch.com/docs/integrations/providers). Switch with hermes model — no code changes, no lock-in. curl -fsSL https://hermes-agent.nousresearch.com/install.sh | bash > Heads up: Native Windows runs Hermes ",
       "visuals": [
         {
-          "url": "https://raw.githubusercontent.com/thesysdev/openui/main/assets/burn-the-chat-strip.png",
-          "alt": "Burn The Chat. Join the OpenUI Buildathon.",
+          "url": "https://raw.githubusercontent.com/NousResearch/hermes-agent/main/assets/banner.png",
+          "alt": "Hermes Agent",
           "source": "项目 README 配图",
-          "cachedUrl": "./assets/media/c473f998d37b50df4a33.webp"
-        },
-        {
-          "url": "https://raw.githubusercontent.com/thesysdev/openui/main/assets/banner.png",
-          "alt": "OpenUI - The Open Standard for Generative UI",
-          "source": "项目 README 配图",
-          "cachedUrl": "./assets/media/2a9ac4d9afba71e8e943.webp"
-        },
-        {
-          "url": "https://raw.githubusercontent.com/thesysdev/openui/main/assets/demo.gif",
-          "alt": "OpenUI Demo",
-          "source": "项目 README 配图",
-          "cachedUrl": "./assets/media/1cda11de6d5d4fa3b413.webp"
+          "cachedUrl": "./assets/media/166d1bec3ab944d9627a.webp"
         }
       ]
+    },
+    {
+      "name": "koala73/worldmonitor",
+      "description": "Open-source real-time global intelligence dashboard, REST API, and MCP server — live geopolitics, conflicts, shipping chokepoints, markets, and country risk.",
+      "language": "TypeScript",
+      "stars": 95015,
+      "starsApprox": false,
+      "weeklyStars": 3337,
+      "tags": [
+        "agent",
+        "ai",
+        "dashboard",
+        "gemini-cli-extension",
+        "geopolitics",
+        "mcp",
+        "mcp-server",
+        "monitoring",
+        "news",
+        "opensource",
+        "osint",
+        "palantir",
+        "situation"
+      ],
+      "category": "AI / Agent",
+      "homepage": "https://www.worldmonitor.app",
+      "readmeIntro": "Curated news & OSINT feeds from attributed global providers, live conflict, maritime, aviation, market, cyber, and climate layers — one live map. — AI analyst, scheduled digests & alerts, higher MCP limits, from $39.99/mo. &nbsp;·&nbsp; Prefer your own infrastructure? [Self-host it](#quick-start) — AGPL-3.0, $0. World Monitor is open source (AGPL-3.0) and th",
+      "visuals": [
+        {
+          "url": "https://raw.githubusercontent.com/koala73/worldmonitor/main/docs/images/worldmonitor-7-mar-2026.jpg",
+          "alt": "World Monitor Dashboard",
+          "source": "项目 README 配图",
+          "cachedUrl": "./assets/media/9106b9a8a7dd15a9a584.webp"
+        },
+        {
+          "url": "https://raw.githubusercontent.com/koala73/worldmonitor/main/docs/images/tui/overview.webp",
+          "alt": "World Monitor terminal dashboard",
+          "source": "项目 README 配图",
+          "cachedUrl": "./assets/media/121c2ffcdabdd76987a1.webp"
+        }
+      ]
+    },
+    {
+      "name": "RinDig/icm-architect",
+      "description": "Agent skill: design any process, idea, or problem into an ICM workspace (folder structure as agent architecture), or restructure an existing folder into one",
+      "language": "Python",
+      "stars": 12763,
+      "starsApprox": false,
+      "weeklyStars": 3050,
+      "tags": [],
+      "category": "AI / Agent",
+      "homepage": "",
+      "readmeIntro": "An agent skill that designs any process, idea, or problem into an ICM workspace (folder structure as agent architecture), or restructures an existing folder, repo, or vault into one. It follows the open [Agent Skills](https://agentskills.io) format, so it works in any agent that reads SKILL.md (Codex, Gemini CLI, Hermes Agent, Claude Code, Cursor, GitHub Cop",
+      "visuals": []
     },
     {
       "name": "jesdga95/basalt",
       "description": "Local inference engine optimized for NVIDIA Blackwell",
       "language": "C++",
-      "stars": 7128,
+      "stars": 7427,
       "starsApprox": false,
-      "weeklyStars": 3262,
+      "weeklyStars": 2937,
       "tags": [],
       "category": "其他",
       "homepage": "https://basaltllm.com",
@@ -499,102 +572,12 @@
       ]
     },
     {
-      "name": "koala73/worldmonitor",
-      "description": "Open-source real-time global intelligence dashboard, REST API, and MCP server — live geopolitics, conflicts, shipping chokepoints, markets, and country risk.",
-      "language": "TypeScript",
-      "stars": 94783,
-      "starsApprox": false,
-      "weeklyStars": 3140,
-      "tags": [
-        "agent",
-        "ai",
-        "dashboard",
-        "gemini-cli-extension",
-        "geopolitics",
-        "mcp",
-        "mcp-server",
-        "monitoring",
-        "news",
-        "opensource",
-        "osint",
-        "palantir",
-        "situation"
-      ],
-      "category": "AI / Agent",
-      "homepage": "https://www.worldmonitor.app",
-      "readmeIntro": "The World Monitor name and wordmark identify the official site at [www.worldmonitor.app](https://www.worldmonitor.app), so please don't present a fork as the official site. The terminal dashboard runs the same live data in your shell: world map, news, markets, conflict, military flights, cyber, climate, prediction markets and live TV, with mouse support and ",
-      "visuals": [
-        {
-          "url": "https://raw.githubusercontent.com/koala73/worldmonitor/main/docs/images/worldmonitor-7-mar-2026.jpg",
-          "alt": "World Monitor Dashboard",
-          "source": "项目 README 配图",
-          "cachedUrl": "./assets/media/9106b9a8a7dd15a9a584.webp"
-        },
-        {
-          "url": "https://raw.githubusercontent.com/koala73/worldmonitor/main/docs/images/tui/overview.webp",
-          "alt": "World Monitor terminal dashboard",
-          "source": "项目 README 配图",
-          "cachedUrl": "./assets/media/121c2ffcdabdd76987a1.webp"
-        }
-      ]
-    },
-    {
-      "name": "ethanplusai/sellbird",
-      "description": "Sellbird (formerly Harvey): the open-source outreach platform that runs on your Claude or ChatGPT plan. Finds companies and decision makers, verifies emails, writes personal cold email, sends it and handles the replies.",
-      "language": "Python",
-      "stars": 11298,
-      "starsApprox": false,
-      "weeklyStars": 2250,
-      "tags": [
-        "ai-agent",
-        "autonomous-agent",
-        "claude",
-        "claude-code",
-        "codex",
-        "cold-email",
-        "email-verification",
-        "grok",
-        "grok-bot",
-        "harvey",
-        "lead-generation",
-        "outreach",
-        "prospecting",
-        "python",
-        "sales-agent",
-        "sales-automation",
-        "sellbird"
-      ],
-      "category": "AI / Agent",
-      "homepage": "https://sellbird.ai",
-      "readmeIntro": "Sellbird finds companies that need what you sell, finds the person who decides, checks their email address, writes each one a personal cold email, sends it and handles the replies. It runs on your own machine, and by default nothing goes out until you approve it. > [Harvey is now Sellbird.](https://sellbird.ai/harvey/) Same project, same history, new name. A",
-      "visuals": [
-        {
-          "url": "https://raw.githubusercontent.com/ethanplusai/sellbird/main/docs/brand/sellbird-wordmark.svg",
-          "alt": "Sellbird",
-          "source": "项目 README 配图",
-          "cachedUrl": "./assets/media/3bfad26c919dfc804be6.webp"
-        },
-        {
-          "url": "https://raw.githubusercontent.com/ethanplusai/sellbird/main/docs/screenshots/in-claude-light.png",
-          "alt": "Claude desktop: you ask \"What needs me today?\", Claude answers with Sellbird's Today card (people found, emails sent, conversation",
-          "source": "项目 README 配图",
-          "cachedUrl": "./assets/media/ba25adc47f5aceaa2f63.webp"
-        },
-        {
-          "url": "https://raw.githubusercontent.com/ethanplusai/sellbird/main/docs/screenshots/in-codex-light.png",
-          "alt": "Codex: you ask how the Lakewood campaign is doing, Codex answers with Sellbird's campaign card (sent, replied, meetings, one email",
-          "source": "项目 README 配图",
-          "cachedUrl": "./assets/media/90ac88262b9e60cc5426.webp"
-        }
-      ]
-    },
-    {
       "name": "unslothai/unsloth",
-      "description": "Local UI to run and train LLMs and diffusion models. Supports GGUF, MLX, Qwen4, DeepSeek-V4.1, MiniMax-H3, Gemma 4, FLUX and more.",
+      "description": "Local UI to run and train LLMs and diffusion models fast. Supports GGUF, MLX, Qwen4, DeepSeek-V4.1, MiniMax-H3, Gemma 4, FLUX and more.",
       "language": "Python",
-      "stars": 84041,
+      "stars": 84224,
       "starsApprox": false,
-      "weeklyStars": 2133,
+      "weeklyStars": 1846,
       "tags": [
         "agent",
         "ai",
@@ -642,55 +625,55 @@
       ]
     },
     {
-      "name": "andrewyng/openworker",
-      "description": "",
-      "language": "Python",
-      "stars": 23582,
+      "name": "flectar/mail",
+      "description": "Built from the ground up for speed. Flectar Mail delivers native performance, instant startup, and about 20 MB of private memory at idle.",
+      "language": "Rust",
+      "stars": 4815,
       "starsApprox": false,
-      "weeklyStars": 1799,
-      "tags": [],
+      "weeklyStars": 1251,
+      "tags": [
+        "android",
+        "caldav",
+        "calendar",
+        "contacts",
+        "cross-platform",
+        "desktop-app",
+        "email",
+        "email-client",
+        "groupware",
+        "imap",
+        "ios",
+        "jmap",
+        "lightweight",
+        "linux",
+        "macos",
+        "mail-client",
+        "rust",
+        "slint",
+        "smtp",
+        "windows"
+      ],
       "category": "其他",
-      "homepage": "http://openworker.com",
-      "readmeIntro": "Use the OpenWorker Desktop App to research, write, review code, and carry out tasks across the tools you already use. Or build your own agentic desktop and web apps with the OpenWorker harness SDK. Bring your choice of cloud or local models. Set permissions for your agents and decide which actions need your approval. > This README mainly covers the OpenWorke",
+      "homepage": "http://flectar.com/mail/",
+      "readmeIntro": "Flectar Mail is a lightweight, native home for your email, calendars, and contacts. It is engineered to open instantly, stay responsive, and use a fraction of the memory of a typical web-based mail client. Measured on Linux with one IMAP account (860 messages), the inbox open and an HTML newsletter displayed, 60 seconds after launch, with the default CPU ren",
       "visuals": [
         {
-          "url": "https://raw.githubusercontent.com/andrewyng/openworker/main/docs/assets/how-it-works.png",
-          "alt": "How the OpenWorker Desktop App works",
+          "url": "https://raw.githubusercontent.com/flectar/mail/main/resources/app-icon/flectar-mail-masked.png",
+          "alt": "Flectar Mail logo",
           "source": "项目 README 配图",
-          "cachedUrl": "./assets/media/3a2e9880ec49cb9252e5.webp"
+          "cachedUrl": "./assets/media/55f8a1312e3a576a9bcb.webp"
         },
         {
-          "url": "https://raw.githubusercontent.com/andrewyng/openworker/main/docs/assets/first-task.svg",
-          "alt": "Example workflow: meeting notes become a brief after you review the proposed write",
+          "url": "https://raw.githubusercontent.com/flectar/mail/main/resources/screenshots/desktop-light.png",
+          "alt": "Flectar Mail on macOS showing the unified inbox and message view",
           "source": "项目 README 配图",
-          "cachedUrl": "./assets/media/7dec9a5c347749443874.webp"
-        }
-      ]
-    },
-    {
-      "name": "xtool-org/xtool",
-      "description": "Cross-platform Xcode replacement. Build and deploy iOS apps with SwiftPM on Linux, Windows, macOS.",
-      "language": "Swift",
-      "stars": 18276,
-      "starsApprox": false,
-      "weeklyStars": 1687,
-      "tags": [
-        "ios",
-        "linux",
-        "swift",
-        "swift-package-manager",
-        "windows",
-        "xcode"
-      ],
-      "category": "开发工具",
-      "homepage": "https://xtool.sh",
-      "readmeIntro": "Cross-platform Xcode replacement. Build and deploy iOS apps with SwiftPM on Linux, Windows, and macOS. > xtool 2.0 is now in beta, with support for hot reloading, building Xcode projects, and compiling macOS apps! Feedback welcome. See [#449](https://github.com/xtool-org/xtool/pull/449) for details. xtool is a cross-platform (Linux/WSL/macOS) tool that repli",
-      "visuals": [
+          "cachedUrl": "./assets/media/0f7a630fc4c517e826e9.webp"
+        },
         {
-          "url": "https://raw.githubusercontent.com/xtool-org/xtool/main/Documentation/xtool.docc/Resources/Cover.png",
-          "alt": "A screenshot of xtool being invoked from VSCode",
+          "url": "https://raw.githubusercontent.com/flectar/mail/main/resources/screenshots/desktop-minimal-light.png",
+          "alt": "Flectar Mail minimal desktop workspace",
           "source": "项目 README 配图",
-          "cachedUrl": "./assets/media/12acf97deb6accc983ca.webp"
+          "cachedUrl": "./assets/media/8e6567a97cc314bc94cb.webp"
         }
       ]
     },
@@ -698,9 +681,9 @@
       "name": "forcedotcom/sf-skills",
       "description": "Salesforce's curated collection of agent skills for building applications. Optimized for Agentforce Vibes, compatible with all AI tools.",
       "language": "Python",
-      "stars": 1640,
+      "stars": 1675,
       "starsApprox": false,
-      "weeklyStars": 412,
+      "weeklyStars": 446,
       "tags": [],
       "category": "AI / Agent",
       "homepage": "",
