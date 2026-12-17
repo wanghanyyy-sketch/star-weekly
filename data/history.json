@@ -2068,5 +2068,101 @@
         "weeklyStars": 446
       }
     ]
+  },
+  {
+    "date": "2026-12-17",
+    "collectedAt": "2026-12-17T01:15:03Z",
+    "repos": [
+      {
+        "name": "stablyai/orca",
+        "stars": 188926,
+        "weeklyStars": 19863
+      },
+      {
+        "name": "twobirdsfly/Hentai-Park",
+        "stars": 18585,
+        "weeklyStars": 12710
+      },
+      {
+        "name": "hindsightai/hindsight",
+        "stars": 74045,
+        "weeklyStars": 7890
+      },
+      {
+        "name": "BitterSecurity/Decepticon",
+        "stars": 17965,
+        "weeklyStars": 7756
+      },
+      {
+        "name": "DietrichGebert/ponytail",
+        "stars": 214740,
+        "weeklyStars": 7014
+      },
+      {
+        "name": "magnitudedev/magnitude",
+        "stars": 21233,
+        "weeklyStars": 6972
+      },
+      {
+        "name": "mksglu/context-mode",
+        "stars": 41769,
+        "weeklyStars": 6499
+      },
+      {
+        "name": "langbot-app/LangBot",
+        "stars": 25307,
+        "weeklyStars": 5035
+      },
+      {
+        "name": "NousResearch/hermes-agent",
+        "stars": 273553,
+        "weeklyStars": 4237
+      },
+      {
+        "name": "PurpleDoubleD/locally-uncensored",
+        "stars": 9631,
+        "weeklyStars": 3813
+      },
+      {
+        "name": "koala73/worldmonitor",
+        "stars": 95222,
+        "weeklyStars": 3507
+      },
+      {
+        "name": "jesdga95/basalt",
+        "stars": 7723,
+        "weeklyStars": 2714
+      },
+      {
+        "name": "RinDig/icm-architect",
+        "stars": 13035,
+        "weeklyStars": 2534
+      },
+      {
+        "name": "KKKKhazix/khazix-skills",
+        "stars": 23968,
+        "weeklyStars": 1082
+      },
+      {
+        "name": "MiniMax-AI/minimax-code",
+        "stars": 3691,
+        "weeklyStars": 1071
+      },
+      {
+        "name": "openai/plugins",
+        "stars": 10103,
+        "weeklyStars": 907
+      },
+      {
+        "name": "ArnasDon/wacrm",
+        "stars": 4920,
+        "weeklyStars": 906
+      },
+      {
+        "name": "forcedotcom/sf-skills",
+        "stars": 1723,
+        "weeklyStars": 483
+      }
+    ]
   }
 ]

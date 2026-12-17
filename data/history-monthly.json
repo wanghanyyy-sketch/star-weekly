@@ -2403,5 +2403,96 @@
         "monthlyStars": 4544
       }
     ]
+  },
+  {
+    "date": "2026-12-17",
+    "collectedAt": "2026-12-17T01:15:14Z",
+    "repos": [
+      {
+        "name": "stablyai/orca",
+        "stars": 188928,
+        "monthlyStars": 62548
+      },
+      {
+        "name": "pingdotgg/t3code",
+        "stars": 102980,
+        "monthlyStars": 41063
+      },
+      {
+        "name": "BaaRai/ARTEX",
+        "stars": 44074,
+        "monthlyStars": 39545
+      },
+      {
+        "name": "elementalsouls/Claude-BugHunter",
+        "stars": 38999,
+        "monthlyStars": 32234
+      },
+      {
+        "name": "obra/superpowers",
+        "stars": 339217,
+        "monthlyStars": 24808
+      },
+      {
+        "name": "mvanhorn/last30days-skill",
+        "stars": 85085,
+        "monthlyStars": 17534
+      },
+      {
+        "name": "HKUDS/CLI-Anything",
+        "stars": 74155,
+        "monthlyStars": 15566
+      },
+      {
+        "name": "VoltAgent/awesome-design-md",
+        "stars": 141534,
+        "monthlyStars": 14076
+      },
+      {
+        "name": "anthropics/skills",
+        "stars": 208749,
+        "monthlyStars": 13539
+      },
+      {
+        "name": "jingyaogong/minimind",
+        "stars": 77219,
+        "monthlyStars": 12011
+      },
+      {
+        "name": "kajisho5/ffmpeg-skill",
+        "stars": 17244,
+        "monthlyStars": 11066
+      },
+      {
+        "name": "cursor/plugins",
+        "stars": 25660,
+        "monthlyStars": 9125
+      },
+      {
+        "name": "google-labs-code/stitch-skills",
+        "stars": 18273,
+        "monthlyStars": 8828
+      },
+      {
+        "name": "p-e-w/heretic",
+        "stars": 47417,
+        "monthlyStars": 6845
+      },
+      {
+        "name": "Tencent/LoopForge",
+        "stars": 6780,
+        "monthlyStars": 5349
+      },
+      {
+        "name": "LadybirdBrowser/ladybird",
+        "stars": 71985,
+        "monthlyStars": 5135
+      },
+      {
+        "name": "MengTo/Skills",
+        "stars": 10660,
+        "monthlyStars": 2955
+      }
+    ]
   }
 ]
