@@ -2164,5 +2164,86 @@
         "weeklyStars": 483
       }
     ]
+  },
+  {
+    "date": "2026-12-18",
+    "collectedAt": "2026-12-18T01:13:24Z",
+    "repos": [
+      {
+        "name": "twobirdsfly/Hentai-Park",
+        "stars": 19256,
+        "weeklyStars": 13305
+      },
+      {
+        "name": "BitterSecurity/Decepticon",
+        "stars": 19195,
+        "weeklyStars": 8324
+      },
+      {
+        "name": "DietrichGebert/ponytail",
+        "stars": 215429,
+        "weeklyStars": 7133
+      },
+      {
+        "name": "mksglu/context-mode",
+        "stars": 42137,
+        "weeklyStars": 6461
+      },
+      {
+        "name": "hindsightai/hindsight",
+        "stars": 74543,
+        "weeklyStars": 6103
+      },
+      {
+        "name": "magnitudedev/magnitude",
+        "stars": 21787,
+        "weeklyStars": 5835
+      },
+      {
+        "name": "langbot-app/LangBot",
+        "stars": 25592,
+        "weeklyStars": 4378
+      },
+      {
+        "name": "NousResearch/hermes-agent",
+        "stars": 273946,
+        "weeklyStars": 4257
+      },
+      {
+        "name": "koala73/worldmonitor",
+        "stars": 95424,
+        "weeklyStars": 3418
+      },
+      {
+        "name": "jesdga95/basalt",
+        "stars": 8033,
+        "weeklyStars": 2461
+      },
+      {
+        "name": "shanraisshan/claude-code-best-practice",
+        "stars": 72525,
+        "weeklyStars": 2256
+      },
+      {
+        "name": "openai/plugins",
+        "stars": 11259,
+        "weeklyStars": 2209
+      },
+      {
+        "name": "KKKKhazix/khazix-skills",
+        "stars": 24107,
+        "weeklyStars": 952
+      },
+      {
+        "name": "MiniMax-AI/minimax-code",
+        "stars": 3765,
+        "weeklyStars": 940
+      },
+      {
+        "name": "forcedotcom/sf-skills",
+        "stars": 1758,
+        "weeklyStars": 506
+      }
+    ]
   }
 ]

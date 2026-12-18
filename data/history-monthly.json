@@ -2494,5 +2494,96 @@
         "monthlyStars": 2955
       }
     ]
+  },
+  {
+    "date": "2026-12-18",
+    "collectedAt": "2026-12-18T01:13:34Z",
+    "repos": [
+      {
+        "name": "stablyai/orca",
+        "stars": 191930,
+        "monthlyStars": 64558
+      },
+      {
+        "name": "pingdotgg/t3code",
+        "stars": 104003,
+        "monthlyStars": 40810
+      },
+      {
+        "name": "BaaRai/ARTEX",
+        "stars": 45145,
+        "monthlyStars": 39703
+      },
+      {
+        "name": "elementalsouls/Claude-BugHunter",
+        "stars": 39230,
+        "monthlyStars": 31430
+      },
+      {
+        "name": "obra/superpowers",
+        "stars": 339794,
+        "monthlyStars": 23443
+      },
+      {
+        "name": "mvanhorn/last30days-skill",
+        "stars": 85381,
+        "monthlyStars": 17109
+      },
+      {
+        "name": "HKUDS/CLI-Anything",
+        "stars": 74409,
+        "monthlyStars": 15649
+      },
+      {
+        "name": "VoltAgent/awesome-design-md",
+        "stars": 142030,
+        "monthlyStars": 14427
+      },
+      {
+        "name": "anthropics/skills",
+        "stars": 209087,
+        "monthlyStars": 13113
+      },
+      {
+        "name": "jingyaogong/minimind",
+        "stars": 77337,
+        "monthlyStars": 11949
+      },
+      {
+        "name": "kajisho5/ffmpeg-skill",
+        "stars": 17475,
+        "monthlyStars": 9967
+      },
+      {
+        "name": "cursor/plugins",
+        "stars": 25967,
+        "monthlyStars": 9261
+      },
+      {
+        "name": "google-labs-code/stitch-skills",
+        "stars": 18347,
+        "monthlyStars": 8556
+      },
+      {
+        "name": "mksglu/context-mode",
+        "stars": 42137,
+        "monthlyStars": 8015
+      },
+      {
+        "name": "p-e-w/heretic",
+        "stars": 47568,
+        "monthlyStars": 6440
+      },
+      {
+        "name": "LadybirdBrowser/ladybird",
+        "stars": 72092,
+        "monthlyStars": 5219
+      },
+      {
+        "name": "openai/plugins",
+        "stars": 11259,
+        "monthlyStars": 2840
+      }
+    ]
   }
 ]

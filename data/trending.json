@@ -1,70 +1,17 @@
 {
-  "collectedAt": "2026-12-17T01:15:03Z",
+  "collectedAt": "2026-12-18T01:13:24Z",
   "source": "https://github.com/trending?since=weekly",
   "sourceOriginal": "https://github.com/trending?since=weekly",
   "mode": "live",
   "note": "GitHub Trending 近7天上榜项目，按页面显示的期间新增 Star 排序。",
   "repos": [
     {
-      "name": "stablyai/orca",
-      "description": "Orca lets you run a fleet of bots with your own subscription (e.g. Claude Code, Grok, Agy, Codex). Available on desktop, mobile and remote runtime.",
-      "language": "TypeScript",
-      "stars": 188926,
-      "starsApprox": false,
-      "weeklyStars": 19863,
-      "tags": [
-        "agent-ide",
-        "ai-agents",
-        "automation",
-        "bot",
-        "claude-code",
-        "codex",
-        "ghostty",
-        "grok-bot",
-        "hermes-agent",
-        "mobile-app",
-        "muse",
-        "openclaw",
-        "opencode",
-        "orchestration",
-        "pi",
-        "runtime",
-        "swarm",
-        "terminal",
-        "worktrees",
-        "yc-backed"
-      ],
-      "category": "AI / Agent",
-      "homepage": "https://orca.dev",
-      "readmeIntro": "Open source. Bring your own everything: your Claude Code or Codex, your local or remote machines, your tools. Ask from Slack or your phone. When it needs you, it's one tab away. Ask a bot in Slack, Linear, or GitHub to fix a bug, and come back to a tested pull request. It runs on your own Claude Code or Codex. Open its work in Orca to review it or step in. R",
-      "visuals": [
-        {
-          "url": "https://raw.githubusercontent.com/stablyai/orca/main/resources/build/icon.png",
-          "alt": "Orca",
-          "source": "项目 README 配图",
-          "cachedUrl": "./assets/media/8ed7aab72648111a2344.webp"
-        },
-        {
-          "url": "https://raw.githubusercontent.com/stablyai/orca/main/docs/assets/readme-downloads.svg",
-          "alt": "Total downloads across all releases",
-          "source": "项目 README 配图",
-          "cachedUrl": "./assets/media/ea462c4c3b2396a59588.webp"
-        },
-        {
-          "url": "https://raw.githubusercontent.com/stablyai/orca/main/docs/assets/readme-hero.jpg",
-          "alt": "Orca desktop app with a coordinator agent running worker agents in parallel workspaces, and the Orca mobile app in the corner",
-          "source": "项目 README 配图",
-          "cachedUrl": "./assets/media/f6fc6d1fd4682cbcd15b.webp"
-        }
-      ]
-    },
-    {
       "name": "twobirdsfly/Hentai-Park",
       "description": "跨平台成人内容聚合客户端：图集、视频、音声、小说与游戏资源，支持聚合搜索、排行榜、阅读播放、订阅追更、离线下载与隐私保护 | Cross-platform adult content client for images, videos, asmr, novels and game resources; unified search, rankings, reading, playback, subscriptions, offline downloads and privacy controls",
       "language": "TypeScript",
-      "stars": 18585,
+      "stars": 19256,
       "starsApprox": false,
-      "weeklyStars": 12710,
+      "weeklyStars": 13305,
       "tags": [],
       "category": "开发工具",
       "homepage": "",
@@ -79,49 +26,12 @@
       ]
     },
     {
-      "name": "hindsightai/hindsight",
-      "description": "Hindsight: Agent Memory That Learns",
-      "language": "Python",
-      "stars": 74045,
-      "starsApprox": false,
-      "weeklyStars": 7890,
-      "tags": [
-        "agentic-ai",
-        "agents",
-        "ai-memory",
-        "memory"
-      ],
-      "category": "AI / Agent",
-      "homepage": "https://hindsight.ai/oss",
-      "readmeIntro": "Hindsight™ is an agent memory system built to create smarter agents that learn over time. Most agent memory systems focus on recalling conversation history. Hindsight is focused on making agents that learn, not just remember. It eliminates the shortcomings of alternative techniques such as RAG and knowledge graph and delivers state-of-the-art performance on ",
-      "visuals": [
-        {
-          "url": "https://raw.githubusercontent.com/hindsightai/hindsight/main/hindsight-docs/static/img/hindsight-github-banner.png",
-          "alt": "Hindsight Banner",
-          "source": "项目 README 配图",
-          "cachedUrl": "./assets/media/466892d20654de2d0a6f.webp"
-        },
-        {
-          "url": "https://raw.githubusercontent.com/hindsightai/hindsight/main/hindsight-docs/static/img/hindsight-benchmarks.png",
-          "alt": "Overview",
-          "source": "项目 README 配图",
-          "cachedUrl": "./assets/media/f0c2c77bf4e56b7fe4d4.webp"
-        },
-        {
-          "url": "https://raw.githubusercontent.com/hindsightai/hindsight/main/hindsight-docs/static/img/hindsight-overview.webp",
-          "alt": "Overview",
-          "source": "项目 README 配图",
-          "cachedUrl": "./assets/media/d687605f75e1276954ef.webp"
-        }
-      ]
-    },
-    {
       "name": "BitterSecurity/Decepticon",
       "description": "Autonomous Hacking Agent for Red Team",
       "language": "Python",
-      "stars": 17965,
+      "stars": 19195,
       "starsApprox": false,
-      "weeklyStars": 7756,
+      "weeklyStars": 8324,
       "tags": [
         "agent",
         "ai",
@@ -138,7 +48,7 @@
       ],
       "category": "AI / Agent",
       "homepage": "https://decepticon.red",
-      "readmeIntro": "> Project status: We’re porting all of Decepticon to Rust. We’re also building a desktop app for Windows, Linux, and macOS. The desktop app is taking longer than I thought. In the meantime, I figured I’d release the web app we used to charge for as a free, self-hosted Docker image. The web workspace brings the terminal, browser, Ghidra, and BloodHound togeth",
+      "readmeIntro": "> What you can install: The [latest final OSS release](https://github.com/BitterSecurity/Decepticon/releases/latest) provides the terminal CLI and its Docker Compose stack. The Rust runtime is an opt-in source preview. The new native desktop app and upcoming self-hosted web workspace are not part of the current OSS installer. The desktop app is taking longer",
       "visuals": [
         {
           "url": "https://raw.githubusercontent.com/BitterSecurity/Decepticon/main/assets/logo_banner.png",
@@ -164,9 +74,9 @@
       "name": "DietrichGebert/ponytail",
       "description": "Makes your AI agent think like the laziest senior dev in the room. The best code is the code you never wrote.",
       "language": "JavaScript",
-      "stars": 214740,
+      "stars": 215429,
       "starsApprox": false,
-      "weeklyStars": 7014,
+      "weeklyStars": 7133,
       "tags": [
         "agent-skills",
         "ai-agents",
@@ -203,38 +113,12 @@
       ]
     },
     {
-      "name": "magnitudedev/magnitude",
-      "description": "Open source inference engine that spreads models across your GPU, RAM, and SSD so they run on everyday Macs and PCs. Works on Apple Silicon, NVIDIA, AMD, Intel, or just a CPU.",
-      "language": "Rust",
-      "stars": 21233,
-      "starsApprox": false,
-      "weeklyStars": 6972,
-      "tags": [],
-      "category": "其他",
-      "homepage": "https://magnitude.dev",
-      "readmeIntro": "Magnitude is an open source inference engine that spreads models across your GPU, RAM, and SSD so they run on everyday Macs and PCs. It works on Apple Silicon, NVIDIA, AMD, Intel, or just a CPU. One click connects it to the agent you already use (Pi, OpenCode, Hermes, Codex, and more). ⭐ Help us reach more developers and grow the Magnitude community. Star th",
-      "visuals": [
-        {
-          "url": "https://raw.githubusercontent.com/magnitudedev/magnitude/main/assets/brand/icon-light.svg",
-          "alt": "Magnitude icon",
-          "source": "项目 README 配图",
-          "cachedUrl": "./assets/media/ddadb25295c748483dd5.webp"
-        },
-        {
-          "url": "https://raw.githubusercontent.com/magnitudedev/magnitude/main/assets/benchmarks/machines-light.svg",
-          "alt": "Decode speed of Qwen 3.8 Flash Next and DeepSeek V4.1 Flash across Mac mini M5 Pro, RTX 3090, DGX Spark, and RTX 5090",
-          "source": "项目 README 配图",
-          "cachedUrl": "./assets/media/735c58804c467c2f35d3.webp"
-        }
-      ]
-    },
-    {
       "name": "mksglu/context-mode",
       "description": "Free, local plugin that keeps tool output out of your coding agent's context window. Sandbox and SQLite FTS5 search, 99% fewer bytes in context. Works with Claude Code, Codex, Pi, OMP, OpenCode, Gemini CLI, Copilot CLI and 4 more agents. Zero telemetry.",
       "language": "JavaScript",
-      "stars": 41769,
+      "stars": 42137,
       "starsApprox": false,
-      "weeklyStars": 6499,
+      "weeklyStars": 6461,
       "tags": [
         "antigravity",
         "claude",
@@ -258,8 +142,8 @@
         "zed-extension"
       ],
       "category": "AI / Agent",
-      "homepage": "https://contextmode.ai",
-      "readmeIntro": "> The Context Mode plugin is free and local, with its source open on GitHub. Context Mode Gateway is a separate hosted service with its own account and subscription. It takes the same idea from tool output to the whole conversation: Gateway Recall keeps long sessions searchable, and Gateway Memory shares what your agents learn across sessions and tools. [See",
+      "homepage": "https://contextmode.ai/engine",
+      "readmeIntro": "Agents installing this repo: read [install.md](install.md). > The Context Mode plugin is free and local, with its source open on GitHub. Context Mode Gateway is a separate hosted service with its own account and subscription. It takes the same idea from tool output to the whole conversation: Gateway Recall keeps long sessions searchable, and Gateway Memory s",
       "visuals": [
         {
           "url": "https://raw.githubusercontent.com/mksglu/context-mode/main/docs/assets/readme/hero-light.png",
@@ -282,12 +166,75 @@
       ]
     },
     {
+      "name": "hindsightai/hindsight",
+      "description": "Hindsight: Agent Memory That Learns",
+      "language": "Python",
+      "stars": 74543,
+      "starsApprox": false,
+      "weeklyStars": 6103,
+      "tags": [
+        "agentic-ai",
+        "agents",
+        "ai-memory",
+        "memory"
+      ],
+      "category": "AI / Agent",
+      "homepage": "https://hindsight.ai/oss",
+      "readmeIntro": "Hindsight™ is an agent memory system built to create smarter agents that learn over time. Most agent memory systems focus on recalling conversation history. Hindsight is focused on making agents that learn, not just remember. It eliminates the shortcomings of alternative techniques such as RAG and knowledge graph and delivers state-of-the-art performance on ",
+      "visuals": [
+        {
+          "url": "https://raw.githubusercontent.com/hindsightai/hindsight/main/hindsight-docs/static/img/hindsight-github-banner.png",
+          "alt": "Hindsight Banner",
+          "source": "项目 README 配图",
+          "cachedUrl": "./assets/media/466892d20654de2d0a6f.webp"
+        },
+        {
+          "url": "https://raw.githubusercontent.com/hindsightai/hindsight/main/hindsight-docs/static/img/hindsight-benchmarks.png",
+          "alt": "Overview",
+          "source": "项目 README 配图",
+          "cachedUrl": "./assets/media/f0c2c77bf4e56b7fe4d4.webp"
+        },
+        {
+          "url": "https://raw.githubusercontent.com/hindsightai/hindsight/main/hindsight-docs/static/img/hindsight-overview.webp",
+          "alt": "Overview",
+          "source": "项目 README 配图",
+          "cachedUrl": "./assets/media/d687605f75e1276954ef.webp"
+        }
+      ]
+    },
+    {
+      "name": "magnitudedev/magnitude",
+      "description": "Open source inference engine that spreads models across your GPU, RAM, and SSD so they run on everyday Macs and PCs. Works on Apple Silicon, NVIDIA, AMD, Intel, or just a CPU.",
+      "language": "Rust",
+      "stars": 21787,
+      "starsApprox": false,
+      "weeklyStars": 5835,
+      "tags": [],
+      "category": "其他",
+      "homepage": "https://magnitude.dev",
+      "readmeIntro": "Magnitude is an open source inference engine that spreads models across your GPU, RAM, and SSD so they run on everyday Macs and PCs. It works on Apple Silicon, NVIDIA, AMD, Intel, or just a CPU. One click connects it to the agent you already use (Pi, OpenCode, Hermes, Codex, and more). ⭐ Help us reach more developers and grow the Magnitude community. Star th",
+      "visuals": [
+        {
+          "url": "https://raw.githubusercontent.com/magnitudedev/magnitude/main/assets/brand/icon-light.svg",
+          "alt": "Magnitude icon",
+          "source": "项目 README 配图",
+          "cachedUrl": "./assets/media/ddadb25295c748483dd5.webp"
+        },
+        {
+          "url": "https://raw.githubusercontent.com/magnitudedev/magnitude/main/assets/benchmarks/machines-light.svg",
+          "alt": "Decode speed of Qwen 3.8 Flash Next and DeepSeek V4.1 Flash across Mac mini M5 Pro, RTX 3090, DGX Spark, and RTX 5090",
+          "source": "项目 README 配图",
+          "cachedUrl": "./assets/media/735c58804c467c2f35d3.webp"
+        }
+      ]
+    },
+    {
       "name": "langbot-app/LangBot",
       "description": "AI agents that work in your chats - 让 AI 在对话里干活 / Workflow、Agent、Knowledge、Plugins / Bots for Discord / Slack / LINE / Telegram / WeChat(企业微信, 企微智能机器人, 公众号) / 飞书 / 钉钉 / QQ / WhatsApp / Matrix e.g. Integrated with ChatGPT(GPT Astra), DeepSeek, Dify, n8n, Langflow, Coze, Claude, Gemini, GLM, Ollama, SiliconFlow, Kimi, openclaw / hermes agent, Multica",
       "language": "Python",
-      "stars": 25307,
+      "stars": 25592,
       "starsApprox": false,
-      "weeklyStars": 5035,
+      "weeklyStars": 4378,
       "tags": [
         "agent",
         "coze",
@@ -338,9 +285,9 @@
       "name": "NousResearch/hermes-agent",
       "description": "The agent that grows with you",
       "language": "Python",
-      "stars": 273553,
+      "stars": 273946,
       "starsApprox": false,
-      "weeklyStars": 4237,
+      "weeklyStars": 4257,
       "tags": [
         "ai",
         "ai-agent",
@@ -369,65 +316,12 @@
       ]
     },
     {
-      "name": "PurpleDoubleD/locally-uncensored",
-      "description": "The all-in-one local AI studio for your desktop: chat, image and video generation and a coding agent in one free, open source app. Windows and Linux. No Docker, no terminal, no cloud required.",
-      "language": "TypeScript",
-      "stars": 9631,
-      "starsApprox": false,
-      "weeklyStars": 3813,
-      "tags": [
-        "agent",
-        "ai-chat",
-        "ai-studio",
-        "all-in-one",
-        "coding-agent",
-        "desktop-app",
-        "flux",
-        "image-generation",
-        "linux",
-        "llm",
-        "local-ai",
-        "local-llm",
-        "open-source",
-        "privacy",
-        "self-hosted",
-        "stable-diffusion",
-        "uncensored",
-        "uncensored-ai",
-        "video-generation",
-        "windows"
-      ],
-      "category": "AI / Agent",
-      "homepage": "https://locallyuncensored.com",
-      "readmeIntro": "Free and open source. In local mode everything runs on your own machine. No Docker, no terminal, no config files. The platforms are listed under [Download](#download). Take the latest build from [Releases](https://github.com/PurpleDoubleD/locally-uncensored/releases/latest). Some antivirus engines flag unsigned NSIS installers that download other binaries, w",
-      "visuals": [
-        {
-          "url": "https://raw.githubusercontent.com/PurpleDoubleD/locally-uncensored/master/logos/LU-monogram-bw.png",
-          "alt": "Locally Uncensored",
-          "source": "项目 README 配图",
-          "cachedUrl": "./assets/media/526d628cb1b991d3da73.webp"
-        },
-        {
-          "url": "https://raw.githubusercontent.com/PurpleDoubleD/locally-uncensored/master/docs/demo.gif",
-          "alt": "Locally Uncensored in use",
-          "source": "项目 README 配图",
-          "cachedUrl": "./assets/media/edd21a93ba24f865839d.webp"
-        },
-        {
-          "url": "https://raw.githubusercontent.com/PurpleDoubleD/locally-uncensored/master/docs/screenshots/chat_generate_dark.webp",
-          "alt": "Chat",
-          "source": "项目 README 配图",
-          "cachedUrl": "./assets/media/22338bcebf9d93cf0148.webp"
-        }
-      ]
-    },
-    {
       "name": "koala73/worldmonitor",
       "description": "Open-source real-time global intelligence dashboard, REST API, and MCP server — live geopolitics, conflicts, shipping chokepoints, markets, and country risk.",
       "language": "TypeScript",
-      "stars": 95222,
+      "stars": 95424,
       "starsApprox": false,
-      "weeklyStars": 3507,
+      "weeklyStars": 3418,
       "tags": [
         "agent",
         "ai",
@@ -465,9 +359,9 @@
       "name": "jesdga95/basalt",
       "description": "Local inference engine optimized for NVIDIA Blackwell",
       "language": "C++",
-      "stars": 7723,
+      "stars": 8033,
       "starsApprox": false,
-      "weeklyStars": 2714,
+      "weeklyStars": 2461,
       "tags": [],
       "category": "其他",
       "homepage": "https://basaltllm.com",
@@ -494,25 +388,78 @@
       ]
     },
     {
-      "name": "RinDig/icm-architect",
-      "description": "Agent skill: design any process, idea, or problem into an ICM workspace (folder structure as agent architecture), or restructure an existing folder into one",
-      "language": "Python",
-      "stars": 13035,
+      "name": "shanraisshan/claude-code-best-practice",
+      "description": "from vibe coding to agentic engineering - practice makes claude perfect",
+      "language": "HTML",
+      "stars": 72525,
       "starsApprox": false,
-      "weeklyStars": 2534,
-      "tags": [],
+      "weeklyStars": 2256,
+      "tags": [
+        "agentic-ai",
+        "agentic-coding",
+        "agentic-engineering",
+        "agentic-workflow",
+        "ai",
+        "ai-agents",
+        "anthropic",
+        "best-practices",
+        "boris",
+        "claude",
+        "claude-ai",
+        "claude-code",
+        "claude-code-agents",
+        "claude-code-best-practices",
+        "claude-code-commands",
+        "claude-code-skills",
+        "context-engineering",
+        "pakistan",
+        "pakistani-developer",
+        "vibe-coding"
+      ],
       "category": "AI / Agent",
+      "homepage": "https://linkedin.com/in/shanraisshan",
+      "readmeIntro": "from vibe coding to agentic engineering - practice makes claude perfect Boris Cherny on X (<a href=\"https://x.com/bcherny/status/2007179832300581177\">tweet 1</a> · <a href=\"https://x.com/bcherny/status/2017742741636321619\">tweet 2</a> · <a href=\"https://x.com/bcherny/status/2021699851499798911\">tweet 3</a>) > Visit the [How to Use](#how-to-use) section to ta",
+      "visuals": [
+        {
+          "url": "https://raw.githubusercontent.com/shanraisshan/claude-code-best-practice/main/!/tags/a.svg",
+          "alt": "项目 README 官方配图",
+          "source": "项目 README 配图",
+          "cachedUrl": "./assets/media/2fb41327383cfb9202d4.webp"
+        },
+        {
+          "url": "https://raw.githubusercontent.com/shanraisshan/claude-code-best-practice/main/!/tags/c.svg",
+          "alt": "项目 README 官方配图",
+          "source": "项目 README 配图",
+          "cachedUrl": "./assets/media/7a2789d9c9b84cd8c95d.webp"
+        },
+        {
+          "url": "https://raw.githubusercontent.com/shanraisshan/claude-code-best-practice/main/!/tags/s.svg",
+          "alt": "项目 README 官方配图",
+          "source": "项目 README 配图",
+          "cachedUrl": "./assets/media/eaf4726732b5b195e2cc.webp"
+        }
+      ]
+    },
+    {
+      "name": "openai/plugins",
+      "description": "OpenAI Plugins",
+      "language": "JavaScript",
+      "stars": 11259,
+      "starsApprox": false,
+      "weeklyStars": 2209,
+      "tags": [],
+      "category": "其他",
       "homepage": "",
-      "readmeIntro": "An agent skill that designs any process, idea, or problem into an ICM workspace (folder structure as agent architecture), or restructures an existing folder, repo, or vault into one. It follows the open [Agent Skills](https://agentskills.io) format, so it works in any agent that reads SKILL.md (Codex, Gemini CLI, Hermes Agent, Claude Code, Cursor, GitHub Cop",
+      "readmeIntro": "This repository contains a curated collection of Codex plugin examples. Each plugin lives under plugins/<name>/ with a required .codex-plugin/plugin.json manifest and optional companion surfaces such as skills/, .app.json, .mcp.json, plugin-level agents/, commands/, hooks.json, assets/, and other supporting files. The default marketplace lives at .agents/plu",
       "visuals": []
     },
     {
       "name": "KKKKhazix/khazix-skills",
       "description": "数字生命卡兹克开源的 AI Skills 合集 | agent-cast（多模型协作）、leader、storage-analyzer、aihot、neat-freak、hv-analysis、khazix-writer — Claude Code, Codex & 40+ agents",
       "language": "Python",
-      "stars": 23968,
+      "stars": 24107,
       "starsApprox": false,
-      "weeklyStars": 1082,
+      "weeklyStars": 952,
       "tags": [
         "agent-skills",
         "ai-agents",
@@ -533,9 +480,9 @@
       "name": "MiniMax-AI/minimax-code",
       "description": "MiniMax Code: Delivering Intelligence Under Cost and Attention Constraints",
       "language": "TypeScript",
-      "stars": 3691,
+      "stars": 3765,
       "starsApprox": false,
-      "weeklyStars": 1071,
+      "weeklyStars": 940,
       "tags": [
         "coding-agents",
         "harness",
@@ -566,62 +513,12 @@
       ]
     },
     {
-      "name": "openai/plugins",
-      "description": "OpenAI Plugins",
-      "language": "JavaScript",
-      "stars": 10103,
-      "starsApprox": false,
-      "weeklyStars": 907,
-      "tags": [],
-      "category": "其他",
-      "homepage": "",
-      "readmeIntro": "This repository contains a curated collection of Codex plugin examples. Each plugin lives under plugins/<name>/ with a required .codex-plugin/plugin.json manifest and optional companion surfaces such as skills/, .app.json, .mcp.json, plugin-level agents/, commands/, hooks.json, assets/, and other supporting files. The default marketplace lives at .agents/plu",
-      "visuals": []
-    },
-    {
-      "name": "ArnasDon/wacrm",
-      "description": "Self-hostable CRM template for WhatsApp — shared inbox, contacts, sales pipelines, broadcasts, and no-code automations. Fork it, brand it, host it.",
-      "language": "TypeScript",
-      "stars": 4920,
-      "starsApprox": false,
-      "weeklyStars": 906,
-      "tags": [
-        "crm",
-        "crm-template",
-        "mcp-server",
-        "nextjs",
-        "no-code",
-        "open-source-crm",
-        "sales-pipeline",
-        "self-hosted",
-        "shared-inbox",
-        "supabase",
-        "team-inbox",
-        "typescript",
-        "whatsapp",
-        "whatsapp-business-api",
-        "whatsapp-cloud-api",
-        "whatsapp-crm"
-      ],
-      "category": "开发工具",
-      "homepage": "https://fabulacrm.tech",
-      "readmeIntro": "> Free, MIT-licensed, self-hosted CRM for WhatsApp® — shared inbox, > contacts, sales pipelines, broadcasts, and no-code automations on the > official WhatsApp Business API. Fork it, brand it, host it. This repo is the product — clone or fork it to run your own CRM. The website, self-host docs and comparison guides are at > Not to be confused with the WACRM ",
-      "visuals": [
-        {
-          "url": "https://raw.githubusercontent.com/ArnasDon/wacrm/main/.github/assets/hostinger-deploy.png",
-          "alt": "Ship your Node.js app in one click — Deploy to Hostinger",
-          "source": "项目 README 配图",
-          "cachedUrl": "./assets/media/fdf128c8e17066a7d98e.webp"
-        }
-      ]
-    },
-    {
       "name": "forcedotcom/sf-skills",
       "description": "Salesforce's curated collection of agent skills for building applications. Optimized for Agentforce Vibes, compatible with all AI tools.",
       "language": "Python",
-      "stars": 1723,
+      "stars": 1758,
       "starsApprox": false,
-      "weeklyStars": 483,
+      "weeklyStars": 506,
       "tags": [],
       "category": "AI / Agent",
       "homepage": "",
