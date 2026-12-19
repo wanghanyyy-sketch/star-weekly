@@ -2245,5 +2245,91 @@
         "weeklyStars": 506
       }
     ]
+  },
+  {
+    "date": "2026-12-19",
+    "collectedAt": "2026-12-19T01:15:06Z",
+    "repos": [
+      {
+        "name": "stablyai/orca",
+        "stars": 194505,
+        "weeklyStars": 19242
+      },
+      {
+        "name": "twobirdsfly/Hentai-Park",
+        "stars": 19890,
+        "weeklyStars": 12361
+      },
+      {
+        "name": "Ray-lea/Argus",
+        "stars": 26140,
+        "weeklyStars": 11510
+      },
+      {
+        "name": "BitterSecurity/Decepticon",
+        "stars": 19993,
+        "weeklyStars": 8898
+      },
+      {
+        "name": "mksglu/context-mode",
+        "stars": 42517,
+        "weeklyStars": 6346
+      },
+      {
+        "name": "magnitudedev/magnitude",
+        "stars": 22361,
+        "weeklyStars": 4978
+      },
+      {
+        "name": "NousResearch/hermes-agent",
+        "stars": 274277,
+        "weeklyStars": 3924
+      },
+      {
+        "name": "shanraisshan/claude-code-best-practice",
+        "stars": 73593,
+        "weeklyStars": 3360
+      },
+      {
+        "name": "openai/plugins",
+        "stars": 12010,
+        "weeklyStars": 3250
+      },
+      {
+        "name": "langbot-app/LangBot",
+        "stars": 25838,
+        "weeklyStars": 3197
+      },
+      {
+        "name": "koala73/worldmonitor",
+        "stars": 95596,
+        "weeklyStars": 2963
+      },
+      {
+        "name": "zed-industries/gpui",
+        "stars": 7768,
+        "weeklyStars": 2593
+      },
+      {
+        "name": "jesdga95/basalt",
+        "stars": 8321,
+        "weeklyStars": 2300
+      },
+      {
+        "name": "Leonxlnx/cinetic",
+        "stars": 4037,
+        "weeklyStars": 1599
+      },
+      {
+        "name": "shiyu-coder/Kronos",
+        "stars": 50148,
+        "weeklyStars": 1406
+      },
+      {
+        "name": "PathOfBuildingCommunity/PathOfBuilding-PoE2",
+        "stars": 2335,
+        "weeklyStars": 293
+      }
+    ]
   }
 ]

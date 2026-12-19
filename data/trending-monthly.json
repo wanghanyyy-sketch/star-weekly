@@ -1,5 +1,5 @@
 {
-  "collectedAt": "2026-12-18T01:13:34Z",
+  "collectedAt": "2026-12-19T01:15:16Z",
   "source": "https://github.com/trending?since=monthly",
   "sourceOriginal": "https://github.com/trending?since=monthly",
   "mode": "live",
@@ -9,10 +9,11 @@
       "name": "stablyai/orca",
       "description": "Orca lets you run a fleet of bots with your own subscription (e.g. Claude Code, Grok, Agy, Codex). Available on desktop, mobile and remote runtime.",
       "language": "TypeScript",
-      "stars": 191930,
+      "stars": 194505,
       "starsApprox": false,
-      "monthlyStars": 64558,
+      "monthlyStars": 66334,
       "tags": [
+        "ade",
         "agent-ide",
         "ai-agents",
         "automation",
@@ -23,7 +24,6 @@
         "grok-bot",
         "hermes-agent",
         "mobile-app",
-        "muse",
         "openclaw",
         "opencode",
         "orchestration",
@@ -62,9 +62,9 @@
       "name": "pingdotgg/t3code",
       "description": "The best way to control Claude Code, Codex and more from any computer or phone",
       "language": "TypeScript",
-      "stars": 104003,
+      "stars": 104938,
       "starsApprox": false,
-      "monthlyStars": 40810,
+      "monthlyStars": 40618,
       "tags": [
         "agent-orchestration",
         "agents",
@@ -97,9 +97,9 @@
       "name": "BaaRai/ARTEX",
       "description": "ARTEX: AI autonomous penetration testing system. Self-hosted, model-agnostic, evidence-backed findings. Community continuation of Autumn-27/ARTEX, AGPL-3.0.",
       "language": "Go",
-      "stars": 45145,
+      "stars": 46193,
       "starsApprox": false,
-      "monthlyStars": 39703,
+      "monthlyStars": 38149,
       "tags": [
         "ai",
         "ai-agents",
@@ -150,9 +150,9 @@
       "name": "elementalsouls/Claude-BugHunter",
       "description": "A Claude Code skill bundle for bug hunting and external red-team work - 87 skills, 17 slash commands, 681 disclosed-report patterns curated across 24 core vulnerability classes, plus enterprise identity + infrastructure attack matrices.",
       "language": "Python",
-      "stars": 39230,
+      "stars": 39489,
       "starsApprox": false,
-      "monthlyStars": 31430,
+      "monthlyStars": 29282,
       "tags": [
         "ai-security",
         "anthropic",
@@ -199,9 +199,9 @@
       "name": "obra/superpowers",
       "description": "An agentic skills framework & software development methodology that works.",
       "language": "Shell",
-      "stars": 339794,
+      "stars": 340448,
       "starsApprox": false,
-      "monthlyStars": 23443,
+      "monthlyStars": 23336,
       "tags": [
         "ai",
         "brainstorming",
@@ -221,9 +221,9 @@
       "name": "mvanhorn/last30days-skill",
       "description": "The #1 agentic social search engine. AI agent skill that researches any topic across Reddit, X, YouTube, TikTok, HN, Polymarket & 15+ sources.",
       "language": "Python",
-      "stars": 85381,
+      "stars": 85670,
       "starsApprox": false,
-      "monthlyStars": 17109,
+      "monthlyStars": 16343,
       "tags": [
         "agent-skills",
         "artificial-intelligence",
@@ -275,9 +275,9 @@
       "name": "HKUDS/CLI-Anything",
       "description": "\"CLI-Anything: Making ALL Software Agent-Native\" -- CLI-Hub: https://clianything.cc/",
       "language": "Python",
-      "stars": 74409,
+      "stars": 74622,
       "starsApprox": false,
-      "monthlyStars": 15649,
+      "monthlyStars": 15466,
       "tags": [],
       "category": "AI / Agent",
       "homepage": "https://clianything.cc/",
@@ -307,9 +307,9 @@
       "name": "VoltAgent/awesome-design-md",
       "description": "A collection of DESIGN.md files analysis by popular brand design systems. Drop one into your project and let coding agents generate a matching UI.",
       "language": "未知",
-      "stars": 142030,
+      "stars": 142496,
       "starsApprox": false,
-      "monthlyStars": 14427,
+      "monthlyStars": 14779,
       "tags": [
         "awesome-list",
         "design-md",
@@ -330,9 +330,9 @@
       "name": "anthropics/skills",
       "description": "Public repository for Agent Skills",
       "language": "Python",
-      "stars": 209087,
+      "stars": 209524,
       "starsApprox": false,
-      "monthlyStars": 13113,
+      "monthlyStars": 12830,
       "tags": [
         "agent-skills"
       ],
@@ -345,9 +345,9 @@
       "name": "jingyaogong/minimind",
       "description": "🧠 两小时从 0 训出你的 64M 大模型。Train your own 64M LLM from scratch in 2 hours.",
       "language": "Python",
-      "stars": 77337,
+      "stars": 77437,
       "starsApprox": false,
-      "monthlyStars": 11949,
+      "monthlyStars": 11298,
       "tags": [
         "artificial-intelligence",
         "large-language-model"
@@ -380,9 +380,9 @@
       "name": "kajisho5/ffmpeg-skill",
       "description": "Local video editor for coding agents: 41 FFmpeg tools with a machine-readable contract and an MCP server, for Claude Code, Cursor and Codex. Cut, captions, reframe, loudness, platform exports. No cloud, no API keys.",
       "language": "Python",
-      "stars": 17475,
+      "stars": 17711,
       "starsApprox": false,
-      "monthlyStars": 9967,
+      "monthlyStars": 9776,
       "tags": [
         "agent-skills",
         "ai-agents",
@@ -446,9 +446,9 @@
       "name": "cursor/plugins",
       "description": "Cursor plugin specification and official plugins",
       "language": "TypeScript",
-      "stars": 25967,
+      "stars": 26216,
       "starsApprox": false,
-      "monthlyStars": 9261,
+      "monthlyStars": 9226,
       "tags": [],
       "category": "其他",
       "homepage": "",
@@ -456,42 +456,12 @@
       "visuals": []
     },
     {
-      "name": "google-labs-code/stitch-skills",
-      "description": "A library of Agent Skills designed to work with the Stitch MCP server. Each skill follows the Agent Skills open standard, for compatibility with coding agents such as Antigravity, Gemini CLI, Claude Code, Cursor.",
-      "language": "TypeScript",
-      "stars": 18347,
-      "starsApprox": false,
-      "monthlyStars": 8556,
-      "tags": [
-        "Skill",
-        "MCP",
-        "AI"
-      ],
-      "zhSummary": "围绕 Stitch MCP 的智能体技能库，遵循 Agent Skills 标准，支持多种 AI 编程助手使用。",
-      "features": [
-        "可复用 Agent Skills",
-        "MCP 集成",
-        "多种 AI 编程工具兼容"
-      ],
-      "audience": "需要扩展 AI 编程助手功能的开发者",
-      "useCase": "为已有的 AI 编程助手添加设计和网页构建方面的可复用技能。",
-      "featureDetails": [
-        "把设计或构建任务组织成可重用的技能文件与工作流程。",
-        "围绕 Stitch 工具与智能体的协同使用组织能力。",
-        "遵循公开的技能标准，以便在多种 AI 编程助手中使用。"
-      ],
-      "category": "AI / Agent",
-      "homepage": "https://stitch.withgoogle.com/docs/mcp/setup",
-      "readmeIntro": "A collection of agent skills and plugins for [Google Stitch](https://stitch.withgoogle.com), following the [Agent Skills](https://agentskills.io) open standard. Compatible with coding agents including Antigravity, Claude Code, Codex, Cursor, GitHub Copilot, and OpenCode. These skills require the Stitch MCP server (https://stitch.googleapis.com/mcp). 1. Creat",
-      "visuals": []
-    },
-    {
       "name": "mksglu/context-mode",
       "description": "Free, local plugin that keeps tool output out of your coding agent's context window. Sandbox and SQLite FTS5 search, 99% fewer bytes in context. Works with Claude Code, Codex, Pi, OMP, OpenCode, Gemini CLI, Copilot CLI and 4 more agents. Zero telemetry.",
       "language": "JavaScript",
-      "stars": 42137,
+      "stars": 42517,
       "starsApprox": false,
-      "monthlyStars": 8015,
+      "monthlyStars": 8378,
       "tags": [
         "antigravity",
         "claude",
@@ -539,12 +509,42 @@
       ]
     },
     {
+      "name": "google-labs-code/stitch-skills",
+      "description": "A library of Agent Skills designed to work with the Stitch MCP server. Each skill follows the Agent Skills open standard, for compatibility with coding agents such as Antigravity, Gemini CLI, Claude Code, Cursor.",
+      "language": "TypeScript",
+      "stars": 18432,
+      "starsApprox": false,
+      "monthlyStars": 8274,
+      "tags": [
+        "Skill",
+        "MCP",
+        "AI"
+      ],
+      "zhSummary": "围绕 Stitch MCP 的智能体技能库，遵循 Agent Skills 标准，支持多种 AI 编程助手使用。",
+      "features": [
+        "可复用 Agent Skills",
+        "MCP 集成",
+        "多种 AI 编程工具兼容"
+      ],
+      "audience": "需要扩展 AI 编程助手功能的开发者",
+      "useCase": "为已有的 AI 编程助手添加设计和网页构建方面的可复用技能。",
+      "featureDetails": [
+        "把设计或构建任务组织成可重用的技能文件与工作流程。",
+        "围绕 Stitch 工具与智能体的协同使用组织能力。",
+        "遵循公开的技能标准，以便在多种 AI 编程助手中使用。"
+      ],
+      "category": "AI / Agent",
+      "homepage": "https://stitch.withgoogle.com/docs/mcp/setup",
+      "readmeIntro": "A collection of agent skills and plugins for [Google Stitch](https://stitch.withgoogle.com), following the [Agent Skills](https://agentskills.io) open standard. Compatible with coding agents including Antigravity, Claude Code, Codex, Cursor, GitHub Copilot, and OpenCode. These skills require the Stitch MCP server (https://stitch.googleapis.com/mcp). 1. Creat",
+      "visuals": []
+    },
+    {
       "name": "p-e-w/heretic",
       "description": "Training-free language model modification: Remove censorship, suppress slop, reduce sycophancy, and more",
       "language": "Python",
-      "stars": 47568,
+      "stars": 47814,
       "starsApprox": false,
-      "monthlyStars": 6440,
+      "monthlyStars": 6113,
       "tags": [
         "abliteration",
         "anti-censorship",
@@ -563,9 +563,9 @@
       "name": "LadybirdBrowser/ladybird",
       "description": "Truly independent web browser",
       "language": "Rust",
-      "stars": 72092,
+      "stars": 72227,
       "starsApprox": false,
-      "monthlyStars": 5219,
+      "monthlyStars": 5331,
       "tags": [
         "browser",
         "browser-engine"
@@ -579,14 +579,34 @@
       "name": "openai/plugins",
       "description": "OpenAI Plugins",
       "language": "JavaScript",
-      "stars": 11259,
+      "stars": 12010,
       "starsApprox": false,
-      "monthlyStars": 2840,
+      "monthlyStars": 3939,
       "tags": [],
       "category": "其他",
       "homepage": "",
       "readmeIntro": "This repository contains a curated collection of Codex plugin examples. Each plugin lives under plugins/<name>/ with a required .codex-plugin/plugin.json manifest and optional companion surfaces such as skills/, .app.json, .mcp.json, plugin-level agents/, commands/, hooks.json, assets/, and other supporting files. The default marketplace lives at .agents/plu",
       "visuals": []
+    },
+    {
+      "name": "MengTo/Skills",
+      "description": "Agent skills for designers and builders using Codex, Claude, Cursor, and other AI coding agents",
+      "language": "HTML",
+      "stars": 10889,
+      "starsApprox": false,
+      "monthlyStars": 3180,
+      "tags": [],
+      "category": "AI / Agent",
+      "homepage": "",
+      "readmeIntro": "These are the skills I open sourced from my landing pages, games and films. Give a linked SKILL.md to Codex, Claude Code or Cursor with the page or scene you want to build. Explore [Room 07](https://mengto.com/) or [install all five skills together](ROOM-07.md#use-the-skills). Each skill includes a scene from the room and a working code example. 1. [Build a ",
+      "visuals": [
+        {
+          "url": "https://raw.githubusercontent.com/MengTo/Skills/main/assets/landing-page-skills.gif",
+          "alt": "Exuvia in the rain and Folvra’s coin handoff above Saltmere’s coastal atlas and the Cloud Pass motorbike ride",
+          "source": "项目 README 配图",
+          "cachedUrl": "./assets/media/8dffbad692e0a7f8fa52.webp"
+        }
+      ]
     }
   ]
 }
