@@ -2331,5 +2331,91 @@
         "weeklyStars": 293
       }
     ]
+  },
+  {
+    "date": "2026-12-20",
+    "collectedAt": "2026-12-20T01:12:40Z",
+    "repos": [
+      {
+        "name": "stablyai/orca",
+        "stars": 196747,
+        "weeklyStars": 19157
+      },
+      {
+        "name": "Ray-lea/Argus",
+        "stars": 27667,
+        "weeklyStars": 11610
+      },
+      {
+        "name": "twobirdsfly/Hentai-Park",
+        "stars": 20434,
+        "weeklyStars": 11441
+      },
+      {
+        "name": "BitterSecurity/Decepticon",
+        "stars": 20583,
+        "weeklyStars": 9188
+      },
+      {
+        "name": "DietrichGebert/ponytail",
+        "stars": 216655,
+        "weeklyStars": 6668
+      },
+      {
+        "name": "mksglu/context-mode",
+        "stars": 42914,
+        "weeklyStars": 5515
+      },
+      {
+        "name": "magnitudedev/magnitude",
+        "stars": 22953,
+        "weeklyStars": 4755
+      },
+      {
+        "name": "shanraisshan/claude-code-best-practice",
+        "stars": 74098,
+        "weeklyStars": 4166
+      },
+      {
+        "name": "NousResearch/hermes-agent",
+        "stars": 274599,
+        "weeklyStars": 3944
+      },
+      {
+        "name": "openai/plugins",
+        "stars": 12278,
+        "weeklyStars": 3634
+      },
+      {
+        "name": "koala73/worldmonitor",
+        "stars": 95751,
+        "weeklyStars": 2563
+      },
+      {
+        "name": "langbot-app/LangBot",
+        "stars": 26094,
+        "weeklyStars": 2531
+      },
+      {
+        "name": "zed-industries/gpui",
+        "stars": 8004,
+        "weeklyStars": 2226
+      },
+      {
+        "name": "jesdga95/basalt",
+        "stars": 8644,
+        "weeklyStars": 2194
+      },
+      {
+        "name": "google-gemini/gemini-skills",
+        "stars": 7103,
+        "weeklyStars": 1508
+      },
+      {
+        "name": "shiyu-coder/Kronos",
+        "stars": 50310,
+        "weeklyStars": 1443
+      }
+    ]
   }
 ]

@@ -2681,5 +2681,101 @@
         "monthlyStars": 3180
       }
     ]
+  },
+  {
+    "date": "2026-12-20",
+    "collectedAt": "2026-12-20T01:12:50Z",
+    "repos": [
+      {
+        "name": "stablyai/orca",
+        "stars": 196747,
+        "monthlyStars": 67271
+      },
+      {
+        "name": "pingdotgg/t3code",
+        "stars": 105831,
+        "monthlyStars": 40427
+      },
+      {
+        "name": "BaaRai/ARTEX",
+        "stars": 46874,
+        "monthlyStars": 36442
+      },
+      {
+        "name": "elementalsouls/Claude-BugHunter",
+        "stars": 39715,
+        "monthlyStars": 28307
+      },
+      {
+        "name": "obra/superpowers",
+        "stars": 340906,
+        "monthlyStars": 21910
+      },
+      {
+        "name": "mvanhorn/last30days-skill",
+        "stars": 85911,
+        "monthlyStars": 15712
+      },
+      {
+        "name": "VoltAgent/awesome-design-md",
+        "stars": 142895,
+        "monthlyStars": 14999
+      },
+      {
+        "name": "HKUDS/CLI-Anything",
+        "stars": 74790,
+        "monthlyStars": 14808
+      },
+      {
+        "name": "anthropics/skills",
+        "stars": 209905,
+        "monthlyStars": 12795
+      },
+      {
+        "name": "jingyaogong/minimind",
+        "stars": 77526,
+        "monthlyStars": 11171
+      },
+      {
+        "name": "kajisho5/ffmpeg-skill",
+        "stars": 17915,
+        "monthlyStars": 9770
+      },
+      {
+        "name": "cursor/plugins",
+        "stars": 26438,
+        "monthlyStars": 9069
+      },
+      {
+        "name": "mksglu/context-mode",
+        "stars": 42914,
+        "monthlyStars": 8666
+      },
+      {
+        "name": "google-labs-code/stitch-skills",
+        "stars": 18499,
+        "monthlyStars": 8057
+      },
+      {
+        "name": "p-e-w/heretic",
+        "stars": 47981,
+        "monthlyStars": 6031
+      },
+      {
+        "name": "LadybirdBrowser/ladybird",
+        "stars": 72359,
+        "monthlyStars": 5425
+      },
+      {
+        "name": "openai/plugins",
+        "stars": 12278,
+        "monthlyStars": 4307
+      },
+      {
+        "name": "MengTo/Skills",
+        "stars": 11274,
+        "monthlyStars": 3233
+      }
+    ]
   }
 ]
