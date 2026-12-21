@@ -1,5 +1,5 @@
 {
-  "collectedAt": "2026-12-20T01:12:40Z",
+  "collectedAt": "2026-12-21T01:42:59Z",
   "source": "https://github.com/trending?since=weekly",
   "sourceOriginal": "https://github.com/trending?since=weekly",
   "mode": "live",
@@ -9,9 +9,9 @@
       "name": "stablyai/orca",
       "description": "Orca lets you run a fleet of bots with your own subscription (e.g. Claude Code, Grok, Agy, Codex). Available on desktop, mobile and remote runtime.",
       "language": "TypeScript",
-      "stars": 196747,
+      "stars": 199064,
       "starsApprox": false,
-      "weeklyStars": 19157,
+      "weeklyStars": 19558,
       "tags": [
         "ade",
         "agent-ide",
@@ -62,9 +62,9 @@
       "name": "Ray-lea/Argus",
       "description": "现代 Windows 任务管理器 · A modern task manager for Windows, built with Rust and GPUI Kit.",
       "language": "Rust",
-      "stars": 27667,
+      "stars": 29260,
       "starsApprox": false,
-      "weeklyStars": 11610,
+      "weeklyStars": 11319,
       "tags": [
         "gpui",
         "process-manager",
@@ -102,9 +102,9 @@
       "name": "twobirdsfly/Hentai-Park",
       "description": "跨平台成人内容聚合客户端：图集、视频、音声、小说与游戏资源，支持聚合搜索、排行榜、阅读播放、订阅追更、离线下载与隐私保护 | Cross-platform adult content client for images, videos, asmr, novels and game resources; unified search, rankings, reading, playback, subscriptions, offline downloads and privacy controls",
       "language": "TypeScript",
-      "stars": 20434,
+      "stars": 21271,
       "starsApprox": false,
-      "weeklyStars": 11441,
+      "weeklyStars": 10070,
       "tags": [],
       "category": "开发工具",
       "homepage": "",
@@ -122,9 +122,9 @@
       "name": "BitterSecurity/Decepticon",
       "description": "Autonomous Hacking Agent for Red Team",
       "language": "Python",
-      "stars": 20583,
+      "stars": 21145,
       "starsApprox": false,
-      "weeklyStars": 9188,
+      "weeklyStars": 9491,
       "tags": [
         "agent",
         "ai",
@@ -164,54 +164,25 @@
       ]
     },
     {
-      "name": "DietrichGebert/ponytail",
-      "description": "Makes your AI agent think like the laziest senior dev in the room. The best code is the code you never wrote.",
-      "language": "JavaScript",
-      "stars": 216655,
+      "name": "mattpocock/skills",
+      "description": "Skills for Real Engineers. Straight from my .agents directory.",
+      "language": "Shell",
+      "stars": 353878,
       "starsApprox": false,
-      "weeklyStars": 6668,
-      "tags": [
-        "agent-skills",
-        "ai-agents",
-        "claude",
-        "claude-code",
-        "claude-code-plugin",
-        "cursor-rules",
-        "developer-tools",
-        "llm",
-        "prompt-engineering",
-        "yagni"
-      ],
+      "weeklyStars": 7773,
+      "tags": [],
       "category": "AI / Agent",
-      "homepage": "https://ponytail.dev",
-      "readmeIntro": "You know him. Long ponytail. Oval glasses. Has been at the company longer than the version control. You show him fifty lines; he looks at them, says nothing, and replaces them with one. Two things the chart does not show: in a blind comparison, Ponytail 5's replies beat the previous Ponytail's 110 to 67. And on the six security tasks (SQL injection, path tra",
-      "visuals": [
-        {
-          "url": "https://raw.githubusercontent.com/DietrichGebert/ponytail/main/assets/logo.png",
-          "alt": "Ponytail, the lazy senior dev",
-          "source": "项目 README 配图"
-        },
-        {
-          "url": "https://raw.githubusercontent.com/DietrichGebert/ponytail/main/assets/stories-banner.png",
-          "alt": "Using Ponytail at work? Tell us your story",
-          "source": "项目 README 配图",
-          "cachedUrl": "./assets/media/41f2c58fff0ff0421e18.webp"
-        },
-        {
-          "url": "https://raw.githubusercontent.com/DietrichGebert/ponytail/main/assets/v5/hero.jpg",
-          "alt": "Ponytail 5, rebuilt from the ground up: -53% code, -41% time, -26% cost, -45% tokens. And yet 98% of risky logic ships with a test",
-          "source": "项目 README 配图",
-          "cachedUrl": "./assets/media/f2494c889c71a78aad78.webp"
-        }
-      ]
+      "homepage": "https://aihero.dev/skills",
+      "readmeIntro": "My agent skills that I use every day to do real engineering - not vibe coding. Developing real applications is hard. Approaches like GSD, BMAD, and Spec-Kit try to help by owning the process. But while doing so, they take away your control and make bugs in the process hard to resolve. These skills are designed to be small, easy to adapt, and composable. They",
+      "visuals": []
     },
     {
       "name": "mksglu/context-mode",
       "description": "Free, local plugin that keeps tool output out of your coding agent's context window. Sandbox and SQLite FTS5 search, 99% fewer bytes in context. Works with Claude Code, Codex, Pi, OMP, OpenCode, Gemini CLI, Copilot CLI and 4 more agents. Zero telemetry.",
       "language": "JavaScript",
-      "stars": 42914,
+      "stars": 43249,
       "starsApprox": false,
-      "weeklyStars": 5515,
+      "weeklyStars": 4725,
       "tags": [
         "antigravity",
         "claude",
@@ -262,9 +233,9 @@
       "name": "magnitudedev/magnitude",
       "description": "Open source inference engine that spreads models across your GPU, RAM, and SSD so they run on everyday Macs and PCs. Works on Apple Silicon, NVIDIA, AMD, Intel, or just a CPU.",
       "language": "Rust",
-      "stars": 22953,
+      "stars": 23412,
       "starsApprox": false,
-      "weeklyStars": 4755,
+      "weeklyStars": 4510,
       "tags": [],
       "category": "其他",
       "homepage": "https://magnitude.dev",
@@ -288,9 +259,9 @@
       "name": "shanraisshan/claude-code-best-practice",
       "description": "from vibe coding to agentic engineering - practice makes claude perfect",
       "language": "HTML",
-      "stars": 74098,
+      "stars": 74458,
       "starsApprox": false,
-      "weeklyStars": 4166,
+      "weeklyStars": 4495,
       "tags": [
         "agentic-ai",
         "agentic-coding",
@@ -338,12 +309,58 @@
       ]
     },
     {
+      "name": "Leonxlnx/cinetic",
+      "description": "Cinematic launch films and motion design from code, directed by your coding agent.",
+      "language": "TypeScript",
+      "stars": 6948,
+      "starsApprox": false,
+      "weeklyStars": 4287,
+      "tags": [
+        "agent-skills",
+        "claude-code",
+        "claude-skills",
+        "launch-video",
+        "motion-design",
+        "remotion"
+      ],
+      "category": "AI / Agent",
+      "homepage": "",
+      "readmeIntro": "This one-minute showcase was made with Studio. The clips are examples of films you can make. Choose one installation method. For the standalone skill, run this in your terminal. npx skills add Leonxlnx/cinetic --skill cinetic-studio Or copy [skills/cinetic-studio](skills/cinetic-studio) into your agent’s skills directory. The [v3 download](https://github.com",
+      "visuals": [
+        {
+          "url": "https://raw.githubusercontent.com/Leonxlnx/cinetic/media/cinetic-v3-launch.gif",
+          "alt": "Cinetic v3 · Motion design for coding agents. A wall of moving pictures folds into the Cinetic mark.",
+          "source": "项目 README 配图",
+          "cachedUrl": "./assets/media/61f3b687373b1f652507.webp"
+        },
+        {
+          "url": "https://raw.githubusercontent.com/Leonxlnx/cinetic/main/.github/sponsor.svg",
+          "alt": "Sponsor Leon Lin on GitHub",
+          "source": "项目 README 配图",
+          "cachedUrl": "./assets/media/22d99b91cf7186c22660.webp"
+        }
+      ]
+    },
+    {
+      "name": "openai/plugins",
+      "description": "OpenAI Plugins",
+      "language": "JavaScript",
+      "stars": 12443,
+      "starsApprox": false,
+      "weeklyStars": 3746,
+      "tags": [],
+      "category": "其他",
+      "homepage": "",
+      "readmeIntro": "This repository contains a curated collection of Codex plugin examples. Each plugin lives under plugins/<name>/ with a required .codex-plugin/plugin.json manifest and optional companion surfaces such as skills/, .app.json, .mcp.json, plugin-level agents/, commands/, hooks.json, assets/, and other supporting files. The default marketplace lives at .agents/plu",
+      "visuals": []
+    },
+    {
       "name": "NousResearch/hermes-agent",
       "description": "The agent that grows with you",
       "language": "Python",
-      "stars": 274599,
+      "stars": 274899,
       "starsApprox": false,
-      "weeklyStars": 3944,
+      "weeklyStars": 3706,
       "tags": [
         "ai",
         "ai-agent",
@@ -361,76 +378,52 @@
       ],
       "category": "AI / Agent",
       "homepage": "https://hermesagent.com",
-      "readmeIntro": "Use any model you want — [Nous Portal](https://portal.nousresearch.com), OpenRouter, OpenAI, your own endpoint, and [many others](https://hermes-agent.nousresearch.com/docs/integrations/providers). Switch with hermes model — no code changes, no lock-in. curl -fsSL https://hermes-agent.nousresearch.com/install.sh | bash > Heads up: Native Windows runs Hermes ",
+      "readmeIntro": "Hermes remembers your preferences, searches past conversations, and turns complex tasks into reusable skills. Run it on your laptop or a server and pick up the conversation from your phone. Use any model you want — [Nous Portal](https://portal.nousresearch.com), OpenRouter, OpenAI, your own endpoint, and [many others](https://hermesagent.com/docs/integration",
       "visuals": [
         {
           "url": "https://raw.githubusercontent.com/NousResearch/hermes-agent/main/assets/banner.png",
           "alt": "Hermes Agent",
           "source": "项目 README 配图",
           "cachedUrl": "./assets/media/166d1bec3ab944d9627a.webp"
-        }
-      ]
-    },
-    {
-      "name": "openai/plugins",
-      "description": "OpenAI Plugins",
-      "language": "JavaScript",
-      "stars": 12278,
-      "starsApprox": false,
-      "weeklyStars": 3634,
-      "tags": [],
-      "category": "其他",
-      "homepage": "",
-      "readmeIntro": "This repository contains a curated collection of Codex plugin examples. Each plugin lives under plugins/<name>/ with a required .codex-plugin/plugin.json manifest and optional companion surfaces such as skills/, .app.json, .mcp.json, plugin-level agents/, commands/, hooks.json, assets/, and other supporting files. The default marketplace lives at .agents/plu",
-      "visuals": []
-    },
-    {
-      "name": "koala73/worldmonitor",
-      "description": "Open-source real-time global intelligence dashboard, REST API, and MCP server — live geopolitics, conflicts, shipping chokepoints, markets, and country risk.",
-      "language": "TypeScript",
-      "stars": 95751,
-      "starsApprox": false,
-      "weeklyStars": 2563,
-      "tags": [
-        "agent",
-        "ai",
-        "dashboard",
-        "gemini-cli-extension",
-        "geopolitics",
-        "mcp",
-        "mcp-server",
-        "monitoring",
-        "news",
-        "opensource",
-        "osint",
-        "palantir",
-        "situation"
-      ],
-      "category": "AI / Agent",
-      "homepage": "https://www.worldmonitor.app",
-      "readmeIntro": "Curated news & OSINT feeds from attributed global providers, live conflict, maritime, aviation, market, cyber, and climate layers — one live map. — AI analyst, scheduled digests & alerts, higher MCP limits, from $39.99/mo. &nbsp;·&nbsp; Prefer your own infrastructure? [Self-host it](#quick-start) — AGPL-3.0, $0. World Monitor is open source (AGPL-3.0) and th",
-      "visuals": [
-        {
-          "url": "https://raw.githubusercontent.com/koala73/worldmonitor/main/docs/images/worldmonitor-7-mar-2026.jpg",
-          "alt": "World Monitor Dashboard",
-          "source": "项目 README 配图",
-          "cachedUrl": "./assets/media/9106b9a8a7dd15a9a584.webp"
         },
         {
-          "url": "https://raw.githubusercontent.com/koala73/worldmonitor/main/docs/images/tui/overview.webp",
-          "alt": "World Monitor terminal dashboard",
+          "url": "https://raw.githubusercontent.com/NousResearch/hermes-agent/main/assets/install-desktop.svg",
+          "alt": "项目 README 官方配图",
           "source": "项目 README 配图",
-          "cachedUrl": "./assets/media/121c2ffcdabdd76987a1.webp"
+          "cachedUrl": "./assets/media/492228df0191bf5f57b8.webp"
+        },
+        {
+          "url": "https://raw.githubusercontent.com/NousResearch/hermes-agent/main/assets/install-cli.svg",
+          "alt": "项目 README 官方配图",
+          "source": "项目 README 配图",
+          "cachedUrl": "./assets/media/56fec6e92d4a822655f4.webp"
         }
       ]
+    },
+    {
+      "name": "google-gemini/gemini-skills",
+      "description": "Skills for the Gemini API, SDK and model/agent interactions",
+      "language": "Python",
+      "stars": 7447,
+      "starsApprox": false,
+      "weeklyStars": 2090,
+      "tags": [
+        "gemini",
+        "gemini-api",
+        "skills"
+      ],
+      "category": "AI / Agent",
+      "homepage": "https://ai.google.dev/gemini-api/docs",
+      "readmeIntro": "A library of skills for the Gemini API, SDK and model interactions. LLMs have fixed knowledge, being trained at a specific point in time. Software dev is fast paced and changes often, where new libraries are launched every day This leaves a knowledge gap that language models can't solve on their own. For example, models don't know about themselves when they'",
+      "visuals": []
     },
     {
       "name": "langbot-app/LangBot",
       "description": "AI agents that work in your chats - 让 AI 在对话里干活 / Workflow、Agent、Knowledge、Plugins / Bots for Discord / Slack / LINE / Telegram / WeChat(企业微信, 企微智能机器人, 公众号) / 飞书 / 钉钉 / QQ / WhatsApp / Matrix e.g. Integrated with ChatGPT(GPT Astra), DeepSeek, Dify, n8n, Langflow, Coze, Claude, Gemini, GLM, Ollama, SiliconFlow, Kimi, openclaw / hermes agent, Multica",
       "language": "Python",
-      "stars": 26094,
+      "stars": 26329,
       "starsApprox": false,
-      "weeklyStars": 2531,
+      "weeklyStars": 1952,
       "tags": [
         "agent",
         "coze",
@@ -478,92 +471,44 @@
       ]
     },
     {
-      "name": "zed-industries/gpui",
-      "description": "A GPU-accelerated, open-source UI framework for Rust that combines immediate and retained modes. 🚀",
-      "language": "Rust",
-      "stars": 8004,
+      "name": "abhinavxd/libredesk",
+      "description": "Open-source, self-hosted customer support desk in a single binary. A lightweight alternative to Intercom, Zendesk, Chatwoot.",
+      "language": "Go",
+      "stars": 5605,
       "starsApprox": false,
-      "weeklyStars": 2226,
+      "weeklyStars": 1662,
       "tags": [
-        "cross-platform",
-        "desktop",
-        "framework",
-        "gpu",
-        "gpu-acceleration",
-        "gpui",
-        "gui",
-        "mobile",
-        "rust",
-        "web"
-      ],
-      "category": "网页开发",
-      "homepage": "https://gpui.rs/",
-      "readmeIntro": "GPUI is a GPU-accelerated UI framework for Rust from the creators of [Zed](https://zed.dev) and [Delta](https://delta.dev). It runs natively on macOS, Windows, Linux, and FreeBSD, and in the browser via WebAssembly. iOS support is experimental. GPUI is free and open source under Apache-2.0. GPUI is pre-1.0 and evolves actively alongside Zed and Delta, so rel",
-      "visuals": []
-    },
-    {
-      "name": "jesdga95/basalt",
-      "description": "Local inference engine optimized for NVIDIA Blackwell",
-      "language": "C++",
-      "stars": 8644,
-      "starsApprox": false,
-      "weeklyStars": 2194,
-      "tags": [
-        "blackwell",
-        "cuda",
-        "llm-inference",
-        "local-llm",
-        "moe",
-        "nvidia"
+        "ai-agent",
+        "chat-widget",
+        "customer-service",
+        "customer-success",
+        "customer-support",
+        "customer-support-automation",
+        "golang",
+        "helpcenter",
+        "helpdesk",
+        "intercom",
+        "knowledge-base",
+        "livechat",
+        "omnichannel",
+        "self-hosted",
+        "support",
+        "ticketing-system",
+        "vue",
+        "zendesk"
       ],
       "category": "其他",
-      "homepage": "https://basaltllm.com",
-      "readmeIntro": "Basalt is a local inference engine for large language models: Qwen3.8-Flash-Next, DeepSeek-V4.1-Flash, Qwen3.8-27B, Qwen4-35B-A3B, Qwen3.6-35B-A3B, Hy4-flash, Inkling 2 Mini, ERNIE-5.5-Flash, Gemma 4, GLM-5.3-Flash, Mistral 5 Nano and Muse Glimmer 1.5. It runs on an NVIDIA Blackwell GPU (sm120) on Linux and Windows x64, and on the integrated Blackwell of the",
-      "visuals": [
-        {
-          "url": "https://raw.githubusercontent.com/jesdga95/basalt/main/assets/basalt-lockup-light.png",
-          "alt": "Basalt",
-          "source": "项目 README 配图",
-          "cachedUrl": "./assets/media/0f9603f903d18a3f5a76.webp"
-        },
-        {
-          "url": "https://raw.githubusercontent.com/jesdga95/basalt/main/docs/img/frontend.webp",
-          "alt": "The Basalt web UI while a reply streams",
-          "source": "项目 README 配图",
-          "cachedUrl": "./assets/media/c65057e63e8bcea5a6a7.webp"
-        },
-        {
-          "url": "https://raw.githubusercontent.com/jesdga95/basalt/main/assets/donate/github.svg",
-          "alt": "Sponsor on GitHub",
-          "source": "项目 README 配图",
-          "cachedUrl": "./assets/media/70a05db84ba56e819be8.webp"
-        }
-      ]
-    },
-    {
-      "name": "google-gemini/gemini-skills",
-      "description": "Skills for the Gemini API, SDK and model/agent interactions",
-      "language": "Python",
-      "stars": 7103,
-      "starsApprox": false,
-      "weeklyStars": 1508,
-      "tags": [
-        "gemini",
-        "gemini-api",
-        "skills"
-      ],
-      "category": "AI / Agent",
-      "homepage": "https://ai.google.dev/gemini-api/docs",
-      "readmeIntro": "A library of skills for the Gemini API, SDK and model interactions. LLMs have fixed knowledge, being trained at a specific point in time. Software dev is fast paced and changes often, where new libraries are launched every day This leaves a knowledge gap that language models can't solve on their own. For example, models don't know about themselves when they'",
+      "homepage": "https://libredesk.io",
+      "readmeIntro": "srcset=\"https://s3.ap-south-1.amazonaws.com/libredesk.io/libredeskwhite.png?v=2\"> srcset=\"https://s3.ap-south-1.amazonaws.com/libredesk.io/libredeskblack.png?v=3\"> src=\"https://s3.ap-south-1.amazonaws.com/libredesk.io/libredeskwhite.png?v=4\" Visit [libredesk.io](https://libredesk.io) for more info. Check out the [live demo](https://demo.libredesk.io/). See [",
       "visuals": []
     },
     {
       "name": "shiyu-coder/Kronos",
       "description": "Kronos: A Foundation Model for the Language of Financial Markets",
       "language": "Python",
-      "stars": 50310,
+      "stars": 50398,
       "starsApprox": false,
-      "weeklyStars": 1443,
+      "weeklyStars": 1507,
       "tags": [],
       "category": "开发工具",
       "homepage": "",

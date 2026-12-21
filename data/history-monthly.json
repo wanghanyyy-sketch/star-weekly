@@ -2777,5 +2777,96 @@
         "monthlyStars": 3233
       }
     ]
+  },
+  {
+    "date": "2026-12-21",
+    "collectedAt": "2026-12-21T01:43:08Z",
+    "repos": [
+      {
+        "name": "stablyai/orca",
+        "stars": 199065,
+        "monthlyStars": 68391
+      },
+      {
+        "name": "pingdotgg/t3code",
+        "stars": 106694,
+        "monthlyStars": 40056
+      },
+      {
+        "name": "BaaRai/ARTEX",
+        "stars": 47765,
+        "monthlyStars": 34850
+      },
+      {
+        "name": "elementalsouls/Claude-BugHunter",
+        "stars": 39960,
+        "monthlyStars": 26947
+      },
+      {
+        "name": "obra/superpowers",
+        "stars": 341343,
+        "monthlyStars": 21489
+      },
+      {
+        "name": "mvanhorn/last30days-skill",
+        "stars": 86201,
+        "monthlyStars": 15273
+      },
+      {
+        "name": "VoltAgent/awesome-design-md",
+        "stars": 143343,
+        "monthlyStars": 15222
+      },
+      {
+        "name": "HKUDS/CLI-Anything",
+        "stars": 74997,
+        "monthlyStars": 14224
+      },
+      {
+        "name": "anthropics/skills",
+        "stars": 210262,
+        "monthlyStars": 12753
+      },
+      {
+        "name": "kajisho5/ffmpeg-skill",
+        "stars": 18144,
+        "monthlyStars": 9511
+      },
+      {
+        "name": "cursor/plugins",
+        "stars": 26679,
+        "monthlyStars": 8997
+      },
+      {
+        "name": "mksglu/context-mode",
+        "stars": 43249,
+        "monthlyStars": 8968
+      },
+      {
+        "name": "google-labs-code/stitch-skills",
+        "stars": 18576,
+        "monthlyStars": 7815
+      },
+      {
+        "name": "p-e-w/heretic",
+        "stars": 48883,
+        "monthlyStars": 6220
+      },
+      {
+        "name": "LadybirdBrowser/ladybird",
+        "stars": 72482,
+        "monthlyStars": 5531
+      },
+      {
+        "name": "openai/plugins",
+        "stars": 12443,
+        "monthlyStars": 4445
+      },
+      {
+        "name": "MengTo/Skills",
+        "stars": 11688,
+        "monthlyStars": 3700
+      }
+    ]
   }
 ]
