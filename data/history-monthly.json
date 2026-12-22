@@ -2868,5 +2868,101 @@
         "monthlyStars": 3700
       }
     ]
+  },
+  {
+    "date": "2026-12-22",
+    "collectedAt": "2026-12-22T01:19:49Z",
+    "repos": [
+      {
+        "name": "stablyai/orca",
+        "stars": 202110,
+        "monthlyStars": 70792
+      },
+      {
+        "name": "pingdotgg/t3code",
+        "stars": 107789,
+        "monthlyStars": 39454
+      },
+      {
+        "name": "BaaRai/ARTEX",
+        "stars": 48805,
+        "monthlyStars": 34294
+      },
+      {
+        "name": "elementalsouls/Claude-BugHunter",
+        "stars": 40189,
+        "monthlyStars": 25257
+      },
+      {
+        "name": "obra/superpowers",
+        "stars": 341853,
+        "monthlyStars": 21084
+      },
+      {
+        "name": "VoltAgent/awesome-design-md",
+        "stars": 143849,
+        "monthlyStars": 15657
+      },
+      {
+        "name": "mvanhorn/last30days-skill",
+        "stars": 86513,
+        "monthlyStars": 15040
+      },
+      {
+        "name": "HKUDS/CLI-Anything",
+        "stars": 75191,
+        "monthlyStars": 13616
+      },
+      {
+        "name": "anthropics/skills",
+        "stars": 210589,
+        "monthlyStars": 12731
+      },
+      {
+        "name": "lemomo-ai/lemo-opuscar",
+        "stars": 31685,
+        "monthlyStars": 12331
+      },
+      {
+        "name": "mksglu/context-mode",
+        "stars": 43689,
+        "monthlyStars": 9475
+      },
+      {
+        "name": "kajisho5/ffmpeg-skill",
+        "stars": 18396,
+        "monthlyStars": 9265
+      },
+      {
+        "name": "cursor/plugins",
+        "stars": 26933,
+        "monthlyStars": 9011
+      },
+      {
+        "name": "google-labs-code/stitch-skills",
+        "stars": 18661,
+        "monthlyStars": 7539
+      },
+      {
+        "name": "p-e-w/heretic",
+        "stars": 49515,
+        "monthlyStars": 7051
+      },
+      {
+        "name": "LadybirdBrowser/ladybird",
+        "stars": 72597,
+        "monthlyStars": 5655
+      },
+      {
+        "name": "openai/plugins",
+        "stars": 12633,
+        "monthlyStars": 4655
+      },
+      {
+        "name": "MengTo/Skills",
+        "stars": 12469,
+        "monthlyStars": 4143
+      }
+    ]
   }
 ]

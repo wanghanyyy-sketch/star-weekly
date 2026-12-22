@@ -1,5 +1,5 @@
 {
-  "collectedAt": "2026-12-21T01:43:08Z",
+  "collectedAt": "2026-12-22T01:19:49Z",
   "source": "https://github.com/trending?since=monthly",
   "sourceOriginal": "https://github.com/trending?since=monthly",
   "mode": "live",
@@ -9,9 +9,9 @@
       "name": "stablyai/orca",
       "description": "Orca lets you run a fleet of bots with your own subscription (e.g. Claude Code, Grok, Agy, Codex). Available on desktop, mobile and remote runtime.",
       "language": "TypeScript",
-      "stars": 199065,
+      "stars": 202110,
       "starsApprox": false,
-      "monthlyStars": 68391,
+      "monthlyStars": 70792,
       "tags": [
         "ade",
         "agent-ide",
@@ -62,9 +62,9 @@
       "name": "pingdotgg/t3code",
       "description": "The best way to control Claude Code, Codex and more from any computer or phone",
       "language": "TypeScript",
-      "stars": 106694,
+      "stars": 107789,
       "starsApprox": false,
-      "monthlyStars": 40056,
+      "monthlyStars": 39454,
       "tags": [
         "agent-orchestration",
         "agents",
@@ -97,9 +97,9 @@
       "name": "BaaRai/ARTEX",
       "description": "ARTEX: AI autonomous penetration testing system. Self-hosted, model-agnostic, evidence-backed findings. Community continuation of Autumn-27/ARTEX, AGPL-3.0.",
       "language": "Go",
-      "stars": 47765,
+      "stars": 48805,
       "starsApprox": false,
-      "monthlyStars": 34850,
+      "monthlyStars": 34294,
       "tags": [
         "ai",
         "ai-agents",
@@ -150,9 +150,9 @@
       "name": "elementalsouls/Claude-BugHunter",
       "description": "A Claude Code skill bundle for bug hunting and external red-team work - 88 skills, 17 slash commands, 681 disclosed-report patterns curated across 24 core vulnerability classes, plus enterprise identity + infrastructure attack matrices.",
       "language": "Python",
-      "stars": 39960,
+      "stars": 40189,
       "starsApprox": false,
-      "monthlyStars": 26947,
+      "monthlyStars": 25257,
       "tags": [
         "ai-security",
         "anthropic",
@@ -199,9 +199,9 @@
       "name": "obra/superpowers",
       "description": "An agentic skills framework & software development methodology that works.",
       "language": "Shell",
-      "stars": 341343,
+      "stars": 341853,
       "starsApprox": false,
-      "monthlyStars": 21489,
+      "monthlyStars": 21084,
       "tags": [
         "ai",
         "brainstorming",
@@ -218,12 +218,42 @@
       "visuals": []
     },
     {
+      "name": "VoltAgent/awesome-design-md",
+      "description": "A collection of DESIGN.md files analysis by popular brand design systems. Drop one into your project and let coding agents generate a matching UI.",
+      "language": "未知",
+      "stars": 143849,
+      "starsApprox": false,
+      "monthlyStars": 15657,
+      "tags": [
+        "awesome-list",
+        "design-md",
+        "design-system",
+        "design-tokens",
+        "figma",
+        "landing-page",
+        "vibe-coding",
+        "vibe-design",
+        "vibecoding"
+      ],
+      "category": "AI / Agent",
+      "homepage": "https://getdesign.md/design-md-pro",
+      "readmeIntro": "Copy a DESIGN.md into your project, tell your AI agent “build me a page that looks like this,” and generate high-quality UI that stays visually consistent with the design language. Built with real design depth — including analyzed patterns, tokens, and rules — for high-quality UI generation, not surface-level outputs. DESIGN.md is a plain-text design system ",
+      "visuals": [
+        {
+          "url": "https://raw.githubusercontent.com/VoltAgent/awesome-design-md/main/assets/design-md-pro.svg",
+          "alt": "DESIGN.md Pro",
+          "source": "项目 README 配图",
+          "cachedUrl": "./assets/media/4461a54d79f2ebdbdc75.webp"
+        }
+      ]
+    },
+    {
       "name": "mvanhorn/last30days-skill",
       "description": "The #1 agentic social search engine. AI agent skill that researches any topic across Reddit, X, YouTube, TikTok, HN, Polymarket & 15+ sources.",
       "language": "Python",
-      "stars": 86201,
+      "stars": 86513,
       "starsApprox": false,
-      "monthlyStars": 15273,
+      "monthlyStars": 15040,
       "tags": [
         "agent-skills",
         "ai-agents",
@@ -272,35 +302,12 @@
       ]
     },
     {
-      "name": "VoltAgent/awesome-design-md",
-      "description": "A collection of DESIGN.md files analysis by popular brand design systems. Drop one into your project and let coding agents generate a matching UI.",
-      "language": "未知",
-      "stars": 143343,
-      "starsApprox": false,
-      "monthlyStars": 15222,
-      "tags": [
-        "awesome-list",
-        "design-md",
-        "design-system",
-        "design-tokens",
-        "figma",
-        "landing-page",
-        "vibe-coding",
-        "vibe-design",
-        "vibecoding"
-      ],
-      "category": "AI / Agent",
-      "homepage": "https://getdesign.md/design-md-pro",
-      "readmeIntro": "Copy a DESIGN.md into your project, tell your AI agent “build me a page that looks like this,” and generate high-quality UI that stays visually consistent with the design language. Built with real design depth — including analyzed patterns, tokens, and rules — for high-quality UI generation, not surface-level outputs. DESIGN.md is a plain-text design system ",
-      "visuals": []
-    },
-    {
       "name": "HKUDS/CLI-Anything",
       "description": "\"CLI-Anything: Making ALL Software Agent-Native\" -- CLI-Hub: https://clianything.cc/",
       "language": "Python",
-      "stars": 74997,
+      "stars": 75191,
       "starsApprox": false,
-      "monthlyStars": 14224,
+      "monthlyStars": 13616,
       "tags": [],
       "category": "AI / Agent",
       "homepage": "https://clianything.cc/",
@@ -330,9 +337,9 @@
       "name": "anthropics/skills",
       "description": "Public repository for Agent Skills",
       "language": "Python",
-      "stars": 210262,
+      "stars": 210589,
       "starsApprox": false,
-      "monthlyStars": 12753,
+      "monthlyStars": 12731,
       "tags": [
         "agent-skills"
       ],
@@ -342,12 +349,106 @@
       "visuals": []
     },
     {
+      "name": "lemomo-ai/lemo-opuscar",
+      "description": "A toolbox of film styles made in code for Claude Code: 99 ready to use, and your own. Each style is a style prompt plus a demo film made entirely in code by Claude Opus 5.5, with no video model. By Lemomo. · 一套用代码做片的风格工具箱：99 种现成风格，也能做出你自己的",
+      "language": "JavaScript",
+      "stars": 31685,
+      "starsApprox": false,
+      "monthlyStars": 12331,
+      "tags": [
+        "agent-skills",
+        "ai-agents",
+        "ai-short-film",
+        "ai-video",
+        "animation",
+        "canvas",
+        "claude",
+        "claude-code",
+        "claude-code-plugin",
+        "claude-code-skill",
+        "creative-coding",
+        "ffmpeg",
+        "filmmaking",
+        "motion-graphics",
+        "opus-5-5",
+        "prompt-library",
+        "text-to-speech",
+        "threejs",
+        "video-production",
+        "webgl"
+      ],
+      "category": "AI / Agent",
+      "homepage": "https://lemomo-ai.github.io/lemo-opuscar/",
+      "readmeIntro": "> This release was audited and improved with Claude Fable 5.2. > Built for Claude. Claude Fable, Opus and Sonnet all work; set effort to high (in Claude Code, type /effort high). Other models may not reproduce the styles well, so use them with care. 1. Pick a style. Browse the [gallery](https://lemomo-ai.github.io/lemo-opuscar/) by what the picture looks lik",
+      "visuals": [
+        {
+          "url": "https://raw.githubusercontent.com/lemomo-ai/lemo-opuscar/main/docs/readme/cover-en.webp",
+          "alt": "Lemo-Opuscar: the long workbench at night, OPUSCAR set in wood type",
+          "source": "项目 README 配图",
+          "cachedUrl": "./assets/media/9bda124cc81215fc4862.webp"
+        }
+      ]
+    },
+    {
+      "name": "mksglu/context-mode",
+      "description": "Free, local plugin that keeps tool output out of your coding agent's context window. Sandbox and SQLite FTS5 search, 99% fewer bytes in context. Works with Claude Code, Codex, Pi, OMP, OpenCode, Gemini CLI, Copilot CLI and 4 more agents. Zero telemetry.",
+      "language": "JavaScript",
+      "stars": 43689,
+      "starsApprox": false,
+      "monthlyStars": 9475,
+      "tags": [
+        "antigravity",
+        "claude",
+        "claude-code",
+        "claude-code-hooks",
+        "claude-code-plugins",
+        "claude-code-skill",
+        "codex",
+        "codex-cli",
+        "context-mode",
+        "copilot",
+        "cursor-plugin",
+        "kiro",
+        "mcp",
+        "mcp-server",
+        "mcp-tools",
+        "openclaw",
+        "opencode",
+        "pi-agent",
+        "skills",
+        "zed-extension"
+      ],
+      "category": "AI / Agent",
+      "homepage": "https://contextmode.ai/engine",
+      "readmeIntro": "Agents installing this repo: read [install.md](install.md). > The Context Mode plugin is free and local, with its source open on GitHub. Context Mode Gateway is a separate hosted service with its own account and subscription. It takes the same idea from tool output to the whole conversation: Gateway Recall keeps long sessions searchable, and Gateway Memory s",
+      "visuals": [
+        {
+          "url": "https://raw.githubusercontent.com/mksglu/context-mode/main/docs/assets/readme/hero-light.png",
+          "alt": "Context Mode plugin: free and local, zero telemetry, the plugin keeps your data on your machine. Bench of 2026-11-01: 99.4% of out",
+          "source": "项目 README 配图",
+          "cachedUrl": "./assets/media/3ab71aeb135ba55c8aa2.webp"
+        },
+        {
+          "url": "https://raw.githubusercontent.com/mksglu/context-mode/main/docs/assets/readme/npm-downloads-light.png",
+          "alt": "Area chart of npm downloads per day for context-mode, the last 90 days. A daily job redraws it.",
+          "source": "项目 README 配图",
+          "cachedUrl": "./assets/media/f7cf6aa67c17adc6cafe.webp"
+        },
+        {
+          "url": "https://raw.githubusercontent.com/mksglu/context-mode/main/docs/assets/readme/stargazers-light.png",
+          "alt": "Companies that stargazers of mksglu/context-mode name in their GitHub profile, Microsoft, Tencent, Alibaba, ByteDance, Google and ",
+          "source": "项目 README 配图",
+          "cachedUrl": "./assets/media/e657d3ea8689bcc36471.webp"
+        }
+      ]
+    },
+    {
       "name": "kajisho5/ffmpeg-skill",
       "description": "Local video editor for coding agents: 41 FFmpeg tools with a machine-readable contract and an MCP server, for Claude Code, Cursor and Codex. Cut, captions, reframe, loudness, platform exports. No cloud, no API keys.",
       "language": "Python",
-      "stars": 18144,
+      "stars": 18396,
       "starsApprox": false,
-      "monthlyStars": 9511,
+      "monthlyStars": 9265,
       "tags": [
         "agent-skills",
         "ai-agents",
@@ -411,9 +512,9 @@
       "name": "cursor/plugins",
       "description": "Cursor plugin specification and official plugins",
       "language": "TypeScript",
-      "stars": 26679,
+      "stars": 26933,
       "starsApprox": false,
-      "monthlyStars": 8997,
+      "monthlyStars": 9011,
       "tags": [],
       "category": "其他",
       "homepage": "",
@@ -421,65 +522,12 @@
       "visuals": []
     },
     {
-      "name": "mksglu/context-mode",
-      "description": "Free, local plugin that keeps tool output out of your coding agent's context window. Sandbox and SQLite FTS5 search, 99% fewer bytes in context. Works with Claude Code, Codex, Pi, OMP, OpenCode, Gemini CLI, Copilot CLI and 4 more agents. Zero telemetry.",
-      "language": "JavaScript",
-      "stars": 43249,
-      "starsApprox": false,
-      "monthlyStars": 8968,
-      "tags": [
-        "antigravity",
-        "claude",
-        "claude-code",
-        "claude-code-hooks",
-        "claude-code-plugins",
-        "claude-code-skill",
-        "codex",
-        "codex-cli",
-        "context-mode",
-        "copilot",
-        "cursor-plugin",
-        "kiro",
-        "mcp",
-        "mcp-server",
-        "mcp-tools",
-        "openclaw",
-        "opencode",
-        "pi-agent",
-        "skills",
-        "zed-extension"
-      ],
-      "category": "AI / Agent",
-      "homepage": "https://contextmode.ai/engine",
-      "readmeIntro": "Agents installing this repo: read [install.md](install.md). > The Context Mode plugin is free and local, with its source open on GitHub. Context Mode Gateway is a separate hosted service with its own account and subscription. It takes the same idea from tool output to the whole conversation: Gateway Recall keeps long sessions searchable, and Gateway Memory s",
-      "visuals": [
-        {
-          "url": "https://raw.githubusercontent.com/mksglu/context-mode/main/docs/assets/readme/hero-light.png",
-          "alt": "Context Mode plugin: free and local, zero telemetry, the plugin keeps your data on your machine. Bench of 2026-11-01: 99.4% of out",
-          "source": "项目 README 配图",
-          "cachedUrl": "./assets/media/3ab71aeb135ba55c8aa2.webp"
-        },
-        {
-          "url": "https://raw.githubusercontent.com/mksglu/context-mode/main/docs/assets/readme/npm-downloads-light.png",
-          "alt": "Area chart of npm downloads per day for context-mode, the last 90 days. A daily job redraws it.",
-          "source": "项目 README 配图",
-          "cachedUrl": "./assets/media/f7cf6aa67c17adc6cafe.webp"
-        },
-        {
-          "url": "https://raw.githubusercontent.com/mksglu/context-mode/main/docs/assets/readme/stargazers-light.png",
-          "alt": "Companies that stargazers of mksglu/context-mode name in their GitHub profile, Microsoft, Tencent, Alibaba, ByteDance, Google and ",
-          "source": "项目 README 配图",
-          "cachedUrl": "./assets/media/e657d3ea8689bcc36471.webp"
-        }
-      ]
-    },
-    {
       "name": "google-labs-code/stitch-skills",
       "description": "A library of Agent Skills designed to work with the Stitch MCP server. Each skill follows the Agent Skills open standard, for compatibility with coding agents such as Antigravity, Gemini CLI, Claude Code, Cursor.",
       "language": "TypeScript",
-      "stars": 18576,
+      "stars": 18661,
       "starsApprox": false,
-      "monthlyStars": 7815,
+      "monthlyStars": 7539,
       "tags": [
         "Skill",
         "MCP",
@@ -507,9 +555,9 @@
       "name": "p-e-w/heretic",
       "description": "Training-free language model modification: Remove censorship, suppress slop, reduce sycophancy, and more",
       "language": "Python",
-      "stars": 48883,
+      "stars": 49515,
       "starsApprox": false,
-      "monthlyStars": 6220,
+      "monthlyStars": 7051,
       "tags": [
         "abliteration",
         "anti-censorship",
@@ -528,9 +576,9 @@
       "name": "LadybirdBrowser/ladybird",
       "description": "Truly independent web browser",
       "language": "Rust",
-      "stars": 72482,
+      "stars": 72597,
       "starsApprox": false,
-      "monthlyStars": 5531,
+      "monthlyStars": 5655,
       "tags": [
         "browser",
         "browser-engine"
@@ -544,9 +592,9 @@
       "name": "openai/plugins",
       "description": "OpenAI Plugins",
       "language": "JavaScript",
-      "stars": 12443,
+      "stars": 12633,
       "starsApprox": false,
-      "monthlyStars": 4445,
+      "monthlyStars": 4655,
       "tags": [],
       "category": "其他",
       "homepage": "",
@@ -555,15 +603,15 @@
     },
     {
       "name": "MengTo/Skills",
-      "description": "Agent skills for designers and builders using Codex, Claude, Cursor, and other AI coding agents",
+      "description": "Agent skills for designers and builders using Codex, Claude, Cursor, and other AI coding agents. At DesignCode, I teach courses on using AI tools to build apps and games.",
       "language": "HTML",
-      "stars": 11688,
+      "stars": 12469,
       "starsApprox": false,
-      "monthlyStars": 3700,
+      "monthlyStars": 4143,
       "tags": [],
       "category": "AI / Agent",
-      "homepage": "",
-      "readmeIntro": "These are the skills I open sourced from my landing pages, games and films. Give a linked SKILL.md to Codex, Claude Code or Cursor with the page or scene you want to build. I built Rain Hollow, an old-school Diablo-inspired game with procedural dungeons, using Astra 6.3. I used Muse Video 2 to study how the bosses move, then rebuilt the attacks in Three.js. ",
+      "homepage": "https://designcode.io",
+      "readmeIntro": "These are the skills I open sourced from my landing pages, games and films. Give a linked SKILL.md to Codex, Claude Code or Cursor with the page or scene you want to build. At [DesignCode](https://designcode.io), I teach courses on using AI tools to build apps and games. I built Rain Hollow, an old-school Diablo-inspired game with procedural dungeons, using ",
       "visuals": [
         {
           "url": "https://raw.githubusercontent.com/MengTo/Skills/main/assets/landing-page-skills.gif",
