@@ -2569,5 +2569,91 @@
         "weeklyStars": 830
       }
     ]
+  },
+  {
+    "date": "2026-12-23",
+    "collectedAt": "2026-12-23T01:22:04Z",
+    "repos": [
+      {
+        "name": "Ray-lea/Argus",
+        "stars": 32937,
+        "weeklyStars": 11708
+      },
+      {
+        "name": "Leonxlnx/cinetic",
+        "stars": 10467,
+        "weeklyStars": 8028
+      },
+      {
+        "name": "twobirdsfly/Hentai-Park",
+        "stars": 24378,
+        "weeklyStars": 7768
+      },
+      {
+        "name": "mattpocock/skills",
+        "stars": 355467,
+        "weeklyStars": 7707
+      },
+      {
+        "name": "BitterSecurity/Decepticon",
+        "stars": 22665,
+        "weeklyStars": 7614
+      },
+      {
+        "name": "shanraisshan/claude-code-best-practice",
+        "stars": 75183,
+        "weeklyStars": 5211
+      },
+      {
+        "name": "openai/plugins",
+        "stars": 12793,
+        "weeklyStars": 3920
+      },
+      {
+        "name": "fastrepl/anarlog",
+        "stars": 13271,
+        "weeklyStars": 2823
+      },
+      {
+        "name": "sickn33/agentic-awesome-skills",
+        "stars": 54201,
+        "weeklyStars": 2515
+      },
+      {
+        "name": "google-gemini/gemini-skills",
+        "stars": 7765,
+        "weeklyStars": 2379
+      },
+      {
+        "name": "danieldaeschle/rusty-teams",
+        "stars": 3775,
+        "weeklyStars": 2253
+      },
+      {
+        "name": "horizon-rust/horizon",
+        "stars": 15770,
+        "weeklyStars": 2217
+      },
+      {
+        "name": "commaai/openpilot",
+        "stars": 66570,
+        "weeklyStars": 2160
+      },
+      {
+        "name": "HKUDS/Vibe-Trading",
+        "stars": 42430,
+        "weeklyStars": 2103
+      },
+      {
+        "name": "0x4m4/hexstrike-ai",
+        "stars": 16437,
+        "weeklyStars": 1867
+      },
+      {
+        "name": "deepseek-ai/3FS",
+        "stars": 12142,
+        "weeklyStars": 1383
+      }
+    ]
   }
 ]

@@ -2964,5 +2964,96 @@
         "monthlyStars": 4143
       }
     ]
+  },
+  {
+    "date": "2026-12-23",
+    "collectedAt": "2026-12-23T01:22:16Z",
+    "repos": [
+      {
+        "name": "stablyai/orca",
+        "stars": 204998,
+        "monthlyStars": 72467
+      },
+      {
+        "name": "pingdotgg/t3code",
+        "stars": 108861,
+        "monthlyStars": 38900
+      },
+      {
+        "name": "BaaRai/ARTEX",
+        "stars": 49837,
+        "monthlyStars": 34089
+      },
+      {
+        "name": "heygen-com/hyperframes",
+        "stars": 112214,
+        "monthlyStars": 24312
+      },
+      {
+        "name": "elementalsouls/Claude-BugHunter",
+        "stars": 40409,
+        "monthlyStars": 23986
+      },
+      {
+        "name": "obra/superpowers",
+        "stars": 342384,
+        "monthlyStars": 20925
+      },
+      {
+        "name": "VoltAgent/awesome-design-md",
+        "stars": 144428,
+        "monthlyStars": 16063
+      },
+      {
+        "name": "mvanhorn/last30days-skill",
+        "stars": 86823,
+        "monthlyStars": 14720
+      },
+      {
+        "name": "HKUDS/CLI-Anything",
+        "stars": 75366,
+        "monthlyStars": 13189
+      },
+      {
+        "name": "anthropics/skills",
+        "stars": 210943,
+        "monthlyStars": 12610
+      },
+      {
+        "name": "lemomo-ai/lemo-opuscar",
+        "stars": 32132,
+        "monthlyStars": 12372
+      },
+      {
+        "name": "mksglu/context-mode",
+        "stars": 43938,
+        "monthlyStars": 9706
+      },
+      {
+        "name": "cursor/plugins",
+        "stars": 27177,
+        "monthlyStars": 8970
+      },
+      {
+        "name": "p-e-w/heretic",
+        "stars": 49636,
+        "monthlyStars": 7277
+      },
+      {
+        "name": "google-labs-code/stitch-skills",
+        "stars": 18752,
+        "monthlyStars": 7174
+      },
+      {
+        "name": "MengTo/Skills",
+        "stars": 13172,
+        "monthlyStars": 4888
+      },
+      {
+        "name": "openai/plugins",
+        "stars": 12793,
+        "monthlyStars": 4790
+      }
+    ]
   }
 ]

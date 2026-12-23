@@ -1,5 +1,5 @@
 {
-  "collectedAt": "2026-12-22T01:19:38Z",
+  "collectedAt": "2026-12-23T01:22:04Z",
   "source": "https://github.com/trending?since=weekly",
   "sourceOriginal": "https://github.com/trending?since=weekly",
   "mode": "live",
@@ -9,9 +9,9 @@
       "name": "Ray-lea/Argus",
       "description": "现代 Windows 任务管理器 · A modern task manager for Windows, built with Rust and GPUI Kit.",
       "language": "Rust",
-      "stars": 31082,
+      "stars": 32937,
       "starsApprox": false,
-      "weeklyStars": 11237,
+      "weeklyStars": 11708,
       "tags": [
         "gpui",
         "process-manager",
@@ -46,12 +46,45 @@
       ]
     },
     {
+      "name": "Leonxlnx/cinetic",
+      "description": "Cinematic launch films and motion design from code, directed by your coding agent.",
+      "language": "TypeScript",
+      "stars": 10467,
+      "starsApprox": false,
+      "weeklyStars": 8028,
+      "tags": [
+        "agent-skills",
+        "claude-code",
+        "claude-skills",
+        "launch-video",
+        "motion-design",
+        "remotion"
+      ],
+      "category": "AI / Agent",
+      "homepage": "",
+      "readmeIntro": "This one-minute showcase was made with Studio. The clips are examples of films you can make. Choose one installation method. For the standalone skill, run this in your terminal. npx skills add Leonxlnx/cinetic --skill cinetic-studio Or copy [skills/cinetic-studio](skills/cinetic-studio) into your agent’s skills directory. The [v3 download](https://github.com",
+      "visuals": [
+        {
+          "url": "https://raw.githubusercontent.com/Leonxlnx/cinetic/media/cinetic-v3-launch.gif",
+          "alt": "Cinetic v3 · Motion design for coding agents. A wall of moving pictures folds into the Cinetic mark.",
+          "source": "项目 README 配图",
+          "cachedUrl": "./assets/media/61f3b687373b1f652507.webp"
+        },
+        {
+          "url": "https://raw.githubusercontent.com/Leonxlnx/cinetic/main/.github/sponsor.svg",
+          "alt": "Sponsor Leon Lin on GitHub",
+          "source": "项目 README 配图",
+          "cachedUrl": "./assets/media/22d99b91cf7186c22660.webp"
+        }
+      ]
+    },
+    {
       "name": "twobirdsfly/Hentai-Park",
       "description": "跨平台成人内容聚合客户端：图集、视频、音声、小说与游戏资源，支持聚合搜索、排行榜、阅读播放、订阅追更、离线下载与隐私保护 | Cross-platform adult content client for images, videos, asmr, novels and game resources; unified search, rankings, reading, playback, subscriptions, offline downloads and privacy controls",
       "language": "TypeScript",
-      "stars": 23648,
+      "stars": 24378,
       "starsApprox": false,
-      "weeklyStars": 9060,
+      "weeklyStars": 7768,
       "tags": [],
       "category": "开发工具",
       "homepage": "",
@@ -66,12 +99,25 @@
       ]
     },
     {
+      "name": "mattpocock/skills",
+      "description": "Skills for Real Engineers. Straight from my .agents directory.",
+      "language": "Shell",
+      "stars": 355467,
+      "starsApprox": false,
+      "weeklyStars": 7707,
+      "tags": [],
+      "category": "AI / Agent",
+      "homepage": "https://aihero.dev/skills",
+      "readmeIntro": "My agent skills that I use every day to do real engineering - not vibe coding. Developing real applications is hard. Approaches like GSD, BMAD, and Spec-Kit try to help by owning the process. But while doing so, they take away your control and make bugs in the process hard to resolve. These skills are designed to be small, easy to adapt, and composable. They",
+      "visuals": []
+    },
+    {
       "name": "BitterSecurity/Decepticon",
       "description": "Autonomous Hacking Agent for Red Team",
       "language": "Python",
-      "stars": 21918,
+      "stars": 22665,
       "starsApprox": false,
-      "weeklyStars": 8514,
+      "weeklyStars": 7614,
       "tags": [
         "agent",
         "ai",
@@ -112,58 +158,12 @@
       ]
     },
     {
-      "name": "mattpocock/skills",
-      "description": "Skills for Real Engineers. Straight from my .agents directory.",
-      "language": "Shell",
-      "stars": 354674,
-      "starsApprox": false,
-      "weeklyStars": 7815,
-      "tags": [],
-      "category": "AI / Agent",
-      "homepage": "https://aihero.dev/skills",
-      "readmeIntro": "My agent skills that I use every day to do real engineering - not vibe coding. Developing real applications is hard. Approaches like GSD, BMAD, and Spec-Kit try to help by owning the process. But while doing so, they take away your control and make bugs in the process hard to resolve. These skills are designed to be small, easy to adapt, and composable. They",
-      "visuals": []
-    },
-    {
-      "name": "Leonxlnx/cinetic",
-      "description": "Cinematic launch films and motion design from code, directed by your coding agent.",
-      "language": "TypeScript",
-      "stars": 8897,
-      "starsApprox": false,
-      "weeklyStars": 6203,
-      "tags": [
-        "agent-skills",
-        "claude-code",
-        "claude-skills",
-        "launch-video",
-        "motion-design",
-        "remotion"
-      ],
-      "category": "AI / Agent",
-      "homepage": "",
-      "readmeIntro": "This one-minute showcase was made with Studio. The clips are examples of films you can make. Choose one installation method. For the standalone skill, run this in your terminal. npx skills add Leonxlnx/cinetic --skill cinetic-studio Or copy [skills/cinetic-studio](skills/cinetic-studio) into your agent’s skills directory. The [v3 download](https://github.com",
-      "visuals": [
-        {
-          "url": "https://raw.githubusercontent.com/Leonxlnx/cinetic/media/cinetic-v3-launch.gif",
-          "alt": "Cinetic v3 · Motion design for coding agents. A wall of moving pictures folds into the Cinetic mark.",
-          "source": "项目 README 配图",
-          "cachedUrl": "./assets/media/61f3b687373b1f652507.webp"
-        },
-        {
-          "url": "https://raw.githubusercontent.com/Leonxlnx/cinetic/main/.github/sponsor.svg",
-          "alt": "Sponsor Leon Lin on GitHub",
-          "source": "项目 README 配图",
-          "cachedUrl": "./assets/media/22d99b91cf7186c22660.webp"
-        }
-      ]
-    },
-    {
       "name": "shanraisshan/claude-code-best-practice",
       "description": "from vibe coding to agentic engineering - practice makes claude perfect",
       "language": "HTML",
-      "stars": 74855,
+      "stars": 75183,
       "starsApprox": false,
-      "weeklyStars": 4857,
+      "weeklyStars": 5211,
       "tags": [
         "agentic-ai",
         "agentic-coding",
@@ -211,38 +211,12 @@
       ]
     },
     {
-      "name": "magnitudedev/magnitude",
-      "description": "Open source inference engine that spreads models across your GPU, RAM, and SSD so they run on everyday Macs and PCs. Works on Apple Silicon, NVIDIA, AMD, Intel, or just a CPU.",
-      "language": "Rust",
-      "stars": 23889,
-      "starsApprox": false,
-      "weeklyStars": 4335,
-      "tags": [],
-      "category": "其他",
-      "homepage": "https://magnitude.dev",
-      "readmeIntro": "Magnitude is an open source inference engine that spreads models across your GPU, RAM, and SSD so they run on everyday Macs and PCs. It works on Apple Silicon, NVIDIA, AMD, Intel, or just a CPU. One click connects it to the agent you already use (Pi, OpenCode, Hermes, Codex, and more). ⭐ Help us reach more developers and grow the Magnitude community. Star th",
-      "visuals": [
-        {
-          "url": "https://raw.githubusercontent.com/magnitudedev/magnitude/main/assets/brand/icon-light.svg",
-          "alt": "Magnitude icon",
-          "source": "项目 README 配图",
-          "cachedUrl": "./assets/media/ddadb25295c748483dd5.webp"
-        },
-        {
-          "url": "https://raw.githubusercontent.com/magnitudedev/magnitude/main/assets/benchmarks/machines-light.svg",
-          "alt": "Decode speed of Qwen 3.8 Flash Next and DeepSeek V4.1 Flash across Mac mini M5 Pro, RTX 3090, DGX Spark, and RTX 5090",
-          "source": "项目 README 配图",
-          "cachedUrl": "./assets/media/735c58804c467c2f35d3.webp"
-        }
-      ]
-    },
-    {
       "name": "openai/plugins",
       "description": "OpenAI Plugins",
       "language": "JavaScript",
-      "stars": 12633,
+      "stars": 12793,
       "starsApprox": false,
-      "weeklyStars": 3891,
+      "weeklyStars": 3920,
       "tags": [],
       "category": "其他",
       "homepage": "",
@@ -250,48 +224,149 @@
       "visuals": []
     },
     {
-      "name": "NousResearch/hermes-agent",
-      "description": "The agent that grows with you",
-      "language": "Python",
-      "stars": 275222,
+      "name": "fastrepl/anarlog",
+      "description": "Open-source, local-first AI notepad for private meetings. Bot-free, local SQLite, BYOK & native Rust/GPUI alternative to Granola.",
+      "language": "Rust",
+      "stars": 13271,
       "starsApprox": false,
-      "weeklyStars": 3412,
+      "weeklyStars": 2823,
       "tags": [
-        "ai",
-        "ai-agent",
-        "ai-agents",
-        "anthropic",
-        "chatgpt",
-        "claude",
-        "claude-code",
-        "codex",
-        "hermes",
-        "hermes-agent",
-        "llm",
-        "nous-research",
-        "openai"
+        "ai-notetaker",
+        "byok",
+        "gpui",
+        "local-first",
+        "mcp",
+        "meeting-notes",
+        "notetaking",
+        "open-source",
+        "privacy",
+        "rust",
+        "sqlite",
+        "typescript",
+        "whisper"
       ],
-      "category": "AI / Agent",
-      "homepage": "https://hermesagent.com",
-      "readmeIntro": "Hermes remembers your preferences, searches past conversations, and turns complex tasks into reusable skills. Run it on your laptop or a server and pick up the conversation from your phone. Use any model you want — [Nous Portal](https://portal.nousresearch.com), OpenRouter, OpenAI, your own endpoint, and [many others](https://hermesagent.com/docs/integration",
+      "category": "网页开发",
+      "homepage": "https://anarlog.so",
+      "readmeIntro": "anarlog is an open-source alternative to Granola. It takes notes in your meetings without sending a bot to join the call: it listens to your device audio, can transcribe on your machine, and keeps your notes in a local SQLite database. Windows and Linux builds (beta) and the macOS DMG are on [anarlog.so/download](https://anarlog.so/download). Every option is",
       "visuals": [
         {
-          "url": "https://raw.githubusercontent.com/NousResearch/hermes-agent/main/assets/banner.png",
-          "alt": "Hermes Agent",
+          "url": "https://raw.githubusercontent.com/fastrepl/anarlog/main/apps/desktop/packaging/icons/stable/128x128@2x.png",
+          "alt": "anarlog icon",
           "source": "项目 README 配图",
-          "cachedUrl": "./assets/media/166d1bec3ab944d9627a.webp"
+          "cachedUrl": "./assets/media/fdcd90ec967f212e721c.webp"
         },
         {
-          "url": "https://raw.githubusercontent.com/NousResearch/hermes-agent/main/assets/install-desktop.svg",
-          "alt": "项目 README 官方配图",
+          "url": "https://raw.githubusercontent.com/fastrepl/anarlog/main/assets/readme/anarlog-2.0-demo.gif",
+          "alt": "Anarlog demo: a sample meeting agenda, live transcript, and summary. The team will launch the beta Friday. Mina will send invites ",
           "source": "项目 README 配图",
-          "cachedUrl": "./assets/media/492228df0191bf5f57b8.webp"
+          "cachedUrl": "./assets/media/cac79903012d6b2e5139.webp"
+        }
+      ]
+    },
+    {
+      "name": "sickn33/agentic-awesome-skills",
+      "description": "3,913+ reusable AI agent skills for Claude Code, Codex, Cursor and Gemini CLI. AAS Core adds local catalog discovery, agent-owned selection and plan preview. CLI, MCP and plugins.",
+      "language": "Python",
+      "stars": 54201,
+      "starsApprox": false,
+      "weeklyStars": 2515,
+      "tags": [
+        "agent-skills",
+        "agentic-skills",
+        "ai-agent-skills",
+        "ai-agents",
+        "ai-coding",
+        "ai-workflows",
+        "antigravity",
+        "antigravity-skills",
+        "claude-code",
+        "claude-code-skills",
+        "codex-cli",
+        "codex-skills",
+        "cursor",
+        "cursor-skills",
+        "developer-tools",
+        "gemini-cli",
+        "gemini-skills",
+        "kiro",
+        "mcp",
+        "skill-library"
+      ],
+      "category": "AI / Agent",
+      "homepage": "https://aaskills.tech/",
+      "readmeIntro": "Agentic Awesome Skills is a library of 3,913+ installable skills for AI coding agents. Each SKILL.md file gives your agent a repeatable way to tackle a task, from reviewing a pull request to planning a database migration. Find and compare skills without leaving your chat.<br> 💬&nbsp;[Join&nbsp;AAS&nbsp;Discussions](https://github.com/sickn33/agentic-awesome-",
+      "visuals": [
+        {
+          "url": "https://raw.githubusercontent.com/sickn33/agentic-awesome-skills/main/assets/trending-global-light.svg",
+          "alt": "GitHub Trending daily, Global Peak #1 on December 21, 2026",
+          "source": "项目 README 配图",
+          "cachedUrl": "./assets/media/7c431f87e6164bbddec9.webp"
         },
         {
-          "url": "https://raw.githubusercontent.com/NousResearch/hermes-agent/main/assets/install-cli.svg",
-          "alt": "项目 README 官方配图",
+          "url": "https://raw.githubusercontent.com/sickn33/agentic-awesome-skills/main/assets/trending-python-light.svg",
+          "alt": "GitHub Trending daily, Python Peak #1 on December 21, 2026",
           "source": "项目 README 配图",
-          "cachedUrl": "./assets/media/56fec6e92d4a822655f4.webp"
+          "cachedUrl": "./assets/media/63c9051f1510eeb0561f.webp"
+        },
+        {
+          "url": "https://raw.githubusercontent.com/sickn33/agentic-awesome-skills/main/assets/topic-light.svg",
+          "alt": "GITHUB TOPIC: Skill Library #1",
+          "source": "项目 README 配图",
+          "cachedUrl": "./assets/media/d03643f95517d7705905.webp"
+        }
+      ]
+    },
+    {
+      "name": "google-gemini/gemini-skills",
+      "description": "Skills for the Gemini API, SDK and model/agent interactions",
+      "language": "Python",
+      "stars": 7765,
+      "starsApprox": false,
+      "weeklyStars": 2379,
+      "tags": [
+        "gemini",
+        "gemini-api",
+        "skills"
+      ],
+      "category": "AI / Agent",
+      "homepage": "https://ai.google.dev/gemini-api/docs",
+      "readmeIntro": "A library of skills for the Gemini API, SDK and model interactions. LLMs have fixed knowledge, being trained at a specific point in time. Software dev is fast paced and changes often, where new libraries are launched every day This leaves a knowledge gap that language models can't solve on their own. For example, models don't know about themselves when they'",
+      "visuals": []
+    },
+    {
+      "name": "danieldaeschle/rusty-teams",
+      "description": "A fast, native Microsoft Teams chat client.",
+      "language": "Rust",
+      "stars": 3775,
+      "starsApprox": false,
+      "weeklyStars": 2253,
+      "tags": [
+        "artcraft",
+        "gpui",
+        "ms-teams",
+        "rust"
+      ],
+      "category": "开发工具",
+      "homepage": "http://rusty-teams.app/",
+      "readmeIntro": "> Unofficial, not affiliated with Microsoft. It uses the same web APIs as the Teams web app, which can change at any time. curl -fsSL https://rusty-teams.app/install.sh | sh brew tap danieldaeschle/rusty-teams https://github.com/danieldaeschle/rusty-teams brew install --cask danieldaeschle/rusty-teams/rusty-teams curl -fsSL https://rusty-teams.app/install.sh",
+      "visuals": [
+        {
+          "url": "https://raw.githubusercontent.com/danieldaeschle/rusty-teams/main/crates/app/assets/icon/teams-fast-256.png",
+          "alt": "Rusty Teams logo",
+          "source": "项目 README 配图",
+          "cachedUrl": "./assets/media/dbe55f63896f20c23a0c.webp"
+        },
+        {
+          "url": "https://raw.githubusercontent.com/danieldaeschle/rusty-teams/main/site/assets/img/promo-youtube.jpg",
+          "alt": "Rusty Teams product tour on YouTube",
+          "source": "项目 README 配图",
+          "cachedUrl": "./assets/media/15a9076df6cb6cea85a4.webp"
+        },
+        {
+          "url": "https://raw.githubusercontent.com/danieldaeschle/rusty-teams/main/site/assets/img/maintainers-danieldaeschle-light.svg",
+          "alt": "Daniel Däschle, creator and maintainer",
+          "source": "项目 README 配图",
+          "cachedUrl": "./assets/media/4e0d36a32343ab234e0f.webp"
         }
       ]
     },
@@ -299,9 +374,9 @@
       "name": "horizon-rust/horizon",
       "description": "Minecraft 26.3 rewritten in Rust.",
       "language": "Rust",
-      "stars": 15587,
+      "stars": 15770,
       "starsApprox": false,
-      "weeklyStars": 3261,
+      "weeklyStars": 2217,
       "tags": [
         "game-engine",
         "gamedev",
@@ -339,59 +414,115 @@
       ]
     },
     {
-      "name": "google-gemini/gemini-skills",
-      "description": "Skills for the Gemini API, SDK and model/agent interactions",
+      "name": "commaai/openpilot",
+      "description": "openpilot is an operating system for robotics. Currently, it upgrades the driver assistance system on 300+ supported cars.",
       "language": "Python",
-      "stars": 7617,
+      "stars": 66570,
       "starsApprox": false,
-      "weeklyStars": 2247,
+      "weeklyStars": 2160,
       "tags": [
-        "gemini",
-        "gemini-api",
-        "skills"
+        "advanced-driver-assistance-systems",
+        "driver-assistance-systems",
+        "robotics"
       ],
-      "category": "AI / Agent",
-      "homepage": "https://ai.google.dev/gemini-api/docs",
-      "readmeIntro": "A library of skills for the Gemini API, SDK and model interactions. LLMs have fixed knowledge, being trained at a specific point in time. Software dev is fast paced and changes often, where new libraries are launched every day This leaves a knowledge gap that language models can't solve on their own. For example, models don't know about themselves when they'",
+      "category": "其他",
+      "homepage": "https://comma.ai/openpilot",
+      "readmeIntro": "Currently, it upgrades the driver assistance system in 325+ supported cars. Quick start: bash <(curl -fsSL openpilot.comma.ai) To use openpilot in a car, you need four things: 1. Supported Device: a comma four, available at [comma.ai/shop/comma-four](https://comma.ai/shop/comma-four). 2. Software: The setup procedure for the comma four allows users to enter ",
       "visuals": []
     },
     {
-      "name": "fastrepl/anarlog",
-      "description": "Open-source, local-first AI notepad for private meetings. Bot-free, local SQLite, BYOK & native Rust/GPUI alternative to Granola.",
-      "language": "Rust",
-      "stars": 12560,
+      "name": "HKUDS/Vibe-Trading",
+      "description": "\"Vibe-Trading: Your Personal Trading Agent\"",
+      "language": "Python",
+      "stars": 42430,
       "starsApprox": false,
-      "weeklyStars": 2079,
+      "weeklyStars": 2103,
       "tags": [
-        "ai-notetaker",
-        "byok",
-        "gpui",
-        "local-first",
+        "ai-agent",
+        "algorithmic-trading",
+        "backtesting",
+        "fintech",
+        "llm",
         "mcp",
-        "meeting-notes",
-        "notetaking",
-        "open-source",
-        "privacy",
-        "rust",
-        "sqlite",
-        "typescript",
-        "whisper"
+        "multi-agent",
+        "python",
+        "quantitative-finance",
+        "trading"
       ],
-      "category": "网页开发",
-      "homepage": "https://anarlog.so",
-      "readmeIntro": "anarlog is an open-source alternative to Granola. It takes notes in your meetings without sending a bot to join the call: it listens to your device audio, can transcribe on your machine, and keeps your notes in a local SQLite database. Windows and Linux builds (beta) and the macOS DMG are on [anarlog.so/download](https://anarlog.so/download). Every option is",
+      "category": "AI / Agent",
+      "homepage": "https://vibetrading.wiki/",
+      "readmeIntro": "🎮 <strong>What if you ran the central bank?</strong> Set interest rates, fight inflation, and avoid a recession in <a href=\"https://monetary.gameanything.cc/game/index.html?lang=en\">Twelve Months at the Bank</a>, built with <a href=\"https://github.com/HKUDS/Game-Anything\">Game-Anything</a>. Barrier option prices stay finite at volatility of 0.2% and below. P",
       "visuals": [
         {
-          "url": "https://raw.githubusercontent.com/fastrepl/anarlog/main/apps/desktop/packaging/icons/stable/128x128@2x.png",
-          "alt": "anarlog icon",
+          "url": "https://raw.githubusercontent.com/HKUDS/Vibe-Trading/main/assets/icon.png",
+          "alt": "Vibe-Trading Logo",
           "source": "项目 README 配图",
-          "cachedUrl": "./assets/media/fdcd90ec967f212e721c.webp"
+          "cachedUrl": "./assets/media/e80f42f4313b1aabd6d5.webp"
         },
         {
-          "url": "https://raw.githubusercontent.com/fastrepl/anarlog/main/assets/readme/anarlog-2.0-demo.gif",
-          "alt": "Anarlog demo: a sample meeting agenda, live transcript, and summary. The team will launch the beta Friday. Mina will send invites ",
+          "url": "https://raw.githubusercontent.com/HKUDS/Vibe-Trading/main/assets/stargazers/carousel.gif",
+          "alt": "Starred by people from 203 organizations across technology, finance, academia, consulting, research, and open source. Affiliations",
           "source": "项目 README 配图",
-          "cachedUrl": "./assets/media/cac79903012d6b2e5139.webp"
+          "cachedUrl": "./assets/media/096b246024d47ccf12e4.webp"
+        },
+        {
+          "url": "https://raw.githubusercontent.com/HKUDS/Vibe-Trading/main/assets/pip-install.svg",
+          "alt": "pip install vibe-trading-ai",
+          "source": "项目 README 配图",
+          "cachedUrl": "./assets/media/916d3cfaee2ca4511350.webp"
+        }
+      ]
+    },
+    {
+      "name": "0x4m4/hexstrike-ai",
+      "description": "HexStrike AI MCP Agents is an advanced MCP server that lets AI agents (Claude, GPT, Copilot, etc.) autonomously run 150+ cybersecurity tools for automated pentesting, vulnerability discovery, bug bounty automation, and security research. Seamlessly bridge LLMs with real-world offensive security capabilities.",
+      "language": "Python",
+      "stars": 16437,
+      "starsApprox": false,
+      "weeklyStars": 1867,
+      "tags": [
+        "0x4m4",
+        "ai",
+        "ai-agents",
+        "ai-cybersecurity",
+        "ai-hacking",
+        "ai-penetration-testing",
+        "ai-security-tool",
+        "artificial-intelligence",
+        "ctf-tools",
+        "generative-ai",
+        "hexstrike",
+        "kali-linux",
+        "kali-tools",
+        "llm",
+        "llm-integration",
+        "mcp",
+        "mcp-server",
+        "mcp-tools",
+        "pentesting",
+        "pentesting-tools"
+      ],
+      "category": "AI / Agent",
+      "homepage": "https://www.hexstrike.com/",
+      "readmeIntro": "HexStrike AI MCP v6.0 features a multi-agent architecture with autonomous AI agents, intelligent decision-making, and vulnerability intelligence. A[AI Agent - Claude/GPT/Copilot] -->|MCP Protocol| B[HexStrike MCP Server v6.0] style A fill:#b71c1c,stroke:#ff5252,stroke-width:3px,color:#fffde7 style B fill:#ff5252,stroke:#b71c1c,stroke-width:4px,color:#fffde7 ",
+      "visuals": [
+        {
+          "url": "https://raw.githubusercontent.com/0x4m4/hexstrike-ai/master/assets/hexstrike-logo.png",
+          "alt": "HexStrike AI Logo",
+          "source": "项目 README 配图",
+          "cachedUrl": "./assets/media/31d3a74be6ef4524f004.webp"
+        },
+        {
+          "url": "https://raw.githubusercontent.com/0x4m4/hexstrike-ai/master/assets/ott-logo.png",
+          "alt": "OTT Cybersecurity LLC Logo",
+          "source": "项目 README 配图",
+          "cachedUrl": "./assets/media/96d4a6ec19bdc1eeb256.webp"
+        },
+        {
+          "url": "https://raw.githubusercontent.com/0x4m4/hexstrike-ai/master/assets/leaksapi-logo.png",
+          "alt": "LeaksAPI Logo",
+          "source": "项目 README 配图",
+          "cachedUrl": "./assets/media/4db36cd7972f30e19da7.webp"
         }
       ]
     },
@@ -399,9 +530,9 @@
       "name": "deepseek-ai/3FS",
       "description": " A high-performance distributed file system designed to address the challenges of AI training and inference workloads. ",
       "language": "C++",
-      "stars": 11611,
+      "stars": 12142,
       "starsApprox": false,
-      "weeklyStars": 830,
+      "weeklyStars": 1383,
       "tags": [
         "ai-infra",
         "distributed-file-system",

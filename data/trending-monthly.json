@@ -1,5 +1,5 @@
 {
-  "collectedAt": "2026-12-22T01:19:49Z",
+  "collectedAt": "2026-12-23T01:22:16Z",
   "source": "https://github.com/trending?since=monthly",
   "sourceOriginal": "https://github.com/trending?since=monthly",
   "mode": "live",
@@ -9,9 +9,9 @@
       "name": "stablyai/orca",
       "description": "Orca lets you run a fleet of bots with your own subscription (e.g. Claude Code, Grok, Agy, Codex). Available on desktop, mobile and remote runtime.",
       "language": "TypeScript",
-      "stars": 202110,
+      "stars": 204998,
       "starsApprox": false,
-      "monthlyStars": 70792,
+      "monthlyStars": 72467,
       "tags": [
         "ade",
         "agent-ide",
@@ -62,9 +62,9 @@
       "name": "pingdotgg/t3code",
       "description": "The best way to control Claude Code, Codex and more from any computer or phone",
       "language": "TypeScript",
-      "stars": 107789,
+      "stars": 108861,
       "starsApprox": false,
-      "monthlyStars": 39454,
+      "monthlyStars": 38900,
       "tags": [
         "agent-orchestration",
         "agents",
@@ -97,9 +97,9 @@
       "name": "BaaRai/ARTEX",
       "description": "ARTEX: AI autonomous penetration testing system. Self-hosted, model-agnostic, evidence-backed findings. Community continuation of Autumn-27/ARTEX, AGPL-3.0.",
       "language": "Go",
-      "stars": 48805,
+      "stars": 49837,
       "starsApprox": false,
-      "monthlyStars": 34294,
+      "monthlyStars": 34089,
       "tags": [
         "ai",
         "ai-agents",
@@ -147,12 +147,65 @@
       ]
     },
     {
+      "name": "heygen-com/hyperframes",
+      "description": "Open-source AI video editor: edit your footage, create and remake any video with Claude Code, Codex or HyperFrames Studio app. Write HTML, render MP4. By HeyGen.",
+      "language": "TypeScript",
+      "stars": 112214,
+      "starsApprox": false,
+      "monthlyStars": 24312,
+      "tags": [
+        "agent-skills",
+        "ai",
+        "ai-agents",
+        "ai-video",
+        "ai-video-editor",
+        "animation",
+        "claude-code",
+        "ffmpeg",
+        "gsap",
+        "html",
+        "html-to-video",
+        "mcp",
+        "motion-graphics",
+        "puppeteer",
+        "remotion-alternative",
+        "rendering",
+        "typescript",
+        "video-editing",
+        "video-editor",
+        "video-generation"
+      ],
+      "category": "AI / Agent",
+      "homepage": "https://hyperframes.studio",
+      "readmeIntro": "HyperFrames is HeyGen's AI video editor for people and agents. Describe a video, bring your own footage, or remake a video you love, and get a real project you can change down to the frame: ask for a bigger title, a faster cut or new captions, and it changes just that. Underneath, HyperFrames is a free, open-source framework (Apache 2.0) for turning HTML, CS",
+      "visuals": [
+        {
+          "url": "https://raw.githubusercontent.com/heygen-com/hyperframes/main/docs/logo/light.svg",
+          "alt": "HyperFrames",
+          "source": "项目 README 配图",
+          "cachedUrl": "./assets/media/04c2d9a13a999538b539.webp"
+        },
+        {
+          "url": "https://raw.githubusercontent.com/heygen-com/hyperframes/main/docs/readme/try-in-browser.svg",
+          "alt": "Try it free in your browser",
+          "source": "项目 README 配图",
+          "cachedUrl": "./assets/media/45c734ee936eea27f749.webp"
+        },
+        {
+          "url": "https://raw.githubusercontent.com/heygen-com/hyperframes/main/docs/readme/download-app.svg",
+          "alt": "Download for Mac, Windows and Linux",
+          "source": "项目 README 配图",
+          "cachedUrl": "./assets/media/e89cbd4a8a976e398ccf.webp"
+        }
+      ]
+    },
+    {
       "name": "elementalsouls/Claude-BugHunter",
       "description": "A Claude Code skill bundle for bug hunting and external red-team work - 88 skills, 17 slash commands, 681 disclosed-report patterns curated across 24 core vulnerability classes, plus enterprise identity + infrastructure attack matrices.",
       "language": "Python",
-      "stars": 40189,
+      "stars": 40409,
       "starsApprox": false,
-      "monthlyStars": 25257,
+      "monthlyStars": 23986,
       "tags": [
         "ai-security",
         "anthropic",
@@ -199,9 +252,9 @@
       "name": "obra/superpowers",
       "description": "An agentic skills framework & software development methodology that works.",
       "language": "Shell",
-      "stars": 341853,
+      "stars": 342384,
       "starsApprox": false,
-      "monthlyStars": 21084,
+      "monthlyStars": 20925,
       "tags": [
         "ai",
         "brainstorming",
@@ -221,9 +274,9 @@
       "name": "VoltAgent/awesome-design-md",
       "description": "A collection of DESIGN.md files analysis by popular brand design systems. Drop one into your project and let coding agents generate a matching UI.",
       "language": "未知",
-      "stars": 143849,
+      "stars": 144428,
       "starsApprox": false,
-      "monthlyStars": 15657,
+      "monthlyStars": 16063,
       "tags": [
         "awesome-list",
         "design-md",
@@ -251,9 +304,9 @@
       "name": "mvanhorn/last30days-skill",
       "description": "The #1 agentic social search engine. AI agent skill that researches any topic across Reddit, X, YouTube, TikTok, HN, Polymarket & 15+ sources.",
       "language": "Python",
-      "stars": 86513,
+      "stars": 86823,
       "starsApprox": false,
-      "monthlyStars": 15040,
+      "monthlyStars": 14720,
       "tags": [
         "agent-skills",
         "ai-agents",
@@ -305,9 +358,9 @@
       "name": "HKUDS/CLI-Anything",
       "description": "\"CLI-Anything: Making ALL Software Agent-Native\" -- CLI-Hub: https://clianything.cc/",
       "language": "Python",
-      "stars": 75191,
+      "stars": 75366,
       "starsApprox": false,
-      "monthlyStars": 13616,
+      "monthlyStars": 13189,
       "tags": [],
       "category": "AI / Agent",
       "homepage": "https://clianything.cc/",
@@ -337,9 +390,9 @@
       "name": "anthropics/skills",
       "description": "Public repository for Agent Skills",
       "language": "Python",
-      "stars": 210589,
+      "stars": 210943,
       "starsApprox": false,
-      "monthlyStars": 12731,
+      "monthlyStars": 12610,
       "tags": [
         "agent-skills"
       ],
@@ -352,9 +405,9 @@
       "name": "lemomo-ai/lemo-opuscar",
       "description": "A toolbox of film styles made in code for Claude Code: 99 ready to use, and your own. Each style is a style prompt plus a demo film made entirely in code by Claude Opus 5.5, with no video model. By Lemomo. · 一套用代码做片的风格工具箱：99 种现成风格，也能做出你自己的",
       "language": "JavaScript",
-      "stars": 31685,
+      "stars": 32132,
       "starsApprox": false,
-      "monthlyStars": 12331,
+      "monthlyStars": 12372,
       "tags": [
         "agent-skills",
         "ai-agents",
@@ -393,9 +446,9 @@
       "name": "mksglu/context-mode",
       "description": "Free, local plugin that keeps tool output out of your coding agent's context window. Sandbox and SQLite FTS5 search, 99% fewer bytes in context. Works with Claude Code, Codex, Pi, OMP, OpenCode, Gemini CLI, Copilot CLI and 4 more agents. Zero telemetry.",
       "language": "JavaScript",
-      "stars": 43689,
+      "stars": 43938,
       "starsApprox": false,
-      "monthlyStars": 9475,
+      "monthlyStars": 9706,
       "tags": [
         "antigravity",
         "claude",
@@ -443,78 +496,12 @@
       ]
     },
     {
-      "name": "kajisho5/ffmpeg-skill",
-      "description": "Local video editor for coding agents: 41 FFmpeg tools with a machine-readable contract and an MCP server, for Claude Code, Cursor and Codex. Cut, captions, reframe, loudness, platform exports. No cloud, no API keys.",
-      "language": "Python",
-      "stars": 18396,
-      "starsApprox": false,
-      "monthlyStars": 9265,
-      "tags": [
-        "agent-skills",
-        "ai-agents",
-        "audio-processing",
-        "captions",
-        "claude-code",
-        "codex",
-        "coding-agent",
-        "cursor",
-        "ffmpeg",
-        "gemini-cli-extension",
-        "loudness-normalization",
-        "mcp",
-        "mcp-server",
-        "model-context-protocol",
-        "python",
-        "subtitles",
-        "transcoding",
-        "video",
-        "video-editing",
-        "whisper"
-      ],
-      "zhSummary": "让 Codex 等 AI 编程助手在本地调用 FFmpeg 处理视频，支持裁剪、字幕、画面调整和导出。",
-      "features": [
-        "本地视频剪辑",
-        "字幕与画面处理",
-        "MCP 智能体工具"
-      ],
-      "audience": "希望用 AI 自动剪辑视频的创作者",
-      "useCase": "用自然语言辅助指挥本地视频处理步骤，自动生成字幕、裁剪画幅或导出视频。",
-      "featureDetails": [
-        "使用本地 FFmpeg 工具执行剪辑处理，而不是必须上传到云端。",
-        "可用于字幕、视频比例调整、音频处理等常见编辑流程。",
-        "把命令行能力封装成 AI 编程工具可调用的操作。"
-      ],
-      "category": "开发工具",
-      "homepage": "https://www.npmjs.com/package/ffmpeg-skill",
-      "readmeIntro": "Claude Code, Cursor, Codex or any MCP client edits your footage with local FFmpeg, then checks its own output.<br> No cloud · No API keys · Python standard library<br> After an edit, ask your agent for the review page (\"show me the review page\"), or run npx ffmpeg-skill review project.json --result run.json yourself (python3 scripts/review.py from a checkout",
-      "visuals": [
-        {
-          "url": "https://raw.githubusercontent.com/kajisho5/ffmpeg-skill/main/brand/logo/ffmpeg-skill-horizontal.svg",
-          "alt": "ffmpeg-skill",
-          "source": "项目 README 配图",
-          "cachedUrl": "./assets/media/982ef122406207de1f9c.webp"
-        },
-        {
-          "url": "https://raw.githubusercontent.com/kajisho5/ffmpeg-skill/main/brand/og.png",
-          "alt": "ffmpeg-skill v4: Edit. Measure. Ship. 41 local FFmpeg tools, 12 stable; your agent does the work. A card shows final.mp4 measured:",
-          "source": "项目 README 配图",
-          "cachedUrl": "./assets/media/82ebe4819992c50a6f51.webp"
-        },
-        {
-          "url": "https://raw.githubusercontent.com/kajisho5/ffmpeg-skill/main/brand/button-install.svg",
-          "alt": "Install: npx ffmpeg-skill setup",
-          "source": "项目 README 配图",
-          "cachedUrl": "./assets/media/3347108828a86745b06d.webp"
-        }
-      ]
-    },
-    {
       "name": "cursor/plugins",
       "description": "Cursor plugin specification and official plugins",
       "language": "TypeScript",
-      "stars": 26933,
+      "stars": 27177,
       "starsApprox": false,
-      "monthlyStars": 9011,
+      "monthlyStars": 8970,
       "tags": [],
       "category": "其他",
       "homepage": "",
@@ -522,12 +509,33 @@
       "visuals": []
     },
     {
+      "name": "p-e-w/heretic",
+      "description": "Training-free language model modification: Remove censorship, suppress slop, reduce sycophancy, and more",
+      "language": "Python",
+      "stars": 49636,
+      "starsApprox": false,
+      "monthlyStars": 7277,
+      "tags": [
+        "abliteration",
+        "anti-censorship",
+        "anticensorship",
+        "censorship",
+        "censorship-resistance",
+        "llm",
+        "transformer"
+      ],
+      "category": "其他",
+      "homepage": "https://heretic-project.org",
+      "readmeIntro": "which can reduce the amount of VRAM required to process a model to the same amount that is used to run a typical quantized version of it, at a slight accuracy cost. Set the quantization option to bnb4bit to enable this. Heretic is a unique tool that lets you do what only corporations with access to massive computing power usually do: Modify, rather than mere",
+      "visuals": []
+    },
+    {
       "name": "google-labs-code/stitch-skills",
       "description": "A library of Agent Skills designed to work with the Stitch MCP server. Each skill follows the Agent Skills open standard, for compatibility with coding agents such as Antigravity, Gemini CLI, Claude Code, Cursor.",
       "language": "TypeScript",
-      "stars": 18661,
+      "stars": 18752,
       "starsApprox": false,
-      "monthlyStars": 7539,
+      "monthlyStars": 7174,
       "tags": [
         "Skill",
         "MCP",
@@ -552,62 +560,12 @@
       "visuals": []
     },
     {
-      "name": "p-e-w/heretic",
-      "description": "Training-free language model modification: Remove censorship, suppress slop, reduce sycophancy, and more",
-      "language": "Python",
-      "stars": 49515,
-      "starsApprox": false,
-      "monthlyStars": 7051,
-      "tags": [
-        "abliteration",
-        "anti-censorship",
-        "anticensorship",
-        "censorship",
-        "censorship-resistance",
-        "llm",
-        "transformer"
-      ],
-      "category": "其他",
-      "homepage": "https://heretic-project.org",
-      "readmeIntro": "which can reduce the amount of VRAM required to process a model to the same amount that is used to run a typical quantized version of it, at a slight accuracy cost. Set the quantization option to bnb4bit to enable this. Heretic is a unique tool that lets you do what only corporations with access to massive computing power usually do: Modify, rather than mere",
-      "visuals": []
-    },
-    {
-      "name": "LadybirdBrowser/ladybird",
-      "description": "Truly independent web browser",
-      "language": "Rust",
-      "stars": 72597,
-      "starsApprox": false,
-      "monthlyStars": 5655,
-      "tags": [
-        "browser",
-        "browser-engine"
-      ],
-      "category": "网页开发",
-      "homepage": "https://ladybird.org",
-      "readmeIntro": "> Ladybird is alpha software, so some websites won’t work, and it will crash sometimes. > When that happens, tell us! You can report a broken site from inside the browser. > After a crash, you can read the crash report and decide whether to send it. > Our [privacy policy](https://ladybird.org/privacy/) has the details. We aim to build a complete, usable brow",
-      "visuals": []
-    },
-    {
-      "name": "openai/plugins",
-      "description": "OpenAI Plugins",
-      "language": "JavaScript",
-      "stars": 12633,
-      "starsApprox": false,
-      "monthlyStars": 4655,
-      "tags": [],
-      "category": "其他",
-      "homepage": "",
-      "readmeIntro": "This repository contains a curated collection of Codex plugin examples. Each plugin lives under plugins/<name>/ with a required .codex-plugin/plugin.json manifest and optional companion surfaces such as skills/, .app.json, .mcp.json, plugin-level agents/, commands/, hooks.json, assets/, and other supporting files. The default marketplace lives at .agents/plu",
-      "visuals": []
-    },
-    {
       "name": "MengTo/Skills",
       "description": "Agent skills for designers and builders using Codex, Claude, Cursor, and other AI coding agents. At DesignCode, I teach courses on using AI tools to build apps and games.",
       "language": "HTML",
-      "stars": 12469,
+      "stars": 13172,
       "starsApprox": false,
-      "monthlyStars": 4143,
+      "monthlyStars": 4888,
       "tags": [],
       "category": "AI / Agent",
       "homepage": "https://designcode.io",
@@ -620,6 +578,19 @@
           "cachedUrl": "./assets/media/8dffbad692e0a7f8fa52.webp"
         }
       ]
+    },
+    {
+      "name": "openai/plugins",
+      "description": "OpenAI Plugins",
+      "language": "JavaScript",
+      "stars": 12793,
+      "starsApprox": false,
+      "monthlyStars": 4790,
+      "tags": [],
+      "category": "其他",
+      "homepage": "",
+      "readmeIntro": "This repository contains a curated collection of Codex plugin examples. Each plugin lives under plugins/<name>/ with a required .codex-plugin/plugin.json manifest and optional companion surfaces such as skills/, .app.json, .mcp.json, plugin-level agents/, commands/, hooks.json, assets/, and other supporting files. The default marketplace lives at .agents/plu",
+      "visuals": []
     }
   ]
 }
