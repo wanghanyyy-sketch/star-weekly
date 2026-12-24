@@ -1,5 +1,5 @@
 {
-  "collectedAt": "2026-12-23T01:22:16Z",
+  "collectedAt": "2026-12-24T06:10:45Z",
   "source": "https://github.com/trending?since=monthly",
   "sourceOriginal": "https://github.com/trending?since=monthly",
   "mode": "live",
@@ -9,9 +9,9 @@
       "name": "stablyai/orca",
       "description": "Orca lets you run a fleet of bots with your own subscription (e.g. Claude Code, Grok, Agy, Codex). Available on desktop, mobile and remote runtime.",
       "language": "TypeScript",
-      "stars": 204998,
+      "stars": 208714,
       "starsApprox": false,
-      "monthlyStars": 72467,
+      "monthlyStars": 74100,
       "tags": [
         "ade",
         "agent-ide",
@@ -62,9 +62,9 @@
       "name": "pingdotgg/t3code",
       "description": "The best way to control Claude Code, Codex and more from any computer or phone",
       "language": "TypeScript",
-      "stars": 108861,
+      "stars": 110088,
       "starsApprox": false,
-      "monthlyStars": 38900,
+      "monthlyStars": 37026,
       "tags": [
         "agent-orchestration",
         "agents",
@@ -97,9 +97,9 @@
       "name": "BaaRai/ARTEX",
       "description": "ARTEX: AI autonomous penetration testing system. Self-hosted, model-agnostic, evidence-backed findings. Community continuation of Autumn-27/ARTEX, AGPL-3.0.",
       "language": "Go",
-      "stars": 49837,
+      "stars": 50997,
       "starsApprox": false,
-      "monthlyStars": 34089,
+      "monthlyStars": 33801,
       "tags": [
         "ai",
         "ai-agents",
@@ -150,9 +150,9 @@
       "name": "heygen-com/hyperframes",
       "description": "Open-source AI video editor: edit your footage, create and remake any video with Claude Code, Codex or HyperFrames Studio app. Write HTML, render MP4. By HeyGen.",
       "language": "TypeScript",
-      "stars": 112214,
+      "stars": 113026,
       "starsApprox": false,
-      "monthlyStars": 24312,
+      "monthlyStars": 24469,
       "tags": [
         "agent-skills",
         "ai",
@@ -203,9 +203,9 @@
       "name": "elementalsouls/Claude-BugHunter",
       "description": "A Claude Code skill bundle for bug hunting and external red-team work - 88 skills, 17 slash commands, 681 disclosed-report patterns curated across 24 core vulnerability classes, plus enterprise identity + infrastructure attack matrices.",
       "language": "Python",
-      "stars": 40409,
+      "stars": 40637,
       "starsApprox": false,
-      "monthlyStars": 23986,
+      "monthlyStars": 22094,
       "tags": [
         "ai-security",
         "anthropic",
@@ -249,34 +249,12 @@
       ]
     },
     {
-      "name": "obra/superpowers",
-      "description": "An agentic skills framework & software development methodology that works.",
-      "language": "Shell",
-      "stars": 342384,
-      "starsApprox": false,
-      "monthlyStars": 20925,
-      "tags": [
-        "ai",
-        "brainstorming",
-        "coding",
-        "obra",
-        "sdlc",
-        "skills",
-        "subagent-driven-development",
-        "superpowers"
-      ],
-      "category": "AI / Agent",
-      "homepage": "",
-      "readmeIntro": "Superpowers is a complete software development methodology for your coding agents, built on top of a set of composable skills and some initial instructions that make sure your agent uses them. It starts from the moment you fire up your coding agent. As soon as it sees that you're building something, it doesn't just jump into trying to write code. Instead, it",
-      "visuals": []
-    },
-    {
       "name": "VoltAgent/awesome-design-md",
       "description": "A collection of DESIGN.md files analysis by popular brand design systems. Drop one into your project and let coding agents generate a matching UI.",
       "language": "未知",
-      "stars": 144428,
+      "stars": 145268,
       "starsApprox": false,
-      "monthlyStars": 16063,
+      "monthlyStars": 16540,
       "tags": [
         "awesome-list",
         "design-md",
@@ -304,9 +282,9 @@
       "name": "mvanhorn/last30days-skill",
       "description": "The #1 agentic social search engine. AI agent skill that researches any topic across Reddit, X, YouTube, TikTok, HN, Polymarket & 15+ sources.",
       "language": "Python",
-      "stars": 86823,
+      "stars": 87168,
       "starsApprox": false,
-      "monthlyStars": 14720,
+      "monthlyStars": 14246,
       "tags": [
         "agent-skills",
         "ai-agents",
@@ -358,9 +336,9 @@
       "name": "HKUDS/CLI-Anything",
       "description": "\"CLI-Anything: Making ALL Software Agent-Native\" -- CLI-Hub: https://clianything.cc/",
       "language": "Python",
-      "stars": 75366,
+      "stars": 75632,
       "starsApprox": false,
-      "monthlyStars": 13189,
+      "monthlyStars": 12567,
       "tags": [],
       "category": "AI / Agent",
       "homepage": "https://clianything.cc/",
@@ -390,9 +368,9 @@
       "name": "anthropics/skills",
       "description": "Public repository for Agent Skills",
       "language": "Python",
-      "stars": 210943,
+      "stars": 211396,
       "starsApprox": false,
-      "monthlyStars": 12610,
+      "monthlyStars": 12468,
       "tags": [
         "agent-skills"
       ],
@@ -405,9 +383,9 @@
       "name": "lemomo-ai/lemo-opuscar",
       "description": "A toolbox of film styles made in code for Claude Code: 99 ready to use, and your own. Each style is a style prompt plus a demo film made entirely in code by Claude Opus 5.5, with no video model. By Lemomo. · 一套用代码做片的风格工具箱：99 种现成风格，也能做出你自己的",
       "language": "JavaScript",
-      "stars": 32132,
+      "stars": 32654,
       "starsApprox": false,
-      "monthlyStars": 12372,
+      "monthlyStars": 12417,
       "tags": [
         "agent-skills",
         "ai-agents",
@@ -446,9 +424,9 @@
       "name": "mksglu/context-mode",
       "description": "Free, local plugin that keeps tool output out of your coding agent's context window. Sandbox and SQLite FTS5 search, 99% fewer bytes in context. Works with Claude Code, Codex, Pi, OMP, OpenCode, Gemini CLI, Copilot CLI and 4 more agents. Zero telemetry.",
       "language": "JavaScript",
-      "stars": 43938,
+      "stars": 44195,
       "starsApprox": false,
-      "monthlyStars": 9706,
+      "monthlyStars": 9936,
       "tags": [
         "antigravity",
         "claude",
@@ -496,12 +474,55 @@
       ]
     },
     {
+      "name": "thesysdev/openui",
+      "description": "The Open Standard for Generative UI",
+      "language": "TypeScript",
+      "stars": 25073,
+      "starsApprox": false,
+      "monthlyStars": 9639,
+      "tags": [
+        "ag-ui",
+        "agent",
+        "agents",
+        "ai",
+        "generative-ui",
+        "javascript",
+        "langchain",
+        "llm",
+        "mastra",
+        "react"
+      ],
+      "category": "网页开发",
+      "homepage": "https://www.openui.com",
+      "readmeIntro": "alt=\"Burn The Chat. Join the OpenUI Buildathon.\" alt=\"OpenUI - The Open Standard for Generative UI\" OpenUI is a full-stack, framework-agnostic Generative UI framework built around a compact, streaming-first language. A framework-agnostic core powers first-party runtimes for React, Vue, Svelte, Angular, SwiftUI, and Jetpack Compose, and @openuidev/channels re",
+      "visuals": [
+        {
+          "url": "https://raw.githubusercontent.com/thesysdev/openui/main/assets/burn-the-chat-strip.png",
+          "alt": "Burn The Chat. Join the OpenUI Buildathon.",
+          "source": "项目 README 配图",
+          "cachedUrl": "./assets/media/c473f998d37b50df4a33.webp"
+        },
+        {
+          "url": "https://raw.githubusercontent.com/thesysdev/openui/main/assets/banner.png",
+          "alt": "OpenUI - The Open Standard for Generative UI",
+          "source": "项目 README 配图",
+          "cachedUrl": "./assets/media/2a9ac4d9afba71e8e943.webp"
+        },
+        {
+          "url": "https://raw.githubusercontent.com/thesysdev/openui/main/assets/demo.gif",
+          "alt": "OpenUI Demo",
+          "source": "项目 README 配图",
+          "cachedUrl": "./assets/media/1cda11de6d5d4fa3b413.webp"
+        }
+      ]
+    },
+    {
       "name": "cursor/plugins",
       "description": "Cursor plugin specification and official plugins",
       "language": "TypeScript",
-      "stars": 27177,
+      "stars": 27443,
       "starsApprox": false,
-      "monthlyStars": 8970,
+      "monthlyStars": 8802,
       "tags": [],
       "category": "其他",
       "homepage": "",
@@ -512,9 +533,9 @@
       "name": "p-e-w/heretic",
       "description": "Training-free language model modification: Remove censorship, suppress slop, reduce sycophancy, and more",
       "language": "Python",
-      "stars": 49636,
+      "stars": 49763,
       "starsApprox": false,
-      "monthlyStars": 7277,
+      "monthlyStars": 7204,
       "tags": [
         "abliteration",
         "anti-censorship",
@@ -533,9 +554,9 @@
       "name": "google-labs-code/stitch-skills",
       "description": "A library of Agent Skills designed to work with the Stitch MCP server. Each skill follows the Agent Skills open standard, for compatibility with coding agents such as Antigravity, Gemini CLI, Claude Code, Cursor.",
       "language": "TypeScript",
-      "stars": 18752,
+      "stars": 18863,
       "starsApprox": false,
-      "monthlyStars": 7174,
+      "monthlyStars": 6836,
       "tags": [
         "Skill",
         "MCP",
@@ -563,9 +584,9 @@
       "name": "MengTo/Skills",
       "description": "Agent skills for designers and builders using Codex, Claude, Cursor, and other AI coding agents. At DesignCode, I teach courses on using AI tools to build apps and games.",
       "language": "HTML",
-      "stars": 13172,
+      "stars": 13757,
       "starsApprox": false,
-      "monthlyStars": 4888,
+      "monthlyStars": 5386,
       "tags": [],
       "category": "AI / Agent",
       "homepage": "https://designcode.io",
@@ -583,13 +604,30 @@
       "name": "openai/plugins",
       "description": "OpenAI Plugins",
       "language": "JavaScript",
-      "stars": 12793,
+      "stars": 12979,
       "starsApprox": false,
-      "monthlyStars": 4790,
+      "monthlyStars": 4867,
       "tags": [],
       "category": "其他",
       "homepage": "",
       "readmeIntro": "This repository contains a curated collection of Codex plugin examples. Each plugin lives under plugins/<name>/ with a required .codex-plugin/plugin.json manifest and optional companion surfaces such as skills/, .app.json, .mcp.json, plugin-level agents/, commands/, hooks.json, assets/, and other supporting files. The default marketplace lives at .agents/plu",
+      "visuals": []
+    },
+    {
+      "name": "google-gemini/gemini-skills",
+      "description": "Skills for the Gemini API, SDK and model/agent interactions",
+      "language": "Python",
+      "stars": 7932,
+      "starsApprox": false,
+      "monthlyStars": 3336,
+      "tags": [
+        "gemini",
+        "gemini-api",
+        "skills"
+      ],
+      "category": "AI / Agent",
+      "homepage": "https://ai.google.dev/gemini-api/docs",
+      "readmeIntro": "A library of skills for the Gemini API, SDK and model interactions. LLMs have fixed knowledge, being trained at a specific point in time. Software dev is fast paced and changes often, where new libraries are launched every day This leaves a knowledge gap that language models can't solve on their own. For example, models don't know about themselves when they'",
       "visuals": []
     }
   ]

@@ -2655,5 +2655,81 @@
         "weeklyStars": 1383
       }
     ]
+  },
+  {
+    "date": "2026-12-24",
+    "collectedAt": "2026-12-24T06:10:34Z",
+    "repos": [
+      {
+        "name": "Ray-lea/Argus",
+        "stars": 35037,
+        "weeklyStars": 11651
+      },
+      {
+        "name": "Leonxlnx/cinetic",
+        "stars": 11818,
+        "weeklyStars": 9219
+      },
+      {
+        "name": "mattpocock/skills",
+        "stars": 356406,
+        "weeklyStars": 7195
+      },
+      {
+        "name": "BitterSecurity/Decepticon",
+        "stars": 23271,
+        "weeklyStars": 5794
+      },
+      {
+        "name": "shanraisshan/claude-code-best-practice",
+        "stars": 75510,
+        "weeklyStars": 4733
+      },
+      {
+        "name": "openai/plugins",
+        "stars": 12979,
+        "weeklyStars": 3459
+      },
+      {
+        "name": "fastrepl/anarlog",
+        "stars": 13853,
+        "weeklyStars": 3416
+      },
+      {
+        "name": "sickn33/agentic-awesome-skills",
+        "stars": 54753,
+        "weeklyStars": 2983
+      },
+      {
+        "name": "HKUDS/Vibe-Trading",
+        "stars": 43215,
+        "weeklyStars": 2785
+      },
+      {
+        "name": "kalil0321/reverse-api-engineer",
+        "stars": 8921,
+        "weeklyStars": 2748
+      },
+      {
+        "name": "google-gemini/gemini-skills",
+        "stars": 7932,
+        "weeklyStars": 2498
+      },
+      {
+        "name": "0x4m4/hexstrike-ai",
+        "stars": 16594,
+        "weeklyStars": 2008
+      },
+      {
+        "name": "commaai/openpilot",
+        "stars": 66678,
+        "weeklyStars": 1937
+      },
+      {
+        "name": "deepseek-ai/3FS",
+        "stars": 12602,
+        "weeklyStars": 1847
+      }
+    ]
   }
 ]

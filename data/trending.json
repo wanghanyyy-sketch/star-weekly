@@ -1,5 +1,5 @@
 {
-  "collectedAt": "2026-12-23T01:22:04Z",
+  "collectedAt": "2026-12-24T06:10:34Z",
   "source": "https://github.com/trending?since=weekly",
   "sourceOriginal": "https://github.com/trending?since=weekly",
   "mode": "live",
@@ -9,9 +9,9 @@
       "name": "Ray-lea/Argus",
       "description": "现代 Windows 任务管理器 · A modern task manager for Windows, built with Rust and GPUI Kit.",
       "language": "Rust",
-      "stars": 32937,
+      "stars": 35037,
       "starsApprox": false,
-      "weeklyStars": 11708,
+      "weeklyStars": 11651,
       "tags": [
         "gpui",
         "process-manager",
@@ -49,9 +49,9 @@
       "name": "Leonxlnx/cinetic",
       "description": "Cinematic launch films and motion design from code, directed by your coding agent.",
       "language": "TypeScript",
-      "stars": 10467,
+      "stars": 11818,
       "starsApprox": false,
-      "weeklyStars": 8028,
+      "weeklyStars": 9219,
       "tags": [
         "agent-skills",
         "claude-code",
@@ -79,32 +79,12 @@
       ]
     },
     {
-      "name": "twobirdsfly/Hentai-Park",
-      "description": "跨平台成人内容聚合客户端：图集、视频、音声、小说与游戏资源，支持聚合搜索、排行榜、阅读播放、订阅追更、离线下载与隐私保护 | Cross-platform adult content client for images, videos, asmr, novels and game resources; unified search, rankings, reading, playback, subscriptions, offline downloads and privacy controls",
-      "language": "TypeScript",
-      "stars": 24378,
-      "starsApprox": false,
-      "weeklyStars": 7768,
-      "tags": [],
-      "category": "开发工具",
-      "homepage": "",
-      "readmeIntro": "> 18+ 仅限成年人在当地法律允许的范围内使用。内容来自第三方站点；HentaiPark 不托管原站内容。 HentaiPark 最初只为 Android 手机开发。目前唯一推荐日常使用的是 Android 手机版。 只有手机版的界面布局和操作体验经过真机实测与反复微调。Android 平板和其他各端都还处于原型验证阶段。 https://github.com/user-attachments/assets/165f1524-9084-4437-bebb-fa9e23ebd316 > 免责声明：以下第三方插件仓库均由各自作者独立发布和维护，与 HentaiPark 无隶属关系。此处收录仅供参考，不代表 HentaiPark 对其内容或代码提供审核、担保或背书。HentaiPark 不对第三方插件的安全性、合法",
-      "visuals": [
-        {
-          "url": "https://raw.githubusercontent.com/twobirdsfly/Hentai-Park/main/docs/images/banner.svg",
-          "alt": "HentaiPark · 18+",
-          "source": "项目 README 配图",
-          "cachedUrl": "./assets/media/08a7c0ed6aeeefe60026.webp"
-        }
-      ]
-    },
-    {
       "name": "mattpocock/skills",
       "description": "Skills for Real Engineers. Straight from my .agents directory.",
       "language": "Shell",
-      "stars": 355467,
+      "stars": 356406,
       "starsApprox": false,
-      "weeklyStars": 7707,
+      "weeklyStars": 7195,
       "tags": [],
       "category": "AI / Agent",
       "homepage": "https://aihero.dev/skills",
@@ -115,9 +95,9 @@
       "name": "BitterSecurity/Decepticon",
       "description": "Autonomous Hacking Agent for Red Team",
       "language": "Python",
-      "stars": 22665,
+      "stars": 23271,
       "starsApprox": false,
-      "weeklyStars": 7614,
+      "weeklyStars": 5794,
       "tags": [
         "agent",
         "ai",
@@ -135,7 +115,7 @@
       ],
       "category": "AI / Agent",
       "homepage": "https://decepticon.red",
-      "readmeIntro": "> What you can install: The [latest final OSS release](https://github.com/BitterSecurity/Decepticon/releases/latest) provides the terminal CLI and its Docker Compose stack. The Rust runtime is an opt-in source preview. The desktop app is not released, and there is no mobile app. Neither is part of the current OSS installer. Product priority, in order. A late",
+      "readmeIntro": "> What you can install: The [latest final OSS release](https://github.com/BitterSecurity/Decepticon/releases/latest) provides the terminal CLI and its Docker Compose stack. The Rust runtime is an opt-in source preview. The desktop app is not released, and there is no mobile app. Neither is part of the current OSS installer. Coming soon to macOS, Windows, and",
       "visuals": [
         {
           "url": "https://raw.githubusercontent.com/BitterSecurity/Decepticon/main/assets/logo_banner.png",
@@ -161,9 +141,9 @@
       "name": "shanraisshan/claude-code-best-practice",
       "description": "from vibe coding to agentic engineering - practice makes claude perfect",
       "language": "HTML",
-      "stars": 75183,
+      "stars": 75510,
       "starsApprox": false,
-      "weeklyStars": 5211,
+      "weeklyStars": 4733,
       "tags": [
         "agentic-ai",
         "agentic-coding",
@@ -214,9 +194,9 @@
       "name": "openai/plugins",
       "description": "OpenAI Plugins",
       "language": "JavaScript",
-      "stars": 12793,
+      "stars": 12979,
       "starsApprox": false,
-      "weeklyStars": 3920,
+      "weeklyStars": 3459,
       "tags": [],
       "category": "其他",
       "homepage": "",
@@ -227,9 +207,9 @@
       "name": "fastrepl/anarlog",
       "description": "Open-source, local-first AI notepad for private meetings. Bot-free, local SQLite, BYOK & native Rust/GPUI alternative to Granola.",
       "language": "Rust",
-      "stars": 13271,
+      "stars": 13853,
       "starsApprox": false,
-      "weeklyStars": 2823,
+      "weeklyStars": 3416,
       "tags": [
         "ai-notetaker",
         "byok",
@@ -247,7 +227,7 @@
       ],
       "category": "网页开发",
       "homepage": "https://anarlog.so",
-      "readmeIntro": "anarlog is an open-source alternative to Granola. It takes notes in your meetings without sending a bot to join the call: it listens to your device audio, can transcribe on your machine, and keeps your notes in a local SQLite database. Windows and Linux builds (beta) and the macOS DMG are on [anarlog.so/download](https://anarlog.so/download). Every option is",
+      "readmeIntro": "anarlog is an open-source alternative to Granola. It takes notes in your meetings without sending a bot to join the call: it listens to your device audio, can transcribe on your machine, and keeps your notes in a local SQLite database. On Windows 10 or 11, x64 (beta), in PowerShell: winget install --id Microsoft.VCRedist.2015+.x64 --exact --source winget win",
       "visuals": [
         {
           "url": "https://raw.githubusercontent.com/fastrepl/anarlog/main/apps/desktop/packaging/icons/stable/128x128@2x.png",
@@ -265,11 +245,11 @@
     },
     {
       "name": "sickn33/agentic-awesome-skills",
-      "description": "3,913+ reusable AI agent skills for Claude Code, Codex, Cursor and Gemini CLI. AAS Core adds local catalog discovery, agent-owned selection and plan preview. CLI, MCP and plugins.",
+      "description": "3,925+ reusable AI agent skills for Claude Code, Codex, Cursor and Gemini CLI. AAS Core adds local catalog discovery, agent-owned selection and plan preview. CLI, MCP and plugins.",
       "language": "Python",
-      "stars": 54201,
+      "stars": 54753,
       "starsApprox": false,
-      "weeklyStars": 2515,
+      "weeklyStars": 2983,
       "tags": [
         "agent-skills",
         "agentic-skills",
@@ -294,7 +274,7 @@
       ],
       "category": "AI / Agent",
       "homepage": "https://aaskills.tech/",
-      "readmeIntro": "Agentic Awesome Skills is a library of 3,913+ installable skills for AI coding agents. Each SKILL.md file gives your agent a repeatable way to tackle a task, from reviewing a pull request to planning a database migration. Find and compare skills without leaving your chat.<br> 💬&nbsp;[Join&nbsp;AAS&nbsp;Discussions](https://github.com/sickn33/agentic-awesome-",
+      "readmeIntro": "Agentic Awesome Skills is a library of 3,925+ installable skills for AI coding agents. Each SKILL.md file gives your agent a repeatable way to tackle a task, from reviewing a pull request to planning a database migration. Find and compare skills without leaving your chat.<br> 💬&nbsp;[Join&nbsp;AAS&nbsp;Discussions](https://github.com/sickn33/agentic-awesome-",
       "visuals": [
         {
           "url": "https://raw.githubusercontent.com/sickn33/agentic-awesome-skills/main/assets/trending-global-light.svg",
@@ -317,126 +297,12 @@
       ]
     },
     {
-      "name": "google-gemini/gemini-skills",
-      "description": "Skills for the Gemini API, SDK and model/agent interactions",
-      "language": "Python",
-      "stars": 7765,
-      "starsApprox": false,
-      "weeklyStars": 2379,
-      "tags": [
-        "gemini",
-        "gemini-api",
-        "skills"
-      ],
-      "category": "AI / Agent",
-      "homepage": "https://ai.google.dev/gemini-api/docs",
-      "readmeIntro": "A library of skills for the Gemini API, SDK and model interactions. LLMs have fixed knowledge, being trained at a specific point in time. Software dev is fast paced and changes often, where new libraries are launched every day This leaves a knowledge gap that language models can't solve on their own. For example, models don't know about themselves when they'",
-      "visuals": []
-    },
-    {
-      "name": "danieldaeschle/rusty-teams",
-      "description": "A fast, native Microsoft Teams chat client.",
-      "language": "Rust",
-      "stars": 3775,
-      "starsApprox": false,
-      "weeklyStars": 2253,
-      "tags": [
-        "artcraft",
-        "gpui",
-        "ms-teams",
-        "rust"
-      ],
-      "category": "开发工具",
-      "homepage": "http://rusty-teams.app/",
-      "readmeIntro": "> Unofficial, not affiliated with Microsoft. It uses the same web APIs as the Teams web app, which can change at any time. curl -fsSL https://rusty-teams.app/install.sh | sh brew tap danieldaeschle/rusty-teams https://github.com/danieldaeschle/rusty-teams brew install --cask danieldaeschle/rusty-teams/rusty-teams curl -fsSL https://rusty-teams.app/install.sh",
-      "visuals": [
-        {
-          "url": "https://raw.githubusercontent.com/danieldaeschle/rusty-teams/main/crates/app/assets/icon/teams-fast-256.png",
-          "alt": "Rusty Teams logo",
-          "source": "项目 README 配图",
-          "cachedUrl": "./assets/media/dbe55f63896f20c23a0c.webp"
-        },
-        {
-          "url": "https://raw.githubusercontent.com/danieldaeschle/rusty-teams/main/site/assets/img/promo-youtube.jpg",
-          "alt": "Rusty Teams product tour on YouTube",
-          "source": "项目 README 配图",
-          "cachedUrl": "./assets/media/15a9076df6cb6cea85a4.webp"
-        },
-        {
-          "url": "https://raw.githubusercontent.com/danieldaeschle/rusty-teams/main/site/assets/img/maintainers-danieldaeschle-light.svg",
-          "alt": "Daniel Däschle, creator and maintainer",
-          "source": "项目 README 配图",
-          "cachedUrl": "./assets/media/4e0d36a32343ab234e0f.webp"
-        }
-      ]
-    },
-    {
-      "name": "horizon-rust/horizon",
-      "description": "Minecraft 26.3 rewritten in Rust.",
-      "language": "Rust",
-      "stars": 15770,
-      "starsApprox": false,
-      "weeklyStars": 2217,
-      "tags": [
-        "game-engine",
-        "gamedev",
-        "linux",
-        "minecraft",
-        "minecraft-java",
-        "reimplementation",
-        "rust",
-        "voxel",
-        "vulkan",
-        "wgpu"
-      ],
-      "category": "其他",
-      "homepage": "https://playhorizon.dev",
-      "readmeIntro": "Our community survival server at <code>play.playhorizon.dev</code> runs on Horizon's own Rust server.<br> Everyone is welcome with Horizon or any Minecraft: Java Edition 26.3 client, no mods required. Say hi on <a href=\"https://discord.gg/playhorizon\">Discord</a>.",
-      "visuals": [
-        {
-          "url": "https://raw.githubusercontent.com/horizon-rust/horizon/main/docs/media/readme/title-light.png",
-          "alt": "Horizon",
-          "source": "项目 README 配图",
-          "cachedUrl": "./assets/media/8adfc00d98759631b710.webp"
-        },
-        {
-          "url": "https://raw.githubusercontent.com/horizon-rust/horizon/main/docs/media/readme/download-button.png",
-          "alt": "Download the Horizon launcher for Windows, macOS and Linux",
-          "source": "项目 README 配图",
-          "cachedUrl": "./assets/media/a02fe71804027648aafe.webp"
-        },
-        {
-          "url": "https://raw.githubusercontent.com/horizon-rust/horizon/main/docs/media/readme/hero-lookout.webp",
-          "alt": "A player's view from a wooden lookout over a village: a friend in diamond armour sneaks at the edge while a creeper flashes white ",
-          "source": "项目 README 配图",
-          "cachedUrl": "./assets/media/bdc00b516b3529bb5922.webp"
-        }
-      ]
-    },
-    {
-      "name": "commaai/openpilot",
-      "description": "openpilot is an operating system for robotics. Currently, it upgrades the driver assistance system on 300+ supported cars.",
-      "language": "Python",
-      "stars": 66570,
-      "starsApprox": false,
-      "weeklyStars": 2160,
-      "tags": [
-        "advanced-driver-assistance-systems",
-        "driver-assistance-systems",
-        "robotics"
-      ],
-      "category": "其他",
-      "homepage": "https://comma.ai/openpilot",
-      "readmeIntro": "Currently, it upgrades the driver assistance system in 325+ supported cars. Quick start: bash <(curl -fsSL openpilot.comma.ai) To use openpilot in a car, you need four things: 1. Supported Device: a comma four, available at [comma.ai/shop/comma-four](https://comma.ai/shop/comma-four). 2. Software: The setup procedure for the comma four allows users to enter ",
-      "visuals": []
-    },
-    {
       "name": "HKUDS/Vibe-Trading",
       "description": "\"Vibe-Trading: Your Personal Trading Agent\"",
       "language": "Python",
-      "stars": 42430,
+      "stars": 43215,
       "starsApprox": false,
-      "weeklyStars": 2103,
+      "weeklyStars": 2785,
       "tags": [
         "ai-agent",
         "algorithmic-trading",
@@ -474,12 +340,61 @@
       ]
     },
     {
+      "name": "kalil0321/reverse-api-engineer",
+      "description": "Reverse engineer any website into a typed API client. Works with Claude Code, Codex, Cursor and OpenCode.",
+      "language": "Python",
+      "stars": 8921,
+      "starsApprox": false,
+      "weeklyStars": 2748,
+      "tags": [],
+      "category": "AI / Agent",
+      "homepage": "https://reverseapi.dev",
+      "readmeIntro": "> Turn websites into APIs. Browse (or let an agent browse), and get a clean, typed client for the endpoints the site actually uses. 1. You give it a website and a goal (\"fetch all Apple jobs\"). 2. A browser visits the site, either driven by you or by an AI agent. 4. Your configured model reads the traffic and writes a working API client in Python, JavaScript",
+      "visuals": [
+        {
+          "url": "https://raw.githubusercontent.com/kalil0321/reverse-api-engineer/main/assets/reverse-api-banner.png",
+          "alt": "Reverse API Engineer Banner",
+          "source": "项目 README 配图",
+          "cachedUrl": "./assets/media/0cb64741a1f5133e0b33.webp"
+        },
+        {
+          "url": "https://raw.githubusercontent.com/kalil0321/reverse-api-engineer/main/assets/rae-agent-steam.gif",
+          "alt": "Agent mode turning Steam's charts page into an API client",
+          "source": "项目 README 配图",
+          "cachedUrl": "./assets/media/0f2f8ce63c2923192a5e.webp"
+        },
+        {
+          "url": "https://raw.githubusercontent.com/kalil0321/reverse-api-engineer/main/assets/rae-desktop-demo.gif",
+          "alt": "RAE Desktop recording an Airbnb search and running the generated Python client",
+          "source": "项目 README 配图",
+          "cachedUrl": "./assets/media/501e1fe805360ea132a8.webp"
+        }
+      ]
+    },
+    {
+      "name": "google-gemini/gemini-skills",
+      "description": "Skills for the Gemini API, SDK and model/agent interactions",
+      "language": "Python",
+      "stars": 7932,
+      "starsApprox": false,
+      "weeklyStars": 2498,
+      "tags": [
+        "gemini",
+        "gemini-api",
+        "skills"
+      ],
+      "category": "AI / Agent",
+      "homepage": "https://ai.google.dev/gemini-api/docs",
+      "readmeIntro": "A library of skills for the Gemini API, SDK and model interactions. LLMs have fixed knowledge, being trained at a specific point in time. Software dev is fast paced and changes often, where new libraries are launched every day This leaves a knowledge gap that language models can't solve on their own. For example, models don't know about themselves when they'",
+      "visuals": []
+    },
+    {
       "name": "0x4m4/hexstrike-ai",
       "description": "HexStrike AI MCP Agents is an advanced MCP server that lets AI agents (Claude, GPT, Copilot, etc.) autonomously run 150+ cybersecurity tools for automated pentesting, vulnerability discovery, bug bounty automation, and security research. Seamlessly bridge LLMs with real-world offensive security capabilities.",
       "language": "Python",
-      "stars": 16437,
+      "stars": 16594,
       "starsApprox": false,
-      "weeklyStars": 1867,
+      "weeklyStars": 2008,
       "tags": [
         "0x4m4",
         "ai",
@@ -527,12 +442,29 @@
       ]
     },
     {
+      "name": "commaai/openpilot",
+      "description": "openpilot is an operating system for robotics. Currently, it upgrades the driver assistance system on 300+ supported cars.",
+      "language": "Python",
+      "stars": 66678,
+      "starsApprox": false,
+      "weeklyStars": 1937,
+      "tags": [
+        "advanced-driver-assistance-systems",
+        "driver-assistance-systems",
+        "robotics"
+      ],
+      "category": "其他",
+      "homepage": "https://comma.ai/openpilot",
+      "readmeIntro": "Currently, it upgrades the driver assistance system in 325+ supported cars. Quick start: bash <(curl -fsSL openpilot.comma.ai) To use openpilot in a car, you need four things: 1. Supported Device: a comma four, available at [comma.ai/shop/comma-four](https://comma.ai/shop/comma-four). 2. Software: The setup procedure for the comma four allows users to enter ",
+      "visuals": []
+    },
+    {
       "name": "deepseek-ai/3FS",
       "description": " A high-performance distributed file system designed to address the challenges of AI training and inference workloads. ",
       "language": "C++",
-      "stars": 12142,
+      "stars": 12602,
       "starsApprox": false,
-      "weeklyStars": 1383,
+      "weeklyStars": 1847,
       "tags": [
         "ai-infra",
         "distributed-file-system",

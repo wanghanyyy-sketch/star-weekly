@@ -3055,5 +3055,101 @@
         "monthlyStars": 4790
       }
     ]
+  },
+  {
+    "date": "2026-12-24",
+    "collectedAt": "2026-12-24T06:10:45Z",
+    "repos": [
+      {
+        "name": "stablyai/orca",
+        "stars": 208714,
+        "monthlyStars": 74100
+      },
+      {
+        "name": "pingdotgg/t3code",
+        "stars": 110088,
+        "monthlyStars": 37026
+      },
+      {
+        "name": "BaaRai/ARTEX",
+        "stars": 50997,
+        "monthlyStars": 33801
+      },
+      {
+        "name": "heygen-com/hyperframes",
+        "stars": 113026,
+        "monthlyStars": 24469
+      },
+      {
+        "name": "elementalsouls/Claude-BugHunter",
+        "stars": 40637,
+        "monthlyStars": 22094
+      },
+      {
+        "name": "VoltAgent/awesome-design-md",
+        "stars": 145268,
+        "monthlyStars": 16540
+      },
+      {
+        "name": "mvanhorn/last30days-skill",
+        "stars": 87168,
+        "monthlyStars": 14246
+      },
+      {
+        "name": "HKUDS/CLI-Anything",
+        "stars": 75632,
+        "monthlyStars": 12567
+      },
+      {
+        "name": "anthropics/skills",
+        "stars": 211396,
+        "monthlyStars": 12468
+      },
+      {
+        "name": "lemomo-ai/lemo-opuscar",
+        "stars": 32654,
+        "monthlyStars": 12417
+      },
+      {
+        "name": "mksglu/context-mode",
+        "stars": 44195,
+        "monthlyStars": 9936
+      },
+      {
+        "name": "thesysdev/openui",
+        "stars": 25073,
+        "monthlyStars": 9639
+      },
+      {
+        "name": "cursor/plugins",
+        "stars": 27443,
+        "monthlyStars": 8802
+      },
+      {
+        "name": "p-e-w/heretic",
+        "stars": 49763,
+        "monthlyStars": 7204
+      },
+      {
+        "name": "google-labs-code/stitch-skills",
+        "stars": 18863,
+        "monthlyStars": 6836
+      },
+      {
+        "name": "MengTo/Skills",
+        "stars": 13757,
+        "monthlyStars": 5386
+      },
+      {
+        "name": "openai/plugins",
+        "stars": 12979,
+        "monthlyStars": 4867
+      },
+      {
+        "name": "google-gemini/gemini-skills",
+        "stars": 7932,
+        "monthlyStars": 3336
+      }
+    ]
   }
 ]
