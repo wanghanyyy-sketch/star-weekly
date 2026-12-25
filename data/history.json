@@ -2731,5 +2731,86 @@
         "weeklyStars": 1847
       }
     ]
+  },
+  {
+    "date": "2026-12-25",
+    "collectedAt": "2026-12-25T06:06:45Z",
+    "repos": [
+      {
+        "name": "Ray-lea/Argus",
+        "stars": 36438,
+        "weeklyStars": 11887
+      },
+      {
+        "name": "Leonxlnx/cinetic",
+        "stars": 12479,
+        "weeklyStars": 9476
+      },
+      {
+        "name": "shanraisshan/claude-code-best-practice",
+        "stars": 75735,
+        "weeklyStars": 3798
+      },
+      {
+        "name": "fastrepl/anarlog",
+        "stars": 14287,
+        "weeklyStars": 3757
+      },
+      {
+        "name": "anomalyco/rune",
+        "stars": 14520,
+        "weeklyStars": 3444
+      },
+      {
+        "name": "kalil0321/reverse-api-engineer",
+        "stars": 10403,
+        "weeklyStars": 3416
+      },
+      {
+        "name": "sickn33/agentic-awesome-skills",
+        "stars": 54954,
+        "weeklyStars": 3231
+      },
+      {
+        "name": "HKUDS/Vibe-Trading",
+        "stars": 43531,
+        "weeklyStars": 3183
+      },
+      {
+        "name": "NVIDIA/garak",
+        "stars": 13056,
+        "weeklyStars": 2487
+      },
+      {
+        "name": "openai/plugins",
+        "stars": 13095,
+        "weeklyStars": 2416
+      },
+      {
+        "name": "google-gemini/gemini-skills",
+        "stars": 8091,
+        "weeklyStars": 2406
+      },
+      {
+        "name": "immich-app/immich",
+        "stars": 123940,
+        "weeklyStars": 2210
+      },
+      {
+        "name": "0x4m4/hexstrike-ai",
+        "stars": 16762,
+        "weeklyStars": 2115
+      },
+      {
+        "name": "deepseek-ai/3FS",
+        "stars": 12731,
+        "weeklyStars": 2094
+      },
+      {
+        "name": "commaai/openpilot",
+        "stars": 66768,
+        "weeklyStars": 1845
+      }
+    ]
   }
 ]

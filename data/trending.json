@@ -1,5 +1,5 @@
 {
-  "collectedAt": "2026-12-24T06:10:34Z",
+  "collectedAt": "2026-12-25T06:06:45Z",
   "source": "https://github.com/trending?since=weekly",
   "sourceOriginal": "https://github.com/trending?since=weekly",
   "mode": "live",
@@ -9,9 +9,9 @@
       "name": "Ray-lea/Argus",
       "description": "现代 Windows 任务管理器 · A modern task manager for Windows, built with Rust and GPUI Kit.",
       "language": "Rust",
-      "stars": 35037,
+      "stars": 36438,
       "starsApprox": false,
-      "weeklyStars": 11651,
+      "weeklyStars": 11887,
       "tags": [
         "gpui",
         "process-manager",
@@ -49,9 +49,9 @@
       "name": "Leonxlnx/cinetic",
       "description": "Cinematic launch films and motion design from code, directed by your coding agent.",
       "language": "TypeScript",
-      "stars": 11818,
+      "stars": 12479,
       "starsApprox": false,
-      "weeklyStars": 9219,
+      "weeklyStars": 9476,
       "tags": [
         "agent-skills",
         "claude-code",
@@ -79,71 +79,12 @@
       ]
     },
     {
-      "name": "mattpocock/skills",
-      "description": "Skills for Real Engineers. Straight from my .agents directory.",
-      "language": "Shell",
-      "stars": 356406,
-      "starsApprox": false,
-      "weeklyStars": 7195,
-      "tags": [],
-      "category": "AI / Agent",
-      "homepage": "https://aihero.dev/skills",
-      "readmeIntro": "My agent skills that I use every day to do real engineering - not vibe coding. Developing real applications is hard. Approaches like GSD, BMAD, and Spec-Kit try to help by owning the process. But while doing so, they take away your control and make bugs in the process hard to resolve. These skills are designed to be small, easy to adapt, and composable. They",
-      "visuals": []
-    },
-    {
-      "name": "BitterSecurity/Decepticon",
-      "description": "Autonomous Hacking Agent for Red Team",
-      "language": "Python",
-      "stars": 23271,
-      "starsApprox": false,
-      "weeklyStars": 5794,
-      "tags": [
-        "agent",
-        "ai",
-        "ai-penetration-testing",
-        "aof",
-        "autonomous-exploit-testing",
-        "cybersecurity",
-        "generative-ai",
-        "hacking",
-        "langchain",
-        "langgraph",
-        "llm",
-        "pentest",
-        "pentesting"
-      ],
-      "category": "AI / Agent",
-      "homepage": "https://decepticon.red",
-      "readmeIntro": "> What you can install: The [latest final OSS release](https://github.com/BitterSecurity/Decepticon/releases/latest) provides the terminal CLI and its Docker Compose stack. The Rust runtime is an opt-in source preview. The desktop app is not released, and there is no mobile app. Neither is part of the current OSS installer. Coming soon to macOS, Windows, and",
-      "visuals": [
-        {
-          "url": "https://raw.githubusercontent.com/BitterSecurity/Decepticon/main/assets/logo_banner.png",
-          "alt": "Decepticon Logo",
-          "source": "项目 README 配图",
-          "cachedUrl": "./assets/media/405a546e1d83a762ce46.webp"
-        },
-        {
-          "url": "https://raw.githubusercontent.com/BitterSecurity/Decepticon/main/benchmark/visualization/score-light.svg?v=contrast-2",
-          "alt": "XBOW validation benchmark: 102 of 104 passed (98.08%). L1: 45 of 45 (100%); L2: 50 of 51 (98.0%); L3: 7 of 8 (87.5%).",
-          "source": "项目 README 配图",
-          "cachedUrl": "./assets/media/84993c6190bbbbad34a0.webp"
-        },
-        {
-          "url": "https://raw.githubusercontent.com/BitterSecurity/Decepticon/main/assets/decepticon_infra.svg",
-          "alt": "Decepticon Infrastructure",
-          "source": "项目 README 配图",
-          "cachedUrl": "./assets/media/2e2d2764a5d5bb863f16.webp"
-        }
-      ]
-    },
-    {
       "name": "shanraisshan/claude-code-best-practice",
       "description": "from vibe coding to agentic engineering - practice makes claude perfect",
       "language": "HTML",
-      "stars": 75510,
+      "stars": 75735,
       "starsApprox": false,
-      "weeklyStars": 4733,
+      "weeklyStars": 3798,
       "tags": [
         "agentic-ai",
         "agentic-coding",
@@ -191,25 +132,12 @@
       ]
     },
     {
-      "name": "openai/plugins",
-      "description": "OpenAI Plugins",
-      "language": "JavaScript",
-      "stars": 12979,
-      "starsApprox": false,
-      "weeklyStars": 3459,
-      "tags": [],
-      "category": "其他",
-      "homepage": "",
-      "readmeIntro": "This repository contains a curated collection of Codex plugin examples. Each plugin lives under plugins/<name>/ with a required .codex-plugin/plugin.json manifest and optional companion surfaces such as skills/, .app.json, .mcp.json, plugin-level agents/, commands/, hooks.json, assets/, and other supporting files. The default marketplace lives at .agents/plu",
-      "visuals": []
-    },
-    {
       "name": "fastrepl/anarlog",
       "description": "Open-source, local-first AI notepad for private meetings. Bot-free, local SQLite, BYOK & native Rust/GPUI alternative to Granola.",
       "language": "Rust",
-      "stars": 13853,
+      "stars": 14287,
       "starsApprox": false,
-      "weeklyStars": 3416,
+      "weeklyStars": 3757,
       "tags": [
         "ai-notetaker",
         "byok",
@@ -227,7 +155,7 @@
       ],
       "category": "网页开发",
       "homepage": "https://anarlog.so",
-      "readmeIntro": "anarlog is an open-source alternative to Granola. It takes notes in your meetings without sending a bot to join the call: it listens to your device audio, can transcribe on your machine, and keeps your notes in a local SQLite database. On Windows 10 or 11, x64 (beta), in PowerShell: winget install --id Microsoft.VCRedist.2015+.x64 --exact --source winget win",
+      "readmeIntro": "On Windows 10 or 11, x64 (beta), in PowerShell: winget install --id Microsoft.VCRedist.2015+.x64 --exact --source winget winget install --id XPDLN196NKSW10 --source msstore The first command adds the Microsoft Visual C++ runtime that anarlog needs. The second installs anarlog from Microsoft Store. On Linux (beta), copy the commands for [Debian and Ubuntu](#a",
       "visuals": [
         {
           "url": "https://raw.githubusercontent.com/fastrepl/anarlog/main/apps/desktop/packaging/icons/stable/128x128@2x.png",
@@ -244,12 +172,76 @@
       ]
     },
     {
-      "name": "sickn33/agentic-awesome-skills",
-      "description": "3,925+ reusable AI agent skills for Claude Code, Codex, Cursor and Gemini CLI. AAS Core adds local catalog discovery, agent-owned selection and plan preview. CLI, MCP and plugins.",
-      "language": "Python",
-      "stars": 54753,
+      "name": "anomalyco/rune",
+      "description": "Rune: Native UI framework",
+      "language": "Rust",
+      "stars": 14520,
       "starsApprox": false,
-      "weeklyStars": 2983,
+      "weeklyStars": 3444,
+      "tags": [],
+      "category": "网页开发",
+      "homepage": "",
+      "readmeIntro": "A native GPU-rendered Rust UI framework for macOS, Windows, Linux, iOS, Android and the web, with its own renderer, text, layout and springs. Every app can run headless, so an agent can render to PNG, dump the element tree and drive it with scripted input. let label = text(if s.on { \"Lights on\" } else { \"Lights off\" }) let knob = el().key(\"knob\").size(18.0, ",
+      "visuals": [
+        {
+          "url": "https://raw.githubusercontent.com/anomalyco/rune/dev/demo/rune-poster.png",
+          "alt": "Rune in motion: real apps, rune-kit components and GPU effects",
+          "source": "项目 README 配图",
+          "cachedUrl": "./assets/media/092c9987e48285ab784f.webp"
+        },
+        {
+          "url": "https://raw.githubusercontent.com/anomalyco/rune/dev/demo/opencode/session-top.png",
+          "alt": "A coding agent app built with Rune",
+          "source": "项目 README 配图",
+          "cachedUrl": "./assets/media/a9a61518d2b4ff5a3fb5.webp"
+        },
+        {
+          "url": "https://raw.githubusercontent.com/anomalyco/rune/dev/demo/light/chat.png",
+          "alt": "Lit chat interface",
+          "source": "项目 README 配图",
+          "cachedUrl": "./assets/media/7321254ec0f6463e22c8.webp"
+        }
+      ]
+    },
+    {
+      "name": "kalil0321/reverse-api-engineer",
+      "description": "Reverse engineer any website into a typed API client. Works with Claude Code, Codex, Cursor and OpenCode.",
+      "language": "Python",
+      "stars": 10403,
+      "starsApprox": false,
+      "weeklyStars": 3416,
+      "tags": [],
+      "category": "AI / Agent",
+      "homepage": "https://reverseapi.dev",
+      "readmeIntro": "> Turn websites into APIs. Browse (or let an agent browse), and get a clean, typed client for the endpoints the site actually uses. 1. You give it a website and a goal (\"fetch all Apple jobs\"). 2. A browser visits the site, either driven by you or by an AI agent. 4. Your configured model reads the traffic and writes a working API client in Python, JavaScript",
+      "visuals": [
+        {
+          "url": "https://raw.githubusercontent.com/kalil0321/reverse-api-engineer/main/assets/reverse-api-banner.png",
+          "alt": "Reverse API Engineer Banner",
+          "source": "项目 README 配图",
+          "cachedUrl": "./assets/media/0cb64741a1f5133e0b33.webp"
+        },
+        {
+          "url": "https://raw.githubusercontent.com/kalil0321/reverse-api-engineer/main/assets/rae-agent-steam.gif",
+          "alt": "Agent mode turning Steam's charts page into an API client",
+          "source": "项目 README 配图",
+          "cachedUrl": "./assets/media/0f2f8ce63c2923192a5e.webp"
+        },
+        {
+          "url": "https://raw.githubusercontent.com/kalil0321/reverse-api-engineer/main/assets/rae-desktop-demo.gif",
+          "alt": "RAE Desktop recording an Airbnb search and running the generated Python client",
+          "source": "项目 README 配图",
+          "cachedUrl": "./assets/media/501e1fe805360ea132a8.webp"
+        }
+      ]
+    },
+    {
+      "name": "sickn33/agentic-awesome-skills",
+      "description": "3,946+ reusable AI agent skills for Claude Code, Codex, Cursor and Gemini CLI. AAS Core adds local catalog discovery, agent-owned selection and plan preview. CLI, MCP and plugins.",
+      "language": "Python",
+      "stars": 54954,
+      "starsApprox": false,
+      "weeklyStars": 3231,
       "tags": [
         "agent-skills",
         "agentic-skills",
@@ -274,7 +266,7 @@
       ],
       "category": "AI / Agent",
       "homepage": "https://aaskills.tech/",
-      "readmeIntro": "Agentic Awesome Skills is a library of 3,925+ installable skills for AI coding agents. Each SKILL.md file gives your agent a repeatable way to tackle a task, from reviewing a pull request to planning a database migration. Find and compare skills without leaving your chat.<br> 💬&nbsp;[Join&nbsp;AAS&nbsp;Discussions](https://github.com/sickn33/agentic-awesome-",
+      "readmeIntro": "Agentic Awesome Skills is a library of 3,946+ installable skills for AI coding agents. Each SKILL.md file gives your agent a repeatable way to tackle a task, from reviewing a pull request to planning a database migration. Find and compare skills without leaving your chat.<br> 💬&nbsp;[Join&nbsp;AAS&nbsp;Discussions](https://github.com/sickn33/agentic-awesome-",
       "visuals": [
         {
           "url": "https://raw.githubusercontent.com/sickn33/agentic-awesome-skills/main/assets/trending-global-light.svg",
@@ -300,9 +292,9 @@
       "name": "HKUDS/Vibe-Trading",
       "description": "\"Vibe-Trading: Your Personal Trading Agent\"",
       "language": "Python",
-      "stars": 43215,
+      "stars": 43531,
       "starsApprox": false,
-      "weeklyStars": 2785,
+      "weeklyStars": 3183,
       "tags": [
         "ai-agent",
         "algorithmic-trading",
@@ -340,44 +332,44 @@
       ]
     },
     {
-      "name": "kalil0321/reverse-api-engineer",
-      "description": "Reverse engineer any website into a typed API client. Works with Claude Code, Codex, Cursor and OpenCode.",
+      "name": "NVIDIA/garak",
+      "description": "the LLM vulnerability scanner",
       "language": "Python",
-      "stars": 8921,
+      "stars": 13056,
       "starsApprox": false,
-      "weeklyStars": 2748,
-      "tags": [],
+      "weeklyStars": 2487,
+      "tags": [
+        "ai",
+        "llm-evaluation",
+        "llm-security",
+        "security-scanners",
+        "vulnerability-assessment"
+      ],
       "category": "AI / Agent",
-      "homepage": "https://reverseapi.dev",
-      "readmeIntro": "> Turn websites into APIs. Browse (or let an agent browse), and get a clean, typed client for the endpoints the site actually uses. 1. You give it a website and a goal (\"fetch all Apple jobs\"). 2. A browser visits the site, either driven by you or by an AI agent. 4. Your configured model reads the traffic and writes a working API client in Python, JavaScript",
-      "visuals": [
-        {
-          "url": "https://raw.githubusercontent.com/kalil0321/reverse-api-engineer/main/assets/reverse-api-banner.png",
-          "alt": "Reverse API Engineer Banner",
-          "source": "项目 README 配图",
-          "cachedUrl": "./assets/media/0cb64741a1f5133e0b33.webp"
-        },
-        {
-          "url": "https://raw.githubusercontent.com/kalil0321/reverse-api-engineer/main/assets/rae-agent-steam.gif",
-          "alt": "Agent mode turning Steam's charts page into an API client",
-          "source": "项目 README 配图",
-          "cachedUrl": "./assets/media/0f2f8ce63c2923192a5e.webp"
-        },
-        {
-          "url": "https://raw.githubusercontent.com/kalil0321/reverse-api-engineer/main/assets/rae-desktop-demo.gif",
-          "alt": "RAE Desktop recording an Airbnb search and running the generated Python client",
-          "source": "项目 README 配图",
-          "cachedUrl": "./assets/media/501e1fe805360ea132a8.webp"
-        }
-      ]
+      "homepage": "https://discord.gg/uVch4puUCs",
+      "readmeIntro": "garak checks if an LLM-backed application can be made to fail in a way we don't want. It has more than 190 probes and growing, covering hallucination, data leakage, prompt injection, misinformation, toxicity generation, jailbreaks, and many other weaknesses. If you know nmap or msf / Metasploit Framework, garak does somewhat similar things. garak works with ",
+      "visuals": []
+    },
+    {
+      "name": "openai/plugins",
+      "description": "OpenAI Plugins",
+      "language": "JavaScript",
+      "stars": 13095,
+      "starsApprox": false,
+      "weeklyStars": 2416,
+      "tags": [],
+      "category": "其他",
+      "homepage": "",
+      "readmeIntro": "This repository contains a curated collection of Codex plugin examples. Each plugin lives under plugins/<name>/ with a required .codex-plugin/plugin.json manifest and optional companion surfaces such as skills/, .app.json, .mcp.json, plugin-level agents/, commands/, hooks.json, assets/, and other supporting files. The default marketplace lives at .agents/plu",
+      "visuals": []
     },
     {
       "name": "google-gemini/gemini-skills",
       "description": "Skills for the Gemini API, SDK and model/agent interactions",
       "language": "Python",
-      "stars": 7932,
+      "stars": 8091,
       "starsApprox": false,
-      "weeklyStars": 2498,
+      "weeklyStars": 2406,
       "tags": [
         "gemini",
         "gemini-api",
@@ -389,12 +381,55 @@
       "visuals": []
     },
     {
+      "name": "immich-app/immich",
+      "description": "High performance self-hosted photo and video management solution.",
+      "language": "TypeScript",
+      "stars": 123940,
+      "starsApprox": false,
+      "weeklyStars": 2210,
+      "tags": [
+        "backup-tool",
+        "flutter",
+        "google-photos",
+        "google-photos-alternative",
+        "javascript",
+        "mobile-app",
+        "nestjs",
+        "nodejs",
+        "photo-gallery",
+        "photos",
+        "photos-management",
+        "self-hosted",
+        "svelte",
+        "sveltekit",
+        "typescript",
+        "videos"
+      ],
+      "category": "其他",
+      "homepage": "https://immich.app",
+      "readmeIntro": "> ⚠️ Always follow [3-2-1](https://www.backblaze.com/blog/the-3-2-1-backup-strategy/) backup plan for your precious photos and videos! > You can find the main documentation, including installation guides, at https://immich.app/. Access the demo [here](https://demo.immich.app). For the mobile app, you can use https://demo.immich.app for the Server Endpoint UR",
+      "visuals": [
+        {
+          "url": "https://raw.githubusercontent.com/immich-app/immich/main/design/immich-logo-stacked-light.svg",
+          "alt": "Immich Logo",
+          "source": "项目 README 配图",
+          "cachedUrl": "./assets/media/b17fa51d593de2003a28.webp"
+        },
+        {
+          "url": "https://raw.githubusercontent.com/immich-app/immich/main/design/immich-screenshots.png",
+          "alt": "项目 README 官方配图",
+          "source": "项目 README 配图",
+          "cachedUrl": "./assets/media/bf4adc6fa696345bed25.webp"
+        }
+      ]
+    },
+    {
       "name": "0x4m4/hexstrike-ai",
       "description": "HexStrike AI MCP Agents is an advanced MCP server that lets AI agents (Claude, GPT, Copilot, etc.) autonomously run 150+ cybersecurity tools for automated pentesting, vulnerability discovery, bug bounty automation, and security research. Seamlessly bridge LLMs with real-world offensive security capabilities.",
       "language": "Python",
-      "stars": 16594,
+      "stars": 16762,
       "starsApprox": false,
-      "weeklyStars": 2008,
+      "weeklyStars": 2115,
       "tags": [
         "0x4m4",
         "ai",
@@ -442,29 +477,12 @@
       ]
     },
     {
-      "name": "commaai/openpilot",
-      "description": "openpilot is an operating system for robotics. Currently, it upgrades the driver assistance system on 300+ supported cars.",
-      "language": "Python",
-      "stars": 66678,
-      "starsApprox": false,
-      "weeklyStars": 1937,
-      "tags": [
-        "advanced-driver-assistance-systems",
-        "driver-assistance-systems",
-        "robotics"
-      ],
-      "category": "其他",
-      "homepage": "https://comma.ai/openpilot",
-      "readmeIntro": "Currently, it upgrades the driver assistance system in 325+ supported cars. Quick start: bash <(curl -fsSL openpilot.comma.ai) To use openpilot in a car, you need four things: 1. Supported Device: a comma four, available at [comma.ai/shop/comma-four](https://comma.ai/shop/comma-four). 2. Software: The setup procedure for the comma four allows users to enter ",
-      "visuals": []
-    },
-    {
       "name": "deepseek-ai/3FS",
       "description": " A high-performance distributed file system designed to address the challenges of AI training and inference workloads. ",
       "language": "C++",
-      "stars": 12602,
+      "stars": 12731,
       "starsApprox": false,
-      "weeklyStars": 1847,
+      "weeklyStars": 2094,
       "tags": [
         "ai-infra",
         "distributed-file-system",
@@ -495,6 +513,23 @@
           "cachedUrl": "./assets/media/e42002c6b988d1ffe9db.webp"
         }
       ]
+    },
+    {
+      "name": "commaai/openpilot",
+      "description": "openpilot is an operating system for robotics. Currently, it upgrades the driver assistance system on 300+ supported cars.",
+      "language": "Python",
+      "stars": 66768,
+      "starsApprox": false,
+      "weeklyStars": 1845,
+      "tags": [
+        "advanced-driver-assistance-systems",
+        "driver-assistance-systems",
+        "robotics"
+      ],
+      "category": "其他",
+      "homepage": "https://comma.ai/openpilot",
+      "readmeIntro": "Currently, it upgrades the driver assistance system in 325+ supported cars. Quick start: bash <(curl -fsSL openpilot.comma.ai) To use openpilot in a car, you need four things: 1. Supported Device: a comma four, available at [comma.ai/shop/comma-four](https://comma.ai/shop/comma-four). 2. Software: The setup procedure for the comma four allows users to enter ",
+      "visuals": []
     }
   ]
 }

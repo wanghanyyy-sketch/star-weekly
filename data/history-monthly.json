@@ -3151,5 +3151,101 @@
         "monthlyStars": 3336
       }
     ]
+  },
+  {
+    "date": "2026-12-25",
+    "collectedAt": "2026-12-25T06:06:56Z",
+    "repos": [
+      {
+        "name": "stablyai/orca",
+        "stars": 211636,
+        "monthlyStars": 75633
+      },
+      {
+        "name": "pingdotgg/t3code",
+        "stars": 111277,
+        "monthlyStars": 35219
+      },
+      {
+        "name": "BaaRai/ARTEX",
+        "stars": 51857,
+        "monthlyStars": 33170
+      },
+      {
+        "name": "elementalsouls/Claude-BugHunter",
+        "stars": 40797,
+        "monthlyStars": 20419
+      },
+      {
+        "name": "VoltAgent/awesome-design-md",
+        "stars": 145930,
+        "monthlyStars": 17222
+      },
+      {
+        "name": "mvanhorn/last30days-skill",
+        "stars": 87425,
+        "monthlyStars": 13821
+      },
+      {
+        "name": "lemomo-ai/lemo-opuscar",
+        "stars": 33080,
+        "monthlyStars": 12470
+      },
+      {
+        "name": "anthropics/skills",
+        "stars": 212008,
+        "monthlyStars": 12436
+      },
+      {
+        "name": "mksglu/context-mode",
+        "stars": 44371,
+        "monthlyStars": 10117
+      },
+      {
+        "name": "thesysdev/openui",
+        "stars": 25366,
+        "monthlyStars": 9800
+      },
+      {
+        "name": "cursor/plugins",
+        "stars": 27621,
+        "monthlyStars": 8651
+      },
+      {
+        "name": "langbot-app/LangBot",
+        "stars": 26974,
+        "monthlyStars": 7830
+      },
+      {
+        "name": "p-e-w/heretic",
+        "stars": 49859,
+        "monthlyStars": 7115
+      },
+      {
+        "name": "google-labs-code/stitch-skills",
+        "stars": 18946,
+        "monthlyStars": 6526
+      },
+      {
+        "name": "MengTo/Skills",
+        "stars": 13938,
+        "monthlyStars": 5720
+      },
+      {
+        "name": "openai/plugins",
+        "stars": 13095,
+        "monthlyStars": 4845
+      },
+      {
+        "name": "google-gemini/gemini-skills",
+        "stars": 8091,
+        "monthlyStars": 3352
+      },
+      {
+        "name": "wondelai/skills",
+        "stars": 3884,
+        "monthlyStars": 1041
+      }
+    ]
   }
 ]
