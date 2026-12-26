@@ -2812,5 +2812,86 @@
         "weeklyStars": 1845
       }
     ]
+  },
+  {
+    "date": "2026-12-26",
+    "collectedAt": "2026-12-26T05:57:21Z",
+    "repos": [
+      {
+        "name": "Ray-lea/Argus",
+        "stars": 37640,
+        "weeklyStars": 11506
+      },
+      {
+        "name": "Leonxlnx/cinetic",
+        "stars": 13112,
+        "weeklyStars": 9306
+      },
+      {
+        "name": "kalil0321/reverse-api-engineer",
+        "stars": 11823,
+        "weeklyStars": 4978
+      },
+      {
+        "name": "fastrepl/anarlog",
+        "stars": 14515,
+        "weeklyStars": 4169
+      },
+      {
+        "name": "HKUDS/Vibe-Trading",
+        "stars": 43770,
+        "weeklyStars": 3482
+      },
+      {
+        "name": "sickn33/agentic-awesome-skills",
+        "stars": 55088,
+        "weeklyStars": 3351
+      },
+      {
+        "name": "anomalyco/rune",
+        "stars": 14718,
+        "weeklyStars": 2885
+      },
+      {
+        "name": "shanraisshan/claude-code-best-practice",
+        "stars": 75953,
+        "weeklyStars": 2788
+      },
+      {
+        "name": "NVIDIA/garak",
+        "stars": 13270,
+        "weeklyStars": 2675
+      },
+      {
+        "name": "immich-app/immich",
+        "stars": 124146,
+        "weeklyStars": 2295
+      },
+      {
+        "name": "deepseek-ai/3FS",
+        "stars": 12823,
+        "weeklyStars": 2137
+      },
+      {
+        "name": "google-gemini/gemini-skills",
+        "stars": 8241,
+        "weeklyStars": 1810
+      },
+      {
+        "name": "0x4m4/hexstrike-ai",
+        "stars": 16892,
+        "weeklyStars": 1690
+      },
+      {
+        "name": "1jehuang/jcode",
+        "stars": 24110,
+        "weeklyStars": 1435
+      },
+      {
+        "name": "Jakubantalik/transitions.dev",
+        "stars": 8075,
+        "weeklyStars": 1047
+      }
+    ]
   }
 ]

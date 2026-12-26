@@ -1,5 +1,5 @@
 {
-  "collectedAt": "2026-12-25T06:06:56Z",
+  "collectedAt": "2026-12-26T05:57:31Z",
   "source": "https://github.com/trending?since=monthly",
   "sourceOriginal": "https://github.com/trending?since=monthly",
   "mode": "live",
@@ -9,9 +9,9 @@
       "name": "stablyai/orca",
       "description": "Orca lets you run a fleet of bots with your own subscription (e.g. Claude Code, Grok, Agy, Codex). Available on desktop, mobile and remote runtime.",
       "language": "TypeScript",
-      "stars": 211636,
+      "stars": 213819,
       "starsApprox": false,
-      "monthlyStars": 75633,
+      "monthlyStars": 76589,
       "tags": [
         "ade",
         "agent-ide",
@@ -59,12 +59,56 @@
       ]
     },
     {
+      "name": "ccch1mneyyy/dsh-Go",
+      "description": "dsh-go — DeepSeek Harness Claude Code Codex Antigravity等Agent装进口袋：手机本机运行，也能遥控你的电脑。",
+      "language": "Dart",
+      "stars": 78244,
+      "starsApprox": false,
+      "monthlyStars": 47045,
+      "tags": [
+        "ai-agent",
+        "android",
+        "android-app",
+        "coding-agent",
+        "deepseek",
+        "deepseek-harness",
+        "dsh",
+        "dsh-plugin",
+        "dsh-tui",
+        "flutter",
+        "llm"
+      ],
+      "category": "AI / Agent",
+      "homepage": "go.chimneys.ai",
+      "readmeIntro": "A community client for DeepSeek Harness and other coding agents, on <b>Android · iOS · HarmonyOS · Windows · macOS · Linux</b> (<a href=\"docs/guide/README.md\">user guide</a> · <a href=\"docs/architecture.md\">architecture</a>). Chat with DSH natively on your phone, or switch to Claude Code, Codex, Antigravity, Gemini CLI, OpenCode, Qwen Code, Goose, Pi, and cu",
+      "visuals": [
+        {
+          "url": "https://raw.githubusercontent.com/ccch1mneyyy/dsh-Go/main/docs/assets/hero-en-light.webp",
+          "alt": "DSH Go: Your AI agents, in your pocket",
+          "source": "项目 README 配图",
+          "cachedUrl": "./assets/media/4297c0fb80e422852252.webp"
+        },
+        {
+          "url": "https://raw.githubusercontent.com/ccch1mneyyy/dsh-Go/main/docs/assets/f-agents-en-light.webp",
+          "alt": "Five native screens fanned out: Pi, Codex, DSH chat, Claude Code, and Antigravity",
+          "source": "项目 README 配图",
+          "cachedUrl": "./assets/media/5db661b046cdb7424dbe.webp"
+        },
+        {
+          "url": "https://raw.githubusercontent.com/ccch1mneyyy/dsh-Go/main/docs/assets/f-hive-en-light.webp",
+          "alt": "Cross-device Agent Hive honeycomb map, swarm room with task board, and centralized approvals",
+          "source": "项目 README 配图",
+          "cachedUrl": "./assets/media/62d41fe7c45f70b3e033.webp"
+        }
+      ]
+    },
+    {
       "name": "pingdotgg/t3code",
       "description": "The best way to control Claude Code, Codex and more from any computer or phone",
       "language": "TypeScript",
-      "stars": 111277,
+      "stars": 112497,
       "starsApprox": false,
-      "monthlyStars": 35219,
+      "monthlyStars": 34030,
       "tags": [
         "agent-orchestration",
         "agents",
@@ -97,9 +141,9 @@
       "name": "BaaRai/ARTEX",
       "description": "ARTEX: AI autonomous penetration testing system. Self-hosted, model-agnostic, evidence-backed findings. Community continuation of Autumn-27/ARTEX, AGPL-3.0.",
       "language": "Go",
-      "stars": 51857,
+      "stars": 53026,
       "starsApprox": false,
-      "monthlyStars": 33170,
+      "monthlyStars": 32473,
       "tags": [
         "ai",
         "ai-agents",
@@ -150,9 +194,9 @@
       "name": "elementalsouls/Claude-BugHunter",
       "description": "A Claude Code skill bundle for bug hunting and external red-team work - 88 skills, 17 slash commands, 681 disclosed-report patterns curated across 24 core vulnerability classes, plus enterprise identity + infrastructure attack matrices.",
       "language": "Python",
-      "stars": 40797,
+      "stars": 40976,
       "starsApprox": false,
-      "monthlyStars": 20419,
+      "monthlyStars": 18972,
       "tags": [
         "ai-security",
         "anthropic",
@@ -199,9 +243,9 @@
       "name": "VoltAgent/awesome-design-md",
       "description": "A collection of DESIGN.md files analysis by popular brand design systems. Drop one into your project and let coding agents generate a matching UI.",
       "language": "未知",
-      "stars": 145930,
+      "stars": 146426,
       "starsApprox": false,
-      "monthlyStars": 17222,
+      "monthlyStars": 17655,
       "tags": [
         "awesome-list",
         "design-md",
@@ -229,9 +273,9 @@
       "name": "mvanhorn/last30days-skill",
       "description": "The #1 agentic social search engine. AI agent skill that researches any topic across Reddit, X, YouTube, TikTok, HN, Polymarket & 15+ sources.",
       "language": "Python",
-      "stars": 87425,
+      "stars": 87667,
       "starsApprox": false,
-      "monthlyStars": 13821,
+      "monthlyStars": 13118,
       "tags": [
         "agent-skills",
         "ai-agent",
@@ -280,68 +324,12 @@
       ]
     },
     {
-      "name": "lemomo-ai/lemo-opuscar",
-      "description": "A toolbox of film styles made in code for Claude Code: 99 ready to use, and your own. Each style is a style prompt plus a demo film made entirely in code by Claude Opus 5.5, with no video model. By Lemomo. · 一套用代码做片的风格工具箱：99 种现成风格，也能做出你自己的",
-      "language": "JavaScript",
-      "stars": 33080,
-      "starsApprox": false,
-      "monthlyStars": 12470,
-      "tags": [
-        "agent-skills",
-        "ai-agents",
-        "ai-short-film",
-        "ai-video",
-        "animation",
-        "canvas",
-        "claude",
-        "claude-code",
-        "claude-code-plugin",
-        "claude-code-skill",
-        "creative-coding",
-        "ffmpeg",
-        "filmmaking",
-        "motion-graphics",
-        "opus-5-5",
-        "prompt-library",
-        "text-to-speech",
-        "threejs",
-        "video-production",
-        "webgl"
-      ],
-      "category": "AI / Agent",
-      "homepage": "https://lemomo-ai.github.io/lemo-opuscar/",
-      "readmeIntro": "> This release was audited and improved with Claude Fable 5.2. > Built for Claude. Claude Fable, Opus and Sonnet all work; set effort to high (in Claude Code, type /effort high). Other models may not reproduce the styles well, so use them with care. 1. Pick a style. Browse the [gallery](https://lemomo-ai.github.io/lemo-opuscar/) by what the picture looks lik",
-      "visuals": [
-        {
-          "url": "https://raw.githubusercontent.com/lemomo-ai/lemo-opuscar/main/docs/readme/cover-en.webp",
-          "alt": "Lemo-Opuscar: the long workbench at night, OPUSCAR set in wood type",
-          "source": "项目 README 配图",
-          "cachedUrl": "./assets/media/9bda124cc81215fc4862.webp"
-        }
-      ]
-    },
-    {
-      "name": "anthropics/skills",
-      "description": "Public repository for Agent Skills",
-      "language": "Python",
-      "stars": 212008,
-      "starsApprox": false,
-      "monthlyStars": 12436,
-      "tags": [
-        "agent-skills"
-      ],
-      "category": "AI / Agent",
-      "homepage": "",
-      "readmeIntro": "> Note: This repository contains Anthropic's implementation of skills for Claude. For information about the Agent Skills standard, see [agentskills.io](http://agentskills.io). Skills are folders of instructions, scripts, and resources that Claude loads dynamically to improve performance on specialized tasks. Skills teach Claude how to complete specific tasks",
-      "visuals": []
-    },
-    {
       "name": "mksglu/context-mode",
       "description": "Free, local plugin that keeps tool output out of your coding agent's context window. Sandbox and SQLite FTS5 search, 99% fewer bytes in context. Works with Claude Code, Codex, Pi, OMP, OpenCode, Gemini CLI, Copilot CLI and 4 more agents. Zero telemetry.",
       "language": "JavaScript",
-      "stars": 44371,
+      "stars": 44526,
       "starsApprox": false,
-      "monthlyStars": 10117,
+      "monthlyStars": 10252,
       "tags": [
         "antigravity",
         "claude",
@@ -392,9 +380,9 @@
       "name": "thesysdev/openui",
       "description": "The Open Standard for Generative UI",
       "language": "TypeScript",
-      "stars": 25366,
+      "stars": 26188,
       "starsApprox": false,
-      "monthlyStars": 9800,
+      "monthlyStars": 10163,
       "tags": [
         "ag-ui",
         "agent",
@@ -435,9 +423,9 @@
       "name": "cursor/plugins",
       "description": "Cursor plugin specification and official plugins",
       "language": "TypeScript",
-      "stars": 27621,
+      "stars": 27806,
       "starsApprox": false,
-      "monthlyStars": 8651,
+      "monthlyStars": 8439,
       "tags": [],
       "category": "其他",
       "homepage": "",
@@ -448,9 +436,9 @@
       "name": "langbot-app/LangBot",
       "description": "AI agents that work in your chats - 让 AI 在对话里干活 / Workflow、Agent、Knowledge、Plugins / Bots for Discord / Slack / LINE / Telegram / WeChat(企业微信, 企微智能机器人, 公众号) / 飞书 / 钉钉 / QQ / WhatsApp / Matrix e.g. Integrated with ChatGPT(GPT Astra), DeepSeek, Dify, n8n, Langflow, Coze, Claude, Gemini, GLM, Ollama, SiliconFlow, Kimi, openclaw / hermes agent, Multica",
       "language": "Python",
-      "stars": 26974,
+      "stars": 27171,
       "starsApprox": false,
-      "monthlyStars": 7830,
+      "monthlyStars": 7999,
       "tags": [
         "agent",
         "coze",
@@ -498,12 +486,51 @@
       ]
     },
     {
+      "name": "jesdga95/basalt",
+      "description": "Local inference engine optimized for NVIDIA Blackwell",
+      "language": "C++",
+      "stars": 10069,
+      "starsApprox": false,
+      "monthlyStars": 7891,
+      "tags": [
+        "blackwell",
+        "cuda",
+        "llm-inference",
+        "local-llm",
+        "moe",
+        "nvidia"
+      ],
+      "category": "其他",
+      "homepage": "https://basaltllm.com",
+      "readmeIntro": "Basalt is a local inference engine for large language models: Qwen3.8-Flash-Next, DeepSeek-V4.1-Flash, Qwen3.8-27B, Qwen4-35B-A3B, Qwen3.6-35B-A3B (opt-in), Hy4.1-flash, Hy4-flash, Inkling 2 Mini, ERNIE-5.5-Flash, Gemma 4, GLM-5.3-Flash, Mistral 5 Nano and Muse Glimmer 1.5. It runs on an NVIDIA Blackwell GPU (sm120) on Linux and Windows x64, and on the integ",
+      "visuals": [
+        {
+          "url": "https://raw.githubusercontent.com/jesdga95/basalt/main/assets/basalt-lockup-light.png",
+          "alt": "Basalt",
+          "source": "项目 README 配图",
+          "cachedUrl": "./assets/media/0f9603f903d18a3f5a76.webp"
+        },
+        {
+          "url": "https://raw.githubusercontent.com/jesdga95/basalt/main/docs/img/frontend.webp",
+          "alt": "The Basalt web UI while a reply streams",
+          "source": "项目 README 配图",
+          "cachedUrl": "./assets/media/c65057e63e8bcea5a6a7.webp"
+        },
+        {
+          "url": "https://raw.githubusercontent.com/jesdga95/basalt/main/assets/donate/github.svg",
+          "alt": "Sponsor on GitHub",
+          "source": "项目 README 配图",
+          "cachedUrl": "./assets/media/70a05db84ba56e819be8.webp"
+        }
+      ]
+    },
+    {
       "name": "p-e-w/heretic",
       "description": "Training-free language model modification: Remove censorship, suppress slop, reduce sycophancy, and more",
       "language": "Python",
-      "stars": 49859,
+      "stars": 49944,
       "starsApprox": false,
-      "monthlyStars": 7115,
+      "monthlyStars": 6998,
       "tags": [
         "abliteration",
         "anti-censorship",
@@ -522,9 +549,9 @@
       "name": "google-labs-code/stitch-skills",
       "description": "A library of Agent Skills designed to work with the Stitch MCP server. Each skill follows the Agent Skills open standard, for compatibility with coding agents such as Antigravity, Gemini CLI, Claude Code, Cursor.",
       "language": "TypeScript",
-      "stars": 18946,
+      "stars": 19008,
       "starsApprox": false,
-      "monthlyStars": 6526,
+      "monthlyStars": 6255,
       "tags": [
         "Skill",
         "MCP",
@@ -552,9 +579,9 @@
       "name": "MengTo/Skills",
       "description": "Agent skills for designers and builders using Codex, Claude, Cursor, and other AI coding agents. At DesignCode, I teach courses on using AI tools to build apps and games.",
       "language": "HTML",
-      "stars": 13938,
+      "stars": 14077,
       "starsApprox": false,
-      "monthlyStars": 5720,
+      "monthlyStars": 5758,
       "tags": [],
       "category": "AI / Agent",
       "homepage": "https://designcode.io",
@@ -569,12 +596,65 @@
       ]
     },
     {
+      "name": "unslothai/unsloth",
+      "description": "Run and train LLMs and diffusion models locally. Supports GGUF, MLX, Qwen4, DeepSeek-V4.1, Gemma 4, FLUX and more.",
+      "language": "Python",
+      "stars": 85249,
+      "starsApprox": false,
+      "monthlyStars": 5206,
+      "tags": [
+        "agent",
+        "ai",
+        "chatgpt",
+        "deepseek",
+        "fine-tuning",
+        "gemma",
+        "image-generation",
+        "llama",
+        "llm",
+        "llms",
+        "openai",
+        "python",
+        "qwen",
+        "reinforcement-learning",
+        "self-hosted",
+        "stable-diffusion",
+        "text-to-speech",
+        "tts",
+        "ui",
+        "unsloth"
+      ],
+      "category": "AI / Agent",
+      "homepage": "https://unsloth.ai",
+      "readmeIntro": "Unsloth is the first desktop app to run and train models. Download the native Unsloth Desktop app for your operating system: Download from [Unsloth](https://unsloth.ai/download) or [GitHub Releases](https://github.com/unslothai/unsloth/releases). The [Unsloth Docker image](https://hub.docker.com/r/unsloth/unsloth) unsloth/unsloth is available on Docker. [Rea",
+      "visuals": [
+        {
+          "url": "https://raw.githubusercontent.com/unslothai/unsloth/main/images/unsloth%20logo%20black%20text.png",
+          "alt": "Unsloth logo",
+          "source": "项目 README 配图",
+          "cachedUrl": "./assets/media/10122f7b186c580991dc.webp"
+        },
+        {
+          "url": "https://raw.githubusercontent.com/unslothai/unsloth/main/images/unsloth%20logo%20white%20text.png",
+          "alt": "Unsloth logo",
+          "source": "项目 README 配图",
+          "cachedUrl": "./assets/media/f1ea004bb2febf8c157a.webp"
+        },
+        {
+          "url": "https://raw.githubusercontent.com/unslothai/unsloth/main/images/unsloth-desktop-qwen4.png",
+          "alt": "unsloth desktop",
+          "source": "项目 README 配图",
+          "cachedUrl": "./assets/media/93b10b3080e298f621bd.webp"
+        }
+      ]
+    },
+    {
       "name": "openai/plugins",
       "description": "OpenAI Plugins",
       "language": "JavaScript",
-      "stars": 13095,
+      "stars": 13203,
       "starsApprox": false,
-      "monthlyStars": 4845,
+      "monthlyStars": 4910,
       "tags": [],
       "category": "其他",
       "homepage": "",
@@ -585,9 +665,9 @@
       "name": "google-gemini/gemini-skills",
       "description": "Skills for the Gemini API, SDK and model/agent interactions",
       "language": "Python",
-      "stars": 8091,
+      "stars": 8241,
       "starsApprox": false,
-      "monthlyStars": 3352,
+      "monthlyStars": 3447,
       "tags": [
         "gemini",
         "gemini-api",
@@ -599,12 +679,51 @@
       "visuals": []
     },
     {
+      "name": "jundot/omlx",
+      "description": "LLM inference server with continuous batching & SSD caching for Apple Silicon — managed from the macOS menu bar",
+      "language": "Python",
+      "stars": 26328,
+      "starsApprox": false,
+      "monthlyStars": 2440,
+      "tags": [
+        "apple-silicon",
+        "inference-server",
+        "llm",
+        "macos",
+        "mlx",
+        "openai-api"
+      ],
+      "category": "AI / Agent",
+      "homepage": "https://omlx.ai",
+      "readmeIntro": "> Every LLM server I tried made me choose between convenience and control. I wanted to pin everyday models in memory, auto-swap heavier ones on demand, set context limits - and manage it all from a menu bar. > oMLX persists KV cache across a hot in-memory tier and cold SSD tier - even when context changes mid-conversation, all past context stays cached and r",
+      "visuals": [
+        {
+          "url": "https://raw.githubusercontent.com/jundot/omlx/main/docs/images/icon-rounded-light.svg",
+          "alt": "oMLX",
+          "source": "项目 README 配图",
+          "cachedUrl": "./assets/media/feb673cef2c81602c2b9.webp"
+        },
+        {
+          "url": "https://raw.githubusercontent.com/jundot/omlx/main/docs/images/omlx_dashboard.png",
+          "alt": "oMLX Admin Dashboard",
+          "source": "项目 README 配图",
+          "cachedUrl": "./assets/media/98954f7aef35360c6376.webp"
+        },
+        {
+          "url": "https://raw.githubusercontent.com/jundot/omlx/main/docs/images/Screenshot 2026-02-10 at 00.36.32.png",
+          "alt": "oMLX Welcome Screen",
+          "source": "项目 README 配图",
+          "cachedUrl": "./assets/media/5ca564c56a7acabba5c5.webp"
+        }
+      ]
+    },
+    {
       "name": "wondelai/skills",
       "description": "Solve business, design and code problems with the methods of well-known books. 67 agent skills, 14 of them guided projects, for Claude, ChatGPT, Codex, Gemini, Grok, Cursor, Copilot and other AI agents.",
       "language": "Shell",
-      "stars": 3884,
+      "stars": 4033,
       "starsApprox": false,
-      "monthlyStars": 1041,
+      "monthlyStars": 1155,
       "tags": [
         "agent-plugins",
         "agent-skills",

@@ -3247,5 +3247,111 @@
         "monthlyStars": 1041
       }
     ]
+  },
+  {
+    "date": "2026-12-26",
+    "collectedAt": "2026-12-26T05:57:31Z",
+    "repos": [
+      {
+        "name": "stablyai/orca",
+        "stars": 213819,
+        "monthlyStars": 76589
+      },
+      {
+        "name": "ccch1mneyyy/dsh-Go",
+        "stars": 78244,
+        "monthlyStars": 47045
+      },
+      {
+        "name": "pingdotgg/t3code",
+        "stars": 112497,
+        "monthlyStars": 34030
+      },
+      {
+        "name": "BaaRai/ARTEX",
+        "stars": 53026,
+        "monthlyStars": 32473
+      },
+      {
+        "name": "elementalsouls/Claude-BugHunter",
+        "stars": 40976,
+        "monthlyStars": 18972
+      },
+      {
+        "name": "VoltAgent/awesome-design-md",
+        "stars": 146426,
+        "monthlyStars": 17655
+      },
+      {
+        "name": "mvanhorn/last30days-skill",
+        "stars": 87667,
+        "monthlyStars": 13118
+      },
+      {
+        "name": "mksglu/context-mode",
+        "stars": 44526,
+        "monthlyStars": 10252
+      },
+      {
+        "name": "thesysdev/openui",
+        "stars": 26188,
+        "monthlyStars": 10163
+      },
+      {
+        "name": "cursor/plugins",
+        "stars": 27806,
+        "monthlyStars": 8439
+      },
+      {
+        "name": "langbot-app/LangBot",
+        "stars": 27171,
+        "monthlyStars": 7999
+      },
+      {
+        "name": "jesdga95/basalt",
+        "stars": 10069,
+        "monthlyStars": 7891
+      },
+      {
+        "name": "p-e-w/heretic",
+        "stars": 49944,
+        "monthlyStars": 6998
+      },
+      {
+        "name": "google-labs-code/stitch-skills",
+        "stars": 19008,
+        "monthlyStars": 6255
+      },
+      {
+        "name": "MengTo/Skills",
+        "stars": 14077,
+        "monthlyStars": 5758
+      },
+      {
+        "name": "unslothai/unsloth",
+        "stars": 85249,
+        "monthlyStars": 5206
+      },
+      {
+        "name": "openai/plugins",
+        "stars": 13203,
+        "monthlyStars": 4910
+      },
+      {
+        "name": "google-gemini/gemini-skills",
+        "stars": 8241,
+        "monthlyStars": 3447
+      },
+      {
+        "name": "jundot/omlx",
+        "stars": 26328,
+        "monthlyStars": 2440
+      },
+      {
+        "name": "wondelai/skills",
+        "stars": 4033,
+        "monthlyStars": 1155
+      }
+    ]
   }
 ]

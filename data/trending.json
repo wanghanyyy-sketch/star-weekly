@@ -1,5 +1,5 @@
 {
-  "collectedAt": "2026-12-25T06:06:45Z",
+  "collectedAt": "2026-12-26T05:57:21Z",
   "source": "https://github.com/trending?since=weekly",
   "sourceOriginal": "https://github.com/trending?since=weekly",
   "mode": "live",
@@ -9,9 +9,9 @@
       "name": "Ray-lea/Argus",
       "description": "现代 Windows 任务管理器 · A modern task manager for Windows, built with Rust and GPUI Kit.",
       "language": "Rust",
-      "stars": 36438,
+      "stars": 37640,
       "starsApprox": false,
-      "weeklyStars": 11887,
+      "weeklyStars": 11506,
       "tags": [
         "gpui",
         "process-manager",
@@ -49,9 +49,9 @@
       "name": "Leonxlnx/cinetic",
       "description": "Cinematic launch films and motion design from code, directed by your coding agent.",
       "language": "TypeScript",
-      "stars": 12479,
+      "stars": 13112,
       "starsApprox": false,
-      "weeklyStars": 9476,
+      "weeklyStars": 9306,
       "tags": [
         "agent-skills",
         "claude-code",
@@ -79,12 +79,212 @@
       ]
     },
     {
+      "name": "kalil0321/reverse-api-engineer",
+      "description": "Reverse engineer any website into a typed API client. Works with Claude Code, Codex, Cursor and OpenCode.",
+      "language": "Python",
+      "stars": 11823,
+      "starsApprox": false,
+      "weeklyStars": 4978,
+      "tags": [],
+      "category": "AI / Agent",
+      "homepage": "https://reverseapi.dev",
+      "readmeIntro": "> Turn websites into APIs. Browse (or let an agent browse), and get a clean, typed client for the endpoints the site actually uses. 1. You give it a website and a goal (\"fetch all Apple jobs\"). 2. A browser visits the site, either driven by you or by an AI agent. 4. Your configured model reads the traffic and writes a working API client in Python, JavaScript",
+      "visuals": [
+        {
+          "url": "https://raw.githubusercontent.com/kalil0321/reverse-api-engineer/main/assets/reverse-api-banner.png",
+          "alt": "Reverse API Engineer Banner",
+          "source": "项目 README 配图",
+          "cachedUrl": "./assets/media/0cb64741a1f5133e0b33.webp"
+        },
+        {
+          "url": "https://raw.githubusercontent.com/kalil0321/reverse-api-engineer/main/assets/rae-agent-steam.gif",
+          "alt": "Agent mode turning Steam's charts page into an API client",
+          "source": "项目 README 配图",
+          "cachedUrl": "./assets/media/0f2f8ce63c2923192a5e.webp"
+        },
+        {
+          "url": "https://raw.githubusercontent.com/kalil0321/reverse-api-engineer/main/assets/rae-desktop-demo.gif",
+          "alt": "RAE Desktop recording an Airbnb search and running the generated Python client",
+          "source": "项目 README 配图",
+          "cachedUrl": "./assets/media/501e1fe805360ea132a8.webp"
+        }
+      ]
+    },
+    {
+      "name": "fastrepl/anarlog",
+      "description": "Open-source, local-first AI notepad for private meetings. Bot-free, local SQLite, BYOK & native Rust/GPUI alternative to Granola.",
+      "language": "Rust",
+      "stars": 14515,
+      "starsApprox": false,
+      "weeklyStars": 4169,
+      "tags": [
+        "ai-notetaker",
+        "byok",
+        "gpui",
+        "local-first",
+        "mcp",
+        "meeting-notes",
+        "notetaking",
+        "open-source",
+        "privacy",
+        "rust",
+        "sqlite",
+        "typescript",
+        "whisper"
+      ],
+      "category": "网页开发",
+      "homepage": "https://anarlog.so",
+      "readmeIntro": "On Windows 10 or 11, x64 (beta), in PowerShell: winget install --id Microsoft.VCRedist.2015+.x64 --exact --source winget winget install --id XPDLN196NKSW10 --source msstore The first command adds the Microsoft Visual C++ runtime that anarlog needs. The second installs anarlog from Microsoft Store. On Linux (beta), copy the commands for [Debian and Ubuntu](#a",
+      "visuals": [
+        {
+          "url": "https://raw.githubusercontent.com/fastrepl/anarlog/main/apps/desktop/packaging/icons/stable/128x128@2x.png",
+          "alt": "anarlog icon",
+          "source": "项目 README 配图",
+          "cachedUrl": "./assets/media/fdcd90ec967f212e721c.webp"
+        },
+        {
+          "url": "https://raw.githubusercontent.com/fastrepl/anarlog/main/assets/readme/anarlog-2.0-demo.gif",
+          "alt": "Anarlog demo: a sample meeting agenda, live transcript, and summary. The team will launch the beta Friday. Mina will send invites ",
+          "source": "项目 README 配图",
+          "cachedUrl": "./assets/media/cac79903012d6b2e5139.webp"
+        }
+      ]
+    },
+    {
+      "name": "HKUDS/Vibe-Trading",
+      "description": "\"Vibe-Trading: Your Personal Trading Agent\"",
+      "language": "Python",
+      "stars": 43770,
+      "starsApprox": false,
+      "weeklyStars": 3482,
+      "tags": [
+        "ai-agent",
+        "algorithmic-trading",
+        "backtesting",
+        "fintech",
+        "llm",
+        "mcp",
+        "multi-agent",
+        "python",
+        "quantitative-finance",
+        "trading"
+      ],
+      "category": "AI / Agent",
+      "homepage": "https://vibetrading.wiki/",
+      "readmeIntro": "🎮 <strong>What if you ran the central bank?</strong> Set interest rates, fight inflation, and avoid a recession in <a href=\"https://monetary.gameanything.cc/game/index.html?lang=en\">Twelve Months at the Bank</a>, built with <a href=\"https://github.com/HKUDS/Game-Anything\">Game-Anything</a>. Barrier option prices stay finite at volatility of 0.2% and below. P",
+      "visuals": [
+        {
+          "url": "https://raw.githubusercontent.com/HKUDS/Vibe-Trading/main/assets/icon.png",
+          "alt": "Vibe-Trading Logo",
+          "source": "项目 README 配图",
+          "cachedUrl": "./assets/media/e80f42f4313b1aabd6d5.webp"
+        },
+        {
+          "url": "https://raw.githubusercontent.com/HKUDS/Vibe-Trading/main/assets/stargazers/carousel.gif",
+          "alt": "Starred by people from 203 organizations across technology, finance, academia, consulting, research, and open source. Affiliations",
+          "source": "项目 README 配图",
+          "cachedUrl": "./assets/media/096b246024d47ccf12e4.webp"
+        },
+        {
+          "url": "https://raw.githubusercontent.com/HKUDS/Vibe-Trading/main/assets/pip-install.svg",
+          "alt": "pip install vibe-trading-ai",
+          "source": "项目 README 配图",
+          "cachedUrl": "./assets/media/916d3cfaee2ca4511350.webp"
+        }
+      ]
+    },
+    {
+      "name": "sickn33/agentic-awesome-skills",
+      "description": "3,967+ reusable AI agent skills for Claude Code, Codex, Cursor and Gemini CLI. AAS Core adds local catalog discovery, agent-owned selection and plan preview. CLI, MCP and plugins.",
+      "language": "Python",
+      "stars": 55088,
+      "starsApprox": false,
+      "weeklyStars": 3351,
+      "tags": [
+        "agent-skills",
+        "agentic-skills",
+        "ai-agent-skills",
+        "ai-agents",
+        "ai-coding",
+        "ai-workflows",
+        "antigravity",
+        "antigravity-skills",
+        "claude-code",
+        "claude-code-skills",
+        "codex-cli",
+        "codex-skills",
+        "cursor",
+        "cursor-skills",
+        "developer-tools",
+        "gemini-cli",
+        "gemini-skills",
+        "kiro",
+        "mcp",
+        "skill-library"
+      ],
+      "category": "AI / Agent",
+      "homepage": "https://aaskills.tech/",
+      "readmeIntro": "Agentic Awesome Skills is a library of 3,967+ installable skills for AI coding agents. Each SKILL.md file gives your agent a repeatable way to tackle a task, from reviewing a pull request to planning a database migration. Find and compare skills without leaving your chat.<br> 💬&nbsp;[Join&nbsp;AAS&nbsp;Discussions](https://github.com/sickn33/agentic-awesome-",
+      "visuals": [
+        {
+          "url": "https://raw.githubusercontent.com/sickn33/agentic-awesome-skills/main/assets/trending-global-light.svg",
+          "alt": "GitHub Trending daily, Global Peak #1 on December 21, 2026",
+          "source": "项目 README 配图",
+          "cachedUrl": "./assets/media/7c431f87e6164bbddec9.webp"
+        },
+        {
+          "url": "https://raw.githubusercontent.com/sickn33/agentic-awesome-skills/main/assets/trending-python-light.svg",
+          "alt": "GitHub Trending daily, Python Peak #1 on December 21, 2026",
+          "source": "项目 README 配图",
+          "cachedUrl": "./assets/media/63c9051f1510eeb0561f.webp"
+        },
+        {
+          "url": "https://raw.githubusercontent.com/sickn33/agentic-awesome-skills/main/assets/topic-light.svg",
+          "alt": "GITHUB TOPIC: Skill Library #1",
+          "source": "项目 README 配图",
+          "cachedUrl": "./assets/media/d03643f95517d7705905.webp"
+        }
+      ]
+    },
+    {
+      "name": "anomalyco/rune",
+      "description": "Rune: Native UI framework",
+      "language": "Rust",
+      "stars": 14718,
+      "starsApprox": false,
+      "weeklyStars": 2885,
+      "tags": [],
+      "category": "网页开发",
+      "homepage": "",
+      "readmeIntro": "A native GPU-rendered Rust UI framework for macOS, Windows, Linux, iOS, Android and the web, with its own renderer, text, layout and springs. Every app can run headless, so an agent can render to PNG, dump the element tree and drive it with scripted input. let label = text(if s.on { \"Lights on\" } else { \"Lights off\" }) let knob = el().key(\"knob\").size(18.0, ",
+      "visuals": [
+        {
+          "url": "https://raw.githubusercontent.com/anomalyco/rune/dev/demo/rune-poster.png",
+          "alt": "Rune in motion: real apps, rune-kit components and GPU effects",
+          "source": "项目 README 配图",
+          "cachedUrl": "./assets/media/092c9987e48285ab784f.webp"
+        },
+        {
+          "url": "https://raw.githubusercontent.com/anomalyco/rune/dev/demo/opencode/session-top.png",
+          "alt": "A coding agent app built with Rune",
+          "source": "项目 README 配图",
+          "cachedUrl": "./assets/media/a9a61518d2b4ff5a3fb5.webp"
+        },
+        {
+          "url": "https://raw.githubusercontent.com/anomalyco/rune/dev/demo/light/chat.png",
+          "alt": "Lit chat interface",
+          "source": "项目 README 配图",
+          "cachedUrl": "./assets/media/7321254ec0f6463e22c8.webp"
+        }
+      ]
+    },
+    {
       "name": "shanraisshan/claude-code-best-practice",
       "description": "from vibe coding to agentic engineering - practice makes claude perfect",
       "language": "HTML",
-      "stars": 75735,
+      "stars": 75953,
       "starsApprox": false,
-      "weeklyStars": 3798,
+      "weeklyStars": 2788,
       "tags": [
         "agentic-ai",
         "agentic-coding",
@@ -132,212 +332,12 @@
       ]
     },
     {
-      "name": "fastrepl/anarlog",
-      "description": "Open-source, local-first AI notepad for private meetings. Bot-free, local SQLite, BYOK & native Rust/GPUI alternative to Granola.",
-      "language": "Rust",
-      "stars": 14287,
-      "starsApprox": false,
-      "weeklyStars": 3757,
-      "tags": [
-        "ai-notetaker",
-        "byok",
-        "gpui",
-        "local-first",
-        "mcp",
-        "meeting-notes",
-        "notetaking",
-        "open-source",
-        "privacy",
-        "rust",
-        "sqlite",
-        "typescript",
-        "whisper"
-      ],
-      "category": "网页开发",
-      "homepage": "https://anarlog.so",
-      "readmeIntro": "On Windows 10 or 11, x64 (beta), in PowerShell: winget install --id Microsoft.VCRedist.2015+.x64 --exact --source winget winget install --id XPDLN196NKSW10 --source msstore The first command adds the Microsoft Visual C++ runtime that anarlog needs. The second installs anarlog from Microsoft Store. On Linux (beta), copy the commands for [Debian and Ubuntu](#a",
-      "visuals": [
-        {
-          "url": "https://raw.githubusercontent.com/fastrepl/anarlog/main/apps/desktop/packaging/icons/stable/128x128@2x.png",
-          "alt": "anarlog icon",
-          "source": "项目 README 配图",
-          "cachedUrl": "./assets/media/fdcd90ec967f212e721c.webp"
-        },
-        {
-          "url": "https://raw.githubusercontent.com/fastrepl/anarlog/main/assets/readme/anarlog-2.0-demo.gif",
-          "alt": "Anarlog demo: a sample meeting agenda, live transcript, and summary. The team will launch the beta Friday. Mina will send invites ",
-          "source": "项目 README 配图",
-          "cachedUrl": "./assets/media/cac79903012d6b2e5139.webp"
-        }
-      ]
-    },
-    {
-      "name": "anomalyco/rune",
-      "description": "Rune: Native UI framework",
-      "language": "Rust",
-      "stars": 14520,
-      "starsApprox": false,
-      "weeklyStars": 3444,
-      "tags": [],
-      "category": "网页开发",
-      "homepage": "",
-      "readmeIntro": "A native GPU-rendered Rust UI framework for macOS, Windows, Linux, iOS, Android and the web, with its own renderer, text, layout and springs. Every app can run headless, so an agent can render to PNG, dump the element tree and drive it with scripted input. let label = text(if s.on { \"Lights on\" } else { \"Lights off\" }) let knob = el().key(\"knob\").size(18.0, ",
-      "visuals": [
-        {
-          "url": "https://raw.githubusercontent.com/anomalyco/rune/dev/demo/rune-poster.png",
-          "alt": "Rune in motion: real apps, rune-kit components and GPU effects",
-          "source": "项目 README 配图",
-          "cachedUrl": "./assets/media/092c9987e48285ab784f.webp"
-        },
-        {
-          "url": "https://raw.githubusercontent.com/anomalyco/rune/dev/demo/opencode/session-top.png",
-          "alt": "A coding agent app built with Rune",
-          "source": "项目 README 配图",
-          "cachedUrl": "./assets/media/a9a61518d2b4ff5a3fb5.webp"
-        },
-        {
-          "url": "https://raw.githubusercontent.com/anomalyco/rune/dev/demo/light/chat.png",
-          "alt": "Lit chat interface",
-          "source": "项目 README 配图",
-          "cachedUrl": "./assets/media/7321254ec0f6463e22c8.webp"
-        }
-      ]
-    },
-    {
-      "name": "kalil0321/reverse-api-engineer",
-      "description": "Reverse engineer any website into a typed API client. Works with Claude Code, Codex, Cursor and OpenCode.",
-      "language": "Python",
-      "stars": 10403,
-      "starsApprox": false,
-      "weeklyStars": 3416,
-      "tags": [],
-      "category": "AI / Agent",
-      "homepage": "https://reverseapi.dev",
-      "readmeIntro": "> Turn websites into APIs. Browse (or let an agent browse), and get a clean, typed client for the endpoints the site actually uses. 1. You give it a website and a goal (\"fetch all Apple jobs\"). 2. A browser visits the site, either driven by you or by an AI agent. 4. Your configured model reads the traffic and writes a working API client in Python, JavaScript",
-      "visuals": [
-        {
-          "url": "https://raw.githubusercontent.com/kalil0321/reverse-api-engineer/main/assets/reverse-api-banner.png",
-          "alt": "Reverse API Engineer Banner",
-          "source": "项目 README 配图",
-          "cachedUrl": "./assets/media/0cb64741a1f5133e0b33.webp"
-        },
-        {
-          "url": "https://raw.githubusercontent.com/kalil0321/reverse-api-engineer/main/assets/rae-agent-steam.gif",
-          "alt": "Agent mode turning Steam's charts page into an API client",
-          "source": "项目 README 配图",
-          "cachedUrl": "./assets/media/0f2f8ce63c2923192a5e.webp"
-        },
-        {
-          "url": "https://raw.githubusercontent.com/kalil0321/reverse-api-engineer/main/assets/rae-desktop-demo.gif",
-          "alt": "RAE Desktop recording an Airbnb search and running the generated Python client",
-          "source": "项目 README 配图",
-          "cachedUrl": "./assets/media/501e1fe805360ea132a8.webp"
-        }
-      ]
-    },
-    {
-      "name": "sickn33/agentic-awesome-skills",
-      "description": "3,946+ reusable AI agent skills for Claude Code, Codex, Cursor and Gemini CLI. AAS Core adds local catalog discovery, agent-owned selection and plan preview. CLI, MCP and plugins.",
-      "language": "Python",
-      "stars": 54954,
-      "starsApprox": false,
-      "weeklyStars": 3231,
-      "tags": [
-        "agent-skills",
-        "agentic-skills",
-        "ai-agent-skills",
-        "ai-agents",
-        "ai-coding",
-        "ai-workflows",
-        "antigravity",
-        "antigravity-skills",
-        "claude-code",
-        "claude-code-skills",
-        "codex-cli",
-        "codex-skills",
-        "cursor",
-        "cursor-skills",
-        "developer-tools",
-        "gemini-cli",
-        "gemini-skills",
-        "kiro",
-        "mcp",
-        "skill-library"
-      ],
-      "category": "AI / Agent",
-      "homepage": "https://aaskills.tech/",
-      "readmeIntro": "Agentic Awesome Skills is a library of 3,946+ installable skills for AI coding agents. Each SKILL.md file gives your agent a repeatable way to tackle a task, from reviewing a pull request to planning a database migration. Find and compare skills without leaving your chat.<br> 💬&nbsp;[Join&nbsp;AAS&nbsp;Discussions](https://github.com/sickn33/agentic-awesome-",
-      "visuals": [
-        {
-          "url": "https://raw.githubusercontent.com/sickn33/agentic-awesome-skills/main/assets/trending-global-light.svg",
-          "alt": "GitHub Trending daily, Global Peak #1 on December 21, 2026",
-          "source": "项目 README 配图",
-          "cachedUrl": "./assets/media/7c431f87e6164bbddec9.webp"
-        },
-        {
-          "url": "https://raw.githubusercontent.com/sickn33/agentic-awesome-skills/main/assets/trending-python-light.svg",
-          "alt": "GitHub Trending daily, Python Peak #1 on December 21, 2026",
-          "source": "项目 README 配图",
-          "cachedUrl": "./assets/media/63c9051f1510eeb0561f.webp"
-        },
-        {
-          "url": "https://raw.githubusercontent.com/sickn33/agentic-awesome-skills/main/assets/topic-light.svg",
-          "alt": "GITHUB TOPIC: Skill Library #1",
-          "source": "项目 README 配图",
-          "cachedUrl": "./assets/media/d03643f95517d7705905.webp"
-        }
-      ]
-    },
-    {
-      "name": "HKUDS/Vibe-Trading",
-      "description": "\"Vibe-Trading: Your Personal Trading Agent\"",
-      "language": "Python",
-      "stars": 43531,
-      "starsApprox": false,
-      "weeklyStars": 3183,
-      "tags": [
-        "ai-agent",
-        "algorithmic-trading",
-        "backtesting",
-        "fintech",
-        "llm",
-        "mcp",
-        "multi-agent",
-        "python",
-        "quantitative-finance",
-        "trading"
-      ],
-      "category": "AI / Agent",
-      "homepage": "https://vibetrading.wiki/",
-      "readmeIntro": "🎮 <strong>What if you ran the central bank?</strong> Set interest rates, fight inflation, and avoid a recession in <a href=\"https://monetary.gameanything.cc/game/index.html?lang=en\">Twelve Months at the Bank</a>, built with <a href=\"https://github.com/HKUDS/Game-Anything\">Game-Anything</a>. Barrier option prices stay finite at volatility of 0.2% and below. P",
-      "visuals": [
-        {
-          "url": "https://raw.githubusercontent.com/HKUDS/Vibe-Trading/main/assets/icon.png",
-          "alt": "Vibe-Trading Logo",
-          "source": "项目 README 配图",
-          "cachedUrl": "./assets/media/e80f42f4313b1aabd6d5.webp"
-        },
-        {
-          "url": "https://raw.githubusercontent.com/HKUDS/Vibe-Trading/main/assets/stargazers/carousel.gif",
-          "alt": "Starred by people from 203 organizations across technology, finance, academia, consulting, research, and open source. Affiliations",
-          "source": "项目 README 配图",
-          "cachedUrl": "./assets/media/096b246024d47ccf12e4.webp"
-        },
-        {
-          "url": "https://raw.githubusercontent.com/HKUDS/Vibe-Trading/main/assets/pip-install.svg",
-          "alt": "pip install vibe-trading-ai",
-          "source": "项目 README 配图",
-          "cachedUrl": "./assets/media/916d3cfaee2ca4511350.webp"
-        }
-      ]
-    },
-    {
       "name": "NVIDIA/garak",
       "description": "the LLM vulnerability scanner",
       "language": "Python",
-      "stars": 13056,
+      "stars": 13270,
       "starsApprox": false,
-      "weeklyStars": 2487,
+      "weeklyStars": 2675,
       "tags": [
         "ai",
         "llm-evaluation",
@@ -351,42 +351,12 @@
       "visuals": []
     },
     {
-      "name": "openai/plugins",
-      "description": "OpenAI Plugins",
-      "language": "JavaScript",
-      "stars": 13095,
-      "starsApprox": false,
-      "weeklyStars": 2416,
-      "tags": [],
-      "category": "其他",
-      "homepage": "",
-      "readmeIntro": "This repository contains a curated collection of Codex plugin examples. Each plugin lives under plugins/<name>/ with a required .codex-plugin/plugin.json manifest and optional companion surfaces such as skills/, .app.json, .mcp.json, plugin-level agents/, commands/, hooks.json, assets/, and other supporting files. The default marketplace lives at .agents/plu",
-      "visuals": []
-    },
-    {
-      "name": "google-gemini/gemini-skills",
-      "description": "Skills for the Gemini API, SDK and model/agent interactions",
-      "language": "Python",
-      "stars": 8091,
-      "starsApprox": false,
-      "weeklyStars": 2406,
-      "tags": [
-        "gemini",
-        "gemini-api",
-        "skills"
-      ],
-      "category": "AI / Agent",
-      "homepage": "https://ai.google.dev/gemini-api/docs",
-      "readmeIntro": "A library of skills for the Gemini API, SDK and model interactions. LLMs have fixed knowledge, being trained at a specific point in time. Software dev is fast paced and changes often, where new libraries are launched every day This leaves a knowledge gap that language models can't solve on their own. For example, models don't know about themselves when they'",
-      "visuals": []
-    },
-    {
       "name": "immich-app/immich",
       "description": "High performance self-hosted photo and video management solution.",
       "language": "TypeScript",
-      "stars": 123940,
+      "stars": 124146,
       "starsApprox": false,
-      "weeklyStars": 2210,
+      "weeklyStars": 2295,
       "tags": [
         "backup-tool",
         "flutter",
@@ -424,12 +394,67 @@
       ]
     },
     {
+      "name": "deepseek-ai/3FS",
+      "description": " A high-performance distributed file system designed to address the challenges of AI training and inference workloads. ",
+      "language": "C++",
+      "stars": 12823,
+      "starsApprox": false,
+      "weeklyStars": 2137,
+      "tags": [
+        "ai-infra",
+        "distributed-file-system",
+        "erasure-coding",
+        "kvcache",
+        "rdma"
+      ],
+      "category": "其他",
+      "homepage": "",
+      "readmeIntro": "> Compared with main, this vnext branch adds erasure coding (EC) support and a dedicated [KVCache client](src/client/kvcache/lib/README.md). Whereas KVCache was previously stored as regular files, the new client accesses the storage service directly via its chunk API. The Fire-Flyer File System (3FS) is a high-performance distributed file system designed to ",
+      "visuals": [
+        {
+          "url": "https://raw.githubusercontent.com/deepseek-ai/3FS/vnext/docs/images/3fs_architecture.png",
+          "alt": "3FS Architecture",
+          "source": "项目 README 配图",
+          "cachedUrl": "./assets/media/e95d61f747be072bee65.webp"
+        },
+        {
+          "url": "https://raw.githubusercontent.com/deepseek-ai/3FS/vnext/docs/images/cluster_scale_bandwidth.png",
+          "alt": "Cluster-scale read and write bandwidth over one day",
+          "source": "项目 README 配图",
+          "cachedUrl": "./assets/media/b1ccb35bc15a75034fa0.webp"
+        },
+        {
+          "url": "https://raw.githubusercontent.com/deepseek-ai/3FS/vnext/docs/images/kvcache_bw_latency.png",
+          "alt": "KVCache aggregate read/write bandwidth and latency over one day",
+          "source": "项目 README 配图",
+          "cachedUrl": "./assets/media/e42002c6b988d1ffe9db.webp"
+        }
+      ]
+    },
+    {
+      "name": "google-gemini/gemini-skills",
+      "description": "Skills for the Gemini API, SDK and model/agent interactions",
+      "language": "Python",
+      "stars": 8241,
+      "starsApprox": false,
+      "weeklyStars": 1810,
+      "tags": [
+        "gemini",
+        "gemini-api",
+        "skills"
+      ],
+      "category": "AI / Agent",
+      "homepage": "https://ai.google.dev/gemini-api/docs",
+      "readmeIntro": "A library of skills for the Gemini API, SDK and model interactions. LLMs have fixed knowledge, being trained at a specific point in time. Software dev is fast paced and changes often, where new libraries are launched every day This leaves a knowledge gap that language models can't solve on their own. For example, models don't know about themselves when they'",
+      "visuals": []
+    },
+    {
       "name": "0x4m4/hexstrike-ai",
       "description": "HexStrike AI MCP Agents is an advanced MCP server that lets AI agents (Claude, GPT, Copilot, etc.) autonomously run 150+ cybersecurity tools for automated pentesting, vulnerability discovery, bug bounty automation, and security research. Seamlessly bridge LLMs with real-world offensive security capabilities.",
       "language": "Python",
-      "stars": 16762,
+      "stars": 16892,
       "starsApprox": false,
-      "weeklyStars": 2115,
+      "weeklyStars": 1690,
       "tags": [
         "0x4m4",
         "ai",
@@ -477,58 +502,68 @@
       ]
     },
     {
-      "name": "deepseek-ai/3FS",
-      "description": " A high-performance distributed file system designed to address the challenges of AI training and inference workloads. ",
-      "language": "C++",
-      "stars": 12731,
+      "name": "1jehuang/jcode",
+      "description": "High performance coding agent harness written in Rust, built for heavy multi-agent dev workflows",
+      "language": "Rust",
+      "stars": 24110,
       "starsApprox": false,
-      "weeklyStars": 2094,
+      "weeklyStars": 1435,
       "tags": [
-        "ai-infra",
-        "distributed-file-system",
-        "erasure-coding",
-        "kvcache",
-        "rdma"
+        "ai",
+        "ai-agent",
+        "ai-coding-agent",
+        "claude",
+        "cli",
+        "coding-agent",
+        "llm",
+        "mcp",
+        "openai",
+        "rust",
+        "terminal",
+        "tui"
       ],
-      "category": "其他",
-      "homepage": "",
-      "readmeIntro": "> Compared with main, this vnext branch adds erasure coding (EC) support and a dedicated [KVCache client](src/client/kvcache/lib/README.md). Whereas KVCache was previously stored as regular files, the new client accesses the storage service directly via its chunk API. The Fire-Flyer File System (3FS) is a high-performance distributed file system designed to ",
+      "category": "AI / Agent",
+      "homepage": "https://jcode.sh",
+      "readmeIntro": "Run agents in parallel with one shared background process. The installer picks x64 or ARM64 automatically. You can use your existing terminal. See [Windows setup and troubleshooting](docs/WINDOWS.md) if jcode is not found. Want to switch to prereleases (Linux x8664) and live-update running sessions? Run: curl -fsSL https://jcode.sh/install | bash -s -- --pre",
       "visuals": [
         {
-          "url": "https://raw.githubusercontent.com/deepseek-ai/3FS/vnext/docs/images/3fs_architecture.png",
-          "alt": "3FS Architecture",
+          "url": "https://raw.githubusercontent.com/1jehuang/jcode/master/assets/brand/jcode-mark.png",
+          "alt": "jcode drafted torus logo",
           "source": "项目 README 配图",
-          "cachedUrl": "./assets/media/e95d61f747be072bee65.webp"
+          "cachedUrl": "./assets/media/6f53567d6703babab9a0.webp"
         },
         {
-          "url": "https://raw.githubusercontent.com/deepseek-ai/3FS/vnext/docs/images/cluster_scale_bandwidth.png",
-          "alt": "Cluster-scale read and write bandwidth over one day",
-          "source": "项目 README 配图",
-          "cachedUrl": "./assets/media/b1ccb35bc15a75034fa0.webp"
+          "url": "https://github.com/1jehuang/jcode/releases/download/readme-assets/jcode-performance-demo-2026-10-30fps.webp",
+          "alt": "jcode performance demonstration",
+          "source": "项目 README 配图"
         },
         {
-          "url": "https://raw.githubusercontent.com/deepseek-ai/3FS/vnext/docs/images/kvcache_bw_latency.png",
-          "alt": "KVCache aggregate read/write bandwidth and latency over one day",
-          "source": "项目 README 配图",
-          "cachedUrl": "./assets/media/e42002c6b988d1ffe9db.webp"
+          "url": "https://github.com/1jehuang/jcode/releases/download/readme-assets/jcode-yc-launch.webp",
+          "alt": "jcode YC launch video",
+          "source": "项目 README 配图"
         }
       ]
     },
     {
-      "name": "commaai/openpilot",
-      "description": "openpilot is an operating system for robotics. Currently, it upgrades the driver assistance system on 300+ supported cars.",
-      "language": "Python",
-      "stars": 66768,
+      "name": "Jakubantalik/transitions.dev",
+      "description": "UI motion agent, a library of 66+ crafted transitions, skills that fits your workflow.",
+      "language": "HTML",
+      "stars": 8075,
       "starsApprox": false,
-      "weeklyStars": 1845,
+      "weeklyStars": 1047,
       "tags": [
-        "advanced-driver-assistance-systems",
-        "driver-assistance-systems",
-        "robotics"
+        "design",
+        "motion",
+        "motionskill",
+        "product",
+        "skill",
+        "ui-design",
+        "ux",
+        "ux-design"
       ],
-      "category": "其他",
-      "homepage": "https://comma.ai/openpilot",
-      "readmeIntro": "Currently, it upgrades the driver assistance system in 325+ supported cars. Quick start: bash <(curl -fsSL openpilot.comma.ai) To use openpilot in a car, you need four things: 1. Supported Device: a comma four, available at [comma.ai/shop/comma-four](https://comma.ai/shop/comma-four). 2. Software: The setup procedure for the comma four allows users to enter ",
+      "category": "AI / Agent",
+      "homepage": "https://transitions.dev/",
+      "readmeIntro": "Transitions.dev is an interactive collection of reusable CSS transitions. Each card on the index page demonstrates a different interaction pattern and ships a copy-ready, portable CSS snippet for each. These are the first 12. The library has 66 transitions (51 free, 15 Pro): [see them all](https://transitions.dev/transitions/). Each card has a copy button th",
       "visuals": []
     }
   ]
